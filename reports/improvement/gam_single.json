@@ -1,0 +1,24 @@
+{
+  "selected": [
+    {
+      "name": "gam2_True_0_0.1_False",
+      "family": "gam",
+      "params": {
+        "knots": 0,
+        "C": 0.1,
+        "mode": "log",
+        "conditional": true,
+        "interactions": false
+      }
+    }
+  ],
+  "blends": [
+    {
+      "weights": [
+        1
+      ]
+    }
+  ],
+  "source": "candidate.json",
+  "submission": "submission_gam_single.csv"
+}

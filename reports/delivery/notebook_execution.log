@@ -1,0 +1,2 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Ноутбук blend_75 исполнен сверху вниз без ошибок: D:\ChatGpt\v2\notebooks\game_hit_prediction.ipynb

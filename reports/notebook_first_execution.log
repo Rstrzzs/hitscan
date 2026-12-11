@@ -1,0 +1,49 @@
+D:\ChatGpt\v2\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Traceback (most recent call last):
+  File "D:\ChatGpt\v2\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\restores\\AppData\\Local\\Temp\\joblib_memmapping_folder_17728_ea70bc156e734fff880f2130d34fd845_d275131582b54884942a38d42f8dee0e'
+Traceback (most recent call last):
+  File "D:\ChatGpt\v2\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\restores\\AppData\\Local\\Temp\\joblib_memmapping_folder_17728_e5a9a1c8a0eb4266ac5179411f465a2d_02a228f279464c73a48d7dc1a770938d'
+Traceback (most recent call last):
+  File "D:\ChatGpt\v2\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\restores\\AppData\\Local\\Temp\\joblib_memmapping_folder_17728_bdb9c2c13a4c469a8ed3a4147c3ed659_2c3e93c7ee85456ab2d0de802b003dd4'
+Traceback (most recent call last):
+  File "D:\ChatGpt\v2\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\restores\\AppData\\Local\\Temp\\joblib_memmapping_folder_17728_e5a9a1c8a0eb4266ac5179411f465a2d_ebe04ff37da246f28edb387a341d307a'
+Traceback (most recent call last):
+  File "D:\ChatGpt\v2\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\restores\\AppData\\Local\\Temp\\joblib_memmapping_folder_17728_90a65be67e414a0fa831c14b2ebc03bf_aa702d3eb2484afbb91c4b561803614f'
+Traceback (most recent call last):
+  File "D:\ChatGpt\v2\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\restores\\AppData\\Local\\Temp\\joblib_memmapping_folder_17728_e5a9a1c8a0eb4266ac5179411f465a2d_d00ea3b68a6f4537a675f198061f2a66'
+Traceback (most recent call last):
+  File "D:\ChatGpt\v2\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\restores\\AppData\\Local\\Temp\\joblib_memmapping_folder_17728_5ea15863ef874ebdaeed95954dea7285_ec80ac8abba7406bb3863a33fe8128fb'
+Traceback (most recent call last):
+  File "D:\ChatGpt\v2\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\restores\\AppData\\Local\\Temp\\joblib_memmapping_folder_17728_e5a9a1c8a0eb4266ac5179411f465a2d_0afc02794bdb4e14b3b47008dbf9b7a1'
+Traceback (most recent call last):
+  File "D:\ChatGpt\v2\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\restores\\AppData\\Local\\Temp\\joblib_memmapping_folder_17728_e5a9a1c8a0eb4266ac5179411f465a2d_43c357e78df949969c8bd036798adb3b'
+Ноутбук исполнен без ошибок: D:\ChatGpt\v2\notebooks\game_hit_prediction.ipynb

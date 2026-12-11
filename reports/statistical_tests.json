@@ -1,0 +1,188 @@
+[
+  {
+    "feature": "Год выпуска",
+    "test": "Mann–Whitney",
+    "p_value": 0.10617999245470293,
+    "median_nonhit": 2020.0,
+    "median_hit": 2020.0,
+    "n_nonhit": 5120,
+    "n_hit": 1280,
+    "p_bonferroni": 1
+  },
+  {
+    "feature": "Инди-игра",
+    "test": "Mann–Whitney",
+    "p_value": 9.817013486718218e-60,
+    "median_nonhit": 1.0,
+    "median_hit": 0.0,
+    "n_nonhit": 5120,
+    "n_hit": 1280,
+    "p_bonferroni": 2.0615728322108258e-58
+  },
+  {
+    "feature": "Размер команды",
+    "test": "Mann–Whitney",
+    "p_value": 1.818056483830502e-43,
+    "median_nonhit": 11.0,
+    "median_hit": 85.0,
+    "n_nonhit": 4859,
+    "n_hit": 1217,
+    "p_bonferroni": 3.817918616044054e-42
+  },
+  {
+    "feature": "Цена в долларах",
+    "test": "Mann–Whitney",
+    "p_value": 1.4631397528830095e-51,
+    "median_nonhit": 10.4,
+    "median_hit": 20.01,
+    "n_nonhit": 4999,
+    "n_hit": 1247,
+    "p_bonferroni": 3.07259348105432e-50
+  },
+  {
+    "feature": "Многопользовательский режим",
+    "test": "Mann–Whitney",
+    "p_value": 4.602505652041647e-10,
+    "median_nonhit": 0.0,
+    "median_hit": 1.0,
+    "n_nonhit": 5120,
+    "n_hit": 1280,
+    "p_bonferroni": 9.665261869287459e-09
+  },
+  {
+    "feature": "Ранний доступ",
+    "test": "Mann–Whitney",
+    "p_value": 7.40383432526416e-05,
+    "median_nonhit": 0.0,
+    "median_hit": 0.0,
+    "n_nonhit": 5120,
+    "n_hit": 1280,
+    "p_bonferroni": 0.0015548052083054736
+  },
+  {
+    "feature": "Поддержка контроллеров",
+    "test": "Mann–Whitney",
+    "p_value": 0.0018864912615882158,
+    "median_nonhit": 1.0,
+    "median_hit": 1.0,
+    "n_nonhit": 5022,
+    "n_hit": 1251,
+    "p_bonferroni": 0.03961631649335253
+  },
+  {
+    "feature": "Количество поддерживаемых языков",
+    "test": "Mann–Whitney",
+    "p_value": 4.5688956515890723e-41,
+    "median_nonhit": 6.0,
+    "median_hit": 10.0,
+    "n_nonhit": 4966,
+    "n_hit": 1238,
+    "p_bonferroni": 9.594680868337053e-40
+  },
+  {
+    "feature": "Размер игры (ГБ)",
+    "test": "Mann–Whitney",
+    "p_value": 1.700914117456108e-45,
+    "median_nonhit": 2.4,
+    "median_hit": 8.6,
+    "n_nonhit": 4920,
+    "n_hit": 1232,
+    "p_bonferroni": 3.5719196466578264e-44
+  },
+  {
+    "feature": "Добавления в список желаемого (тыс.)",
+    "test": "Mann–Whitney",
+    "p_value": 0.0,
+    "median_nonhit": 9.4,
+    "median_hit": 41.8,
+    "n_nonhit": 4777,
+    "n_hit": 1178,
+    "p_bonferroni": 0.0
+  },
+  {
+    "feature": "Просмотры трейлера (тыс.)",
+    "test": "Mann–Whitney",
+    "p_value": 5.003867144584112e-225,
+    "median_nonhit": 29.5,
+    "median_hit": 116.7,
+    "n_nonhit": 4807,
+    "n_hit": 1201,
+    "p_bonferroni": 1.0508121003626636e-223
+  },
+  {
+    "feature": "Возрастное ограничение",
+    "test": "Mann–Whitney",
+    "p_value": 5.251757433876408e-05,
+    "median_nonhit": 12.0,
+    "median_hit": 12.0,
+    "n_nonhit": 5120,
+    "n_hit": 1280,
+    "p_bonferroni": 0.0011028690611140457
+  },
+  {
+    "feature": "Цена в евро",
+    "test": "Mann–Whitney",
+    "p_value": 1.4681983726075684e-51,
+    "median_nonhit": 9.59,
+    "median_hit": 18.45,
+    "n_nonhit": 4999,
+    "n_hit": 1247,
+    "p_bonferroni": 3.0832165824758935e-50
+  },
+  {
+    "feature": "Цена в фунтах",
+    "test": "Mann–Whitney",
+    "p_value": 1.4600748038228572e-51,
+    "median_nonhit": 8.01,
+    "median_hit": 15.4,
+    "n_nonhit": 4999,
+    "n_hit": 1247,
+    "p_bonferroni": 3.0661570880280004e-50
+  },
+  {
+    "feature": "Бюджет издателя (тыс.)",
+    "test": "Mann–Whitney",
+    "p_value": 8.187435849386617e-09,
+    "median_nonhit": 434.9,
+    "median_hit": 3381.3,
+    "n_nonhit": 295,
+    "n_hit": 99,
+    "p_bonferroni": 1.7193615283711896e-07
+  },
+  {
+    "feature": "Жанр",
+    "test": "χ²",
+    "p_value": 6.559596749514805e-05,
+    "p_bonferroni": 0.001377515317398109
+  },
+  {
+    "feature": "Игровой движок",
+    "test": "χ²",
+    "p_value": 1.2316944322488072e-05,
+    "p_bonferroni": 0.0002586558307722495
+  },
+  {
+    "feature": "Инди-игра",
+    "test": "χ²",
+    "p_value": 1.6256559549460347e-59,
+    "p_bonferroni": 3.413877505386673e-58
+  },
+  {
+    "feature": "Многопользовательский режим",
+    "test": "χ²",
+    "p_value": 5.608905879584686e-10,
+    "p_bonferroni": 1.177870234712784e-08
+  },
+  {
+    "feature": "Ранний доступ",
+    "test": "χ²",
+    "p_value": 8.728941771225884e-05,
+    "p_bonferroni": 0.0018330777719574355
+  },
+  {
+    "feature": "Поддержка контроллеров",
+    "test": "χ²",
+    "p_value": 0.005833328002761876,
+    "p_bonferroni": 0.1224998880579994
+  }
+]

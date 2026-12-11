@@ -1,0 +1,239 @@
+[
+  {
+    "experiment": "Сырые значения",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "strategy": "raw",
+      "indicators": false
+    },
+    "roc_auc": 0.8827148138805241,
+    "log_loss": 0.3269716310986408,
+    "retained": false
+  },
+  {
+    "experiment": "Невозможные → пропуски",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "strategy": "clean",
+      "indicators": false
+    },
+    "roc_auc": 0.8821024957825532,
+    "log_loss": 0.3273728563193842,
+    "retained": false
+  },
+  {
+    "experiment": "Квантили 0,5–99,5%",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "strategy": "clip"
+    },
+    "roc_auc": 0.882303466101888,
+    "log_loss": 0.3274257689567654,
+    "retained": false
+  },
+  {
+    "experiment": "Аномалии с индикаторами",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "strategy": "raw"
+    },
+    "roc_auc": 0.8817677846623327,
+    "log_loss": 0.32762922258845856,
+    "retained": false
+  },
+  {
+    "experiment": "Очистка + индикаторы",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "strategy": "combined"
+    },
+    "roc_auc": 0.8814827106577466,
+    "log_loss": 0.32768322533519995,
+    "retained": false
+  },
+  {
+    "experiment": "Без бюджета",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "budget": "exclude"
+    },
+    "roc_auc": 0.8800345147439839,
+    "log_loss": 0.3293275004545884,
+    "retained": false
+  },
+  {
+    "experiment": "Только доступность бюджета",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "budget": "indicator"
+    },
+    "roc_auc": 0.8813422911378435,
+    "log_loss": 0.3280637583124844,
+    "retained": false
+  },
+  {
+    "experiment": "Медиана бюджета",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "budget": "impute"
+    },
+    "roc_auc": 0.8818278099232189,
+    "log_loss": 0.32765358726779337,
+    "retained": false
+  },
+  {
+    "experiment": "Логарифм бюджета",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "budget": "log"
+    },
+    "roc_auc": 0.8809850081370885,
+    "log_loss": 0.32854578683201435,
+    "retained": false
+  },
+  {
+    "experiment": "С валютами",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "currencies": true
+    },
+    "roc_auc": 0.8814021237012628,
+    "log_loss": 0.32836592497487865,
+    "retained": false
+  },
+  {
+    "experiment": "Фильтр корреляций",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "currencies": true,
+      "correlation": true
+    },
+    "roc_auc": 0.8828705616080079,
+    "log_loss": 0.3267652634147188,
+    "retained": false
+  },
+  {
+    "experiment": "Без генерации",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "engineered": false
+    },
+    "roc_auc": 0.8816279870297088,
+    "log_loss": 0.3282773499707585,
+    "retained": false
+  },
+  {
+    "experiment": "Без названия",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "title": false
+    },
+    "roc_auc": 0.8821739296093674,
+    "log_loss": 0.3265610072183393,
+    "retained": false
+  },
+  {
+    "experiment": "Без группы: audience",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "drop_group": "audience"
+    },
+    "roc_auc": 0.6540609064138476,
+    "log_loss": 0.47841007669142765,
+    "retained": false
+  },
+  {
+    "experiment": "Без группы: pricing",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "drop_group": "pricing"
+    },
+    "roc_auc": 0.8789206795914113,
+    "log_loss": 0.3298054282058639,
+    "retained": false
+  },
+  {
+    "experiment": "Без группы: production",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "drop_group": "production"
+    },
+    "roc_auc": 0.8841567996804727,
+    "log_loss": 0.32423600327216784,
+    "retained": false
+  },
+  {
+    "experiment": "Без группы: interactions",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "drop_group": "interactions"
+    },
+    "roc_auc": 0.882393359470117,
+    "log_loss": 0.32769740623617916,
+    "retained": false
+  },
+  {
+    "experiment": "Без группы: missingness",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "drop_group": "missingness"
+    },
+    "roc_auc": 0.8821024957825532,
+    "log_loss": 0.3273728563193842,
+    "retained": false
+  },
+  {
+    "experiment": "Отбор внутри фолда: catboost",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "selection": "catboost"
+    },
+    "roc_auc": 0.8818225457787868,
+    "log_loss": 0.3269352860398332,
+    "retained": false
+  },
+  {
+    "experiment": "Отбор внутри фолда: shap",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "selection": "shap"
+    },
+    "roc_auc": 0.8822025451831765,
+    "log_loss": 0.3267430044842066,
+    "retained": false
+  },
+  {
+    "experiment": "Отбор внутри фолда: permutation",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {
+      "selection": "permutation"
+    },
+    "roc_auc": 0.8796670362954437,
+    "log_loss": 0.32966434170198256,
+    "retained": false
+  },
+  {
+    "experiment": "Веса классов",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {},
+    "roc_auc": 0.8811464535783043,
+    "log_loss": 0.3928205435064139,
+    "retained": true
+  },
+  {
+    "experiment": "Вес положительного класса",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {},
+    "roc_auc": 0.8793756996231888,
+    "log_loss": 0.3933441514960237,
+    "retained": true
+  },
+  {
+    "experiment": "Балансированная подвыборка",
+    "purpose": "Измерить вклад преобразования или группы на одинаковых фолдах",
+    "config": {},
+    "roc_auc": 0.8785597046823732,
+    "log_loss": 0.44916946200723584,
+    "retained": true
+  }
+]

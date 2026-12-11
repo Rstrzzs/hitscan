@@ -1,0 +1,18 @@
+{
+  "name": "blend_75",
+  "seed": 42,
+  "weights": [
+    0.25,
+    0.75
+  ],
+  "team": "ace",
+  "kaggle_uploader": "rstrzzs",
+  "public_roc_auc": 0.87063,
+  "model_path": "artifacts/delivery/blend_75.joblib",
+  "model_sha256": "a67a21269d0dbeeb76fecba965b8846339f146c5a49d7130349078574c9ca7a0",
+  "submission_sha256": "267363f8740d3cadf9ab2b51d57a6a57850691ba6a7115c78aaabec5d8b58ea3",
+  "train_sha256": "941c88fd16bf13a286dac302d430557c5638ab1c06a0d8f54269c3337cf4ce8a",
+  "specification": "reports/improvement/candidate.json",
+  "inference_only": true,
+  "calibration": "none"
+}

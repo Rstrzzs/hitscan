@@ -1,0 +1,1 @@
+{"mode":"quick","primary_metric":"roc_auc","seed":42,"folds":5,"holdout_size":0.2,"iterations":160,"optuna_trials":3,"ablation_iterations":120}

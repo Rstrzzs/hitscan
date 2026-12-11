@@ -1,0 +1,7 @@
+GET health 200
+GET model-info 200
+GET schema 200
+GET analytics 200
+GET examples 200
+POST predict/scenario/compare: успешно. Batch 30 примеров из train: 0.56 с
+Валидация API: 422. Версия: blend_75

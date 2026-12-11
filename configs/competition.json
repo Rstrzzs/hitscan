@@ -1,0 +1,1 @@
+{"mode":"competition","primary_metric":"roc_auc","seed":42,"folds":5,"holdout_size":0.2,"iterations":1100,"optuna_trials":40,"ablation_iterations":500}

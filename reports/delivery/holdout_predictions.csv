@@ -1,0 +1,1281 @@
+id,Название игры,Жанр,Год выпуска,Инди-игра,Размер команды,Цена в долларах,Многопользовательский режим,Ранний доступ,Поддержка контроллеров,Количество поддерживаемых языков,Размер игры (ГБ),Добавления в список желаемого (тыс.),Просмотры трейлера (тыс.),Платформа,Игровой движок,Возрастное ограничение,Цена в евро,Цена в фунтах,Бюджет издателя (тыс.),target,probability,prediction,incorrect
+GM393520,Rogue Circuit: Origins,Action,2021,0,34.0,9.52,0,0,1.0,17.0,22.8,10.1,12.2,Steam,Unreal Engine,12,8.78,7.33,,0,0.021644198848648183,False,False
+GM926927,Ivory Eclipse: Legacy,RPG,2018,1,3.0,14.5,0,1,1.0,9.0,1.2,3.8,3.7,Steam,Unity,7,13.37,11.16,,0,0.006243198784346554,False,False
+GM177157,Silver Citadel: Legacy,Adventure,2022,0,174.0,9.8,0,0,1.0,15.0,22.0,61.7,43.0,Steam,Custom engine,12,9.04,7.54,,0,0.3617774658525148,True,True
+GM530900,Ruby Garden: Origins,Shooter,2022,1,2.0,9.51,1,0,1.0,5.0,0.5,4.8,9.2,Steam,Unity,18,8.77,7.32,,0,0.03359446081789004,False,False
+GM755693,Twilight Bastion: Reckoning,Racing,2024,1,13.0,10.04,1,0,0.0,4.0,0.9,0.6,4.1,Steam,Unity,3,9.26,7.73,,0,0.0014386069153353477,False,False
+GM527183,Phantom Circuit: Beyond,Racing,2018,1,4.0,9.98,1,0,0.0,10.0,0.5,2.6,1.6,Steam,Other,7,9.2,7.68,179.1,0,0.0024888711186287576,False,False
+GM560593,Celestial Shard: Ascension,Survival,2018,1,3.0,19.82,1,0,1.0,6.0,4.1,2.2,34.3,Steam,Unity,12,18.27,15.26,,0,0.018366527050320457,False,False
+GM351249,Twilight Vale: Echoes,Strategy,2015,1,3.0,10.17,0,0,,4.0,1.5,71.8,76.6,Steam,Unity,12,9.38,7.83,,0,0.6924039911446541,True,True
+GM929398,Crystal Dawn: Chronicles,Strategy,2024,1,8.0,10.06,1,0,0.0,9.0,1.8,7.1,6.9,Steam,Unreal Engine,16,9.28,7.74,,0,0.02688910372000007,False,False
+GM512485,Celestial Circuit: Chronicles,Survival,2021,1,10.0,3.1,1,0,0.0,8.0,1.1,26.4,,Steam,Godot,12,2.86,2.39,,0,0.2807427273870402,True,True
+GM441176,Amber Outpost: Beyond,Simulation,2012,1,15.0,15.58,0,0,0.0,9.0,1.8,9.6,66.6,Steam,Unity,3,14.36,11.99,,0,0.05921588435627084,False,False
+GM419631,Stormbound Warden: Odyssey,RPG,2017,1,8.0,4.83,0,1,0.0,6.0,0.9,1.1,3.9,Steam,GameMaker,12,4.45,3.72,,0,0.0012855817757069878,False,False
+GM774019,Azure Summit: Exodus,Shooter,2025,0,221.0,52.29,1,0,0.0,18.0,46.8,67.7,,Steam,Unity,18,48.21,40.26,,1,0.8477120201353838,True,False
+GM691554,Crystal Frontier: Legacy,Platformer,2024,1,11.0,0.0,0,0,1.0,10.0,5.3,9.2,8.4,Steam,Custom engine,7,0.0,0.0,,0,0.00890831657853966,False,False
+GM709757,Azure Rift: Legacy,Simulation,2021,1,8.0,4.9,1,0,1.0,4.0,4.7,4.8,,Steam,Unity,12,4.52,3.77,,0,0.01792351797555547,False,False
+GM530752,Amber Expedition: Exodus,Adventure,2025,1,7.0,19.58,0,1,0.0,5.0,1.5,3.2,16.3,Steam,Unity,16,18.05,15.07,,0,0.005755632679193545,False,False
+GM874845,Fractured Passage: Echoes,Action,2018,0,294.0,38.78,0,0,1.0,14.0,9.2,27.9,38.7,Steam,Unity,7,35.75,29.85,,0,0.26108508388000173,True,True
+GM586543,Marble Legacy: Legacy,Action,2025,1,4.0,19.18,1,1,1.0,7.0,3.2,0.3,5.7,Steam,Unreal Engine,16,17.68,14.77,,0,0.0022200292115381933,False,False
+GM565137,Pale Moon: Exodus,Adventure,2024,0,229.0,38.61,1,0,1.0,17.0,19.5,31.4,1213.8,Steam,Unity,3,35.6,29.72,4003.5,1,0.7108453802311653,True,False
+GM408277,Faded Citadel: Rebirth,Simulation,2020,1,11.0,10.1,0,1,1.0,3.0,1.5,9.0,,Steam,Unity,3,9.31,7.78,,0,0.025842904671373387,False,False
+GM526008,Dusky Sentinel: Awakening,Platformer,2022,0,296.0,9.82,0,0,1.0,9.0,47.8,60.9,73.4,Steam,Custom engine,3,9.05,7.56,,0,0.3691955383762781,True,True
+GM680700,Opal Sanctuary: Uprising,Survival,2023,0,,38.45,1,1,1.0,16.0,9.9,,161.1,Steam,Custom engine,7,35.45,29.6,,1,0.4345104666236178,True,False
+GM847073,Radiant Passage: Uprising,Strategy,2017,1,2.0,2.94,1,0,1.0,8.0,4.6,4.4,11.6,Steam,Custom engine,3,2.71,2.26,,0,0.013006188780771765,False,False
+GM928197,Velvet Spire: Origins,Action,2018,1,2.0,20.62,0,0,0.0,4.0,0.8,2.5,3.8,Steam,Unity,12,19.01,15.87,,0,0.004559708909540364,False,False
+GM366792,Wandering Lagoon: Awakening,Strategy,2015,0,390.0,61.31,0,0,1.0,13.0,28.4,30.6,132.9,Steam,Custom engine,16,56.53,47.2,,0,0.4104860650975587,True,True
+GM189243,Rogue Horizon: Legacy,RPG,2024,1,10.0,9.95,1,0,1.0,8.0,2.4,4.5,40.9,Steam,Unity,16,9.17,7.66,,0,0.047221300268923995,False,False
+GM670569,Jade Compass: Awakening,Simulation,2013,1,14.0,14.6,0,0,1.0,7.0,2.0,6.1,33.4,Steam,Unreal Engine,3,13.46,11.24,,0,0.020503055142163357,False,False
+GM947320,Velvet Zenith: Chronicles,Shooter,2013,0,57.0,29.52,0,0,0.0,12.0,14.4,17.5,,Steam,Unreal Engine,18,27.22,22.73,,0,0.11693183374229964,False,False
+GM610015,Jade Fjord: Legacy,Adventure,2020,1,6.0,5.13,0,1,1.0,8.0,0.9,7.2,18.7,Steam,Unity,12,4.73,3.95,331.3,0,0.014511180961289769,False,False
+GM830101,Lunar Horizon: Beyond,Simulation,2023,1,8.0,5.2,0,0,0.0,5.0,5.1,21.2,22.5,Steam,Unity,3,4.79,4.0,,0,0.08120435352040453,False,False
+GM384925,Astral Trail: Rebirth,Action,2021,1,4.0,15.51,0,0,1.0,6.0,1.7,,41.8,Steam,Unity,16,14.3,11.94,,0,0.19952248418787302,False,False
+GM638466,Blazing Portal: Awakening,Action,2023,0,124.0,29.93,0,0,1.0,5.0,15.8,30.7,427.3,Steam,Unreal Engine,16,27.59,23.04,,0,0.4893203794436705,True,True
+GM733046,Radiant Oracle: Awakening,Action,2019,1,13.0,9.63,0,1,1.0,4.0,1.2,0.8,6.2,Steam,Unity,16,8.88,7.41,,0,0.0017419954411593498,False,False
+GM934757,Ruby Fjord: Legacy,Action,2023,1,5.0,9.59,1,0,0.0,8.0,2.2,34.2,80.2,Steam,Unity,12,8.84,7.38,,1,0.5139679764160869,True,False
+GM620184,Sable Harbor: Ascension,Strategy,2020,1,4.0,4.85,1,0,1.0,4.0,1.5,4.0,21.0,Steam,Unity,12,4.47,3.73,,0,0.02055363790919889,False,False
+GM545288,Gilded Expedition: Echoes,Strategy,2024,0,234.0,57.97,1,0,1.0,10.0,15.7,19.9,36.9,Steam,Other,12,53.45,44.63,,0,0.24057893255932072,True,True
+GM785141,Hollow Frontier: Ascension,Shooter,2017,1,14.0,3.03,1,0,1.0,3.0,2.4,,15.2,Steam,Custom engine,16,2.79,2.33,,0,0.10958629602806205,False,False
+GM737152,Wild Horizon: Exodus,Simulation,2018,1,,0.0,0,0,0.0,2.0,3.6,4.9,42.2,Steam,Unity,3,0.0,0.0,,0,0.005247387085054811,False,False
+GM531781,Twilight Bloom: Ascension,Puzzle,2015,0,142.0,51.42,1,1,0.0,19.0,28.7,65.2,93.5,Steam,Custom engine,3,47.41,39.59,,1,0.4887482447563608,True,False
+GM568269,Indigo Crown: Reckoning,RPG,2015,1,13.0,9.63,0,1,0.0,6.0,2.0,12.7,30.0,Steam,Unity,16,8.88,7.41,,0,0.06550722155875717,False,False
+GM192929,Pale Frontier: Origins,Adventure,2024,0,272.0,29.26,0,0,1.0,12.0,21.2,12.1,86.5,Steam,Custom engine,16,26.98,22.53,,0,0.07815095943315153,False,False
+GM285467,Blazing Depths: Legacy,Strategy,2013,1,8.0,9.86,0,0,1.0,4.0,1.1,2.3,19.2,Steam,Unity,12,9.09,7.59,,0,0.007655063529397125,False,False
+GM636191,Golden Labyrinth: Ascension,Adventure,2014,1,4.0,0.0,1,0,0.0,5.0,2.9,9.7,,Steam,Unity,7,0.0,0.0,,0,0.02449582609722688,False,False
+GM560247,Winter Labyrinth: Odyssey,Shooter,2020,1,5.0,10.18,1,0,0.0,3.0,3.4,19.5,450.0,Steam,Unity,18,9.39,7.84,,0,0.55549097927515,True,True
+GM848700,Golden Frontier: Echoes,Action,2017,1,-15.0,9.88,0,0,1.0,4.0,2.8,14.1,38.4,Steam,Unreal Engine,12,9.11,7.61,,0,0.11590904129140348,False,False
+GM419704,Silver Vale: Exodus,Survival,2025,1,7.0,9.84,1,0,0.0,2.0,0.4,15.3,17.1,Steam,Unreal Engine,18,9.07,7.58,,0,0.10597525182442079,False,False
+GM469059,Electric Shard: Origins,RPG,2023,0,,48.56,1,0,0.0,19.0,16.3,,89.3,Steam,Unreal Engine,16,44.77,37.38,,1,0.45960437629006984,True,False
+GM546858,Pale Circuit: Echoes,Platformer,2014,1,11.0,9.72,0,0,1.0,4.0,2.2,10.8,178.9,Steam,Unity,7,8.96,7.48,,0,0.0900682138144337,False,False
+GM468256,Crimson Nexus: Exodus,Adventure,2015,1,5.0,9.59,1,0,1.0,5.0,0.8,8.8,40.3,Steam,Unity,7,8.84,7.38,,0,0.06886321007904969,False,False
+GM807199,Pale Expedition: Ascension,Puzzle,2018,0,335.0,10.18,0,0,1.0,7.0,31.5,72.2,246.4,Steam,Custom engine,3,9.39,7.84,,1,0.5293116498314793,True,False
+GM334742,Golden Trail: Exodus,Racing,2021,0,245.0,38.89,1,0,1.0,12.0,9.0,7.0,68.1,Steam,GameMaker,3,35.86,29.94,14381.3,0,0.051378734101682255,False,False
+GM565256,Violet Eclipse: Reckoning,Strategy,2013,0,282.0,47.58,1,0,1.0,10.0,16.0,30.5,49.1,Steam,Unreal Engine,3,43.87,36.63,,0,0.4078707867136216,True,True
+GM801046,Neon Moon: Echoes,Platformer,2021,1,2.0,9.83,0,0,1.0,6.0,0.6,44.1,24.3,Steam,Unity,3,9.06,7.57,,1,0.31708819365744517,True,False
+GM719243,Indigo Expedition: Awakening,Simulation,2024,1,8.0,10.43,1,0,1.0,4.0,0.7,8.4,20.0,Steam,Other,3,9.62,8.03,,1,0.03977425439057482,False,True
+GM317970,Indigo Shard: Uprising,Adventure,2018,1,10.0,0.0,0,0,1.0,7.0,2.8,5.0,26.5,Steam,GameMaker,12,0.0,0.0,,0,0.00759407878049366,False,False
+GM757432,Ivory Summit: Origins,Shooter,2020,0,350.0,38.24,1,0,1.0,17.0,32.8,75.4,95.5,Steam,Unreal Engine,16,35.26,29.44,,1,0.843335934975196,True,False
+GM185870,Glass Trail: Origins,Simulation,2024,0,75.0,20.89,1,0,0.0,11.0,47.9,17.1,67.6,Steam,Custom engine,7,19.26,16.08,,1,0.11855608540471738,False,True
+GM872349,Electric Labyrinth: Odyssey,Sports,2024,0,109.0,59.31,1,0,1.0,12.0,17.0,7.2,19.6,Steam,Unreal Engine,3,54.68,45.66,,0,0.029259447825530492,False,False
+GM654870,Jade Beacon: Rebirth,Action,2015,0,368.0,38.09,0,1,1.0,10.0,23.0,6.2,32.9,Steam,Other,16,35.12,29.32,,0,0.01680621112328113,False,False
+GM744299,Marble Dream: Origins,Horror,2025,1,10.0,5.09,0,1,1.0,7.0,7.5,48.3,265.3,Steam,Godot,18,4.69,3.92,,1,0.602146628292741,True,False
+GM666339,Solar Sentinel: Echoes,Simulation,2014,1,1.0,4.74,0,0,1.0,6.0,1.8,2.6,18.6,Steam,Unity,12,4.37,3.65,43.7,0,0.004581073310417839,False,False
+GM761724,Radiant Compass: Reckoning,Adventure,2014,0,297.0,62.55,1,0,1.0,11.0,24.4,16.4,80.2,Steam,Custom engine,3,57.67,48.15,,1,0.2087790967901917,True,False
+GM641069,Celestial Rift: Legacy,Simulation,2025,1,11.0,2.9,0,1,1.0,,0.6,9.8,39.0,Steam,Custom engine,7,2.67,2.23,,0,0.021124037926253034,False,False
+GM759964,Dusky Harbor: Exodus,RPG,2017,1,3.0,4.84,0,1,1.0,5.0,0.3,7.2,45.9,Steam,Unity,12,4.46,3.73,,0,0.02647235638422698,False,False
+GM972291,Amber Eclipse: Awakening,Horror,2024,1,1.0,14.71,0,0,0.0,5.0,2.2,19.7,55.8,Steam,Unity,18,13.56,11.32,,1,0.19101953751011078,False,True
+GM247662,Radiant Bloom: Ascension,Action,2017,1,,10.19,0,0,1.0,6.0,0.6,4.5,16.1,Steam,Unity,12,9.39,7.84,,0,0.014964722422219379,False,False
+GM744610,Radiant Sanctuary: Reckoning,Strategy,2020,1,9.0,2.95,1,0,1.0,6.0,0.9,3.2,3.7,Steam,Godot,7,2.72,2.27,,0,0.00815433877847073,False,False
+GM965751,Ruby Orbit: Exodus,Shooter,2023,0,285.0,19.68,1,0,0.0,17.0,19.0,15.9,50.6,Steam,Unity,18,18.14,15.15,,1,0.242782265826542,True,False
+GM109296,Radiant Garden: Reckoning,RPG,2017,1,11.0,5.13,1,0,0.0,3.0,1.2,2.1,6.7,Steam,Unity,18,4.73,3.95,,0,0.006082162354730176,False,False
+GM137652,Celestial Shores: Odyssey,RPG,2024,1,10.0,3.14,0,0,0.0,7.0,1.9,20.6,30.3,Steam,GameMaker,12,2.89,2.42,598.4,0,0.13226139537159626,False,False
+GM462175,Radiant Enclave: Exodus,Survival,2024,1,7.0,14.74,1,0,1.0,3.0,1.4,,28.3,Steam,Unreal Engine,16,13.59,11.35,,0,0.1676224103008547,False,False
+GM915280,Shattered Shard: Beyond,Puzzle,2015,1,5.0,10.01,0,0,1.0,3.0,4.1,24.6,77.2,Steam,Other,3,9.23,7.71,,0,0.17477891168195164,False,False
+GM285378,Echoing Grove: Legacy,Strategy,2023,0,348.0,19.76,1,0,,9.0,25.6,72.3,690.9,Steam,Custom engine,12,18.22,15.21,,1,0.8435133965695742,True,False
+GM571940,Ruby Trail: Origins,Sports,2016,1,6.0,9.55,1,1,1.0,6.0,2.0,9.1,7.8,Steam,Unity,3,8.8,7.35,,0,0.025056473689499873,False,False
+GM153491,Astral Dream: Chronicles,Puzzle,2025,1,13.0,14.78,0,0,0.0,3.0,1.6,40.7,52.0,Steam,GameMaker,3,13.63,11.38,,0,0.3448974155434297,True,True
+GM107502,Stormbound Zenith: Reckoning,RPG,2017,0,342.0,30.71,0,0,1.0,12.0,29.9,7.2,8.9,Steam,Custom engine,12,28.31,23.64,,0,0.01813608655270039,False,False
+GM753897,Marble Eclipse: Awakening,Survival,2022,0,73.0,40.72,1,0,1.0,11.0,17.3,9.8,28.8,Steam,Unreal Engine,16,37.54,31.35,,0,0.0695140040659961,False,False
+GM258307,Velvet Citadel: Chronicles,Shooter,2022,1,10.0,9.54,1,0,1.0,6.0,0.5,10.0,19.1,Steam,Unreal Engine,16,8.8,7.34,,0,0.12030629938580287,False,False
+GM130061,Amber Circuit: Chronicles,Survival,2021,1,1.0,10.42,0,1,1.0,4.0,1.1,10.1,14.7,Steam,Unreal Engine,12,9.61,8.02,,0,0.03115917329434245,False,False
+GM167116,Winter Constellation: Reckoning,Horror,2015,1,5.0,10.26,0,0,1.0,7.0,1.5,4.3,,Steam,Unreal Engine,18,9.46,7.9,,0,0.014237704263626104,False,False
+GM339241,Obsidian Temple: Ascension,Horror,2024,1,12.0,15.33,0,1,1.0,4.0,7.2,25.4,17.1,Steam,Unity,16,14.13,11.8,,1,0.2139122676952494,True,False
+GM790263,Violet Tide: Exodus,Action,2014,0,134.0,60.12,1,0,1.0,9.0,17.8,5.4,19.6,Steam,Unity,12,55.43,46.28,,0,0.03712663919211756,False,False
+GM684029,Misty Orbit: Awakening,Shooter,2024,1,11.0,0.0,1,0,1.0,10.0,2.1,106.3,379.0,Steam,Other,16,0.0,0.0,,1,0.876476375415577,True,False
+GM727051,Golden Compass: Ascension,Shooter,2024,1,12.0,15.39,1,0,1.0,5.0,0.9,1.9,9.8,Steam,Custom engine,18,14.19,11.85,,0,0.013283295609240627,False,False
+GM429775,Fractured Shores: Chronicles,Racing,2022,0,216.0,31.41,0,0,0.0,10.0,6.7,15.9,275.4,Steam,Unreal Engine,12,28.96,24.18,,0,0.11990309450238443,False,False
+GM769320,Celestial Sanctuary: Beyond,RPG,2023,1,12.0,0.0,0,1,0.0,4.0,1.1,6.3,6.5,Steam,Unreal Engine,18,0.0,0.0,,0,0.004050484863184195,False,False
+GM178882,Silver Zenith: Uprising,Racing,2019,1,10.0,2.87,0,0,0.0,8.0,1.8,2.4,16.2,Steam,Godot,3,2.65,2.21,,0,0.0028209254402147524,False,False
+GM269190,Blazing Temple: Legacy,Action,2019,1,6.0,,1,0,1.0,9.0,1.3,3.9,2.4,Steam,GameMaker,7,,,,0,0.014602599371110716,False,False
+GM590148,Wild Temple: Reckoning,Puzzle,2025,1,14.0,9.98,0,0,1.0,8.0,7.1,16.9,,Steam,Unity,7,9.2,7.68,,0,0.10010156522030948,False,False
+GM368683,Azure Gateway: Ascension,,2016,0,92.0,62.8,0,0,1.0,14.0,,67.3,154.3,Steam,Unity,12,57.9,48.35,,1,0.6898775358799023,True,False
+GM112458,Silent Shores: Reckoning,Shooter,2016,1,,4.74,1,0,1.0,4.0,1.0,8.1,20.5,Steam,Unreal Engine,16,4.37,3.65,,0,0.06835485256321941,False,False
+GM548873,Violet Passage: Odyssey,Puzzle,2022,0,110.0,19.93,0,1,1.0,11.0,32.6,5.0,5.4,Steam,Custom engine,3,18.37,15.34,,0,0.002433736249392959,False,False
+GM851595,Sable Passage: Exodus,Adventure,2019,1,7.0,9.96,1,0,1.0,3.0,2.0,4.7,37.1,Steam,Custom engine,18,9.18,7.67,152.2,0,0.02657338202622614,False,False
+GM905332,Radiant Shores: Rebirth,Puzzle,2021,0,415.0,48.88,0,0,1.0,13.0,17.2,10.0,46.6,Steam,Other,3,45.07,37.63,,0,0.03720099554245421,False,False
+GM418463,Distant Wilds: Beyond,Action,2019,1,13.0,0.0,0,0,1.0,7.0,1.5,10.9,101.5,Steam,Unity,16,0.0,0.0,,0,0.053986373566801,False,False
+GM722221,Rogue Fjord: Exodus,Platformer,2019,0,204.0,30.19,0,0,1.0,12.0,12.2,174.3,,Steam,Unity,7,27.83,23.24,,1,0.8879176087504722,True,False
+GM271486,Cinder Nexus: Exodus,Action,2024,1,10.0,4.92,0,0,1.0,4.0,1.9,,8.8,Steam,Unreal Engine,12,4.54,3.79,,0,0.02538531860320902,False,False
+GM570004,Stormbound Legacy: Uprising,Strategy,2025,1,7.0,14.98,0,0,0.0,6.0,0.6,1.4,4.5,Steam,Unreal Engine,12,13.81,11.53,,0,0.0023275382541216175,False,False
+GM648265,Crystal Archipelago: Beyond,Puzzle,2025,0,,59.51,1,0,0.0,13.0,10.8,14.7,12.8,Steam,Unreal Engine,3,54.87,45.81,7573.3,0,0.06049421223280503,False,False
+GM225674,Electric Crown: Beyond,Platformer,2019,1,13.0,10.45,0,0,0.0,3.0,0.9,4.0,49.7,Steam,Custom engine,7,9.63,8.04,,0,0.009209956484543525,False,False
+GM139447,Echoing Fjord: Chronicles,Simulation,2019,1,3.0,10.22,0,0,1.0,5.0,4.1,27.1,49.8,Steam,Godot,3,9.42,7.87,,0,0.2588063988751213,True,True
+GM828328,Hollow Dominion: Echoes,Shooter,2024,1,3.0,4.88,0,0,1.0,9.0,2.4,9.0,118.6,Steam,GameMaker,16,4.5,3.76,,0,0.11376780671710854,False,False
+GM563196,Distant Oracle: Odyssey,Survival,2017,1,,9.94,0,0,1.0,3.0,-10.0,4.5,20.5,Steam,Unreal Engine,16,9.16,7.65,,0,0.010818434597671544,False,False
+GM553139,Bronze Eclipse: Rebirth,Action,2024,1,13.0,4.76,0,0,1.0,6.0,1.4,2.8,12.0,Steam,Unity,12,4.39,3.66,,0,0.007028111114581169,False,False
+GM370513,Hidden Nexus: Chronicles,Action,2012,1,7.0,3.12,0,0,0.0,7.0,0.9,10.1,21.6,Steam,Unity,12,2.88,2.4,59.3,0,0.03492906298306358,False,False
+GM900605,Electric Lighthouse: Reckoning,Puzzle,2019,0,59.0,28.49,0,0,1.0,19.0,14.4,33.7,121.9,Steam,Custom engine,16,26.27,21.93,,0,0.25430874982643215,True,True
+GM537221,Pale Garden: Exodus,Strategy,2017,1,5.0,0.0,0,0,1.0,8.0,0.4,4.3,19.7,Steam,Unity,3,0.0,0.0,,0,0.005871499118783273,False,False
+GM447772,Celestial Expedition: Legacy,Shooter,2018,1,14.0,2.99,0,0,1.0,4.0,5.6,6.4,78.8,Steam,Unreal Engine,12,2.76,2.3,,0,0.04479425248145825,False,False
+GM360807,Sable Empire: Awakening,Horror,2017,1,14.0,3.0,0,0,1.0,6.0,1.0,6.5,11.4,Steam,Unreal Engine,18,2.77,2.31,,0,0.014561659608308328,False,False
+GM893936,Distant Grove: Ascension,Simulation,2024,1,2.0,5.11,0,0,0.0,6.0,3.7,7.2,15.1,Steam,Unity,16,4.71,3.93,167.3,0,0.014695726348643757,False,False
+GM770085,Emerald Requiem: Echoes,Survival,2021,1,6.0,14.58,0,0,1.0,4.0,2.8,2.4,4.0,Steam,Godot,18,13.44,11.22,,0,0.005694759134690629,False,False
+GM926098,Distant Depths: Legacy,Strategy,2021,1,14.0,15.41,0,0,1.0,1.0,1.9,8.7,50.7,Steam,Unity,12,14.21,11.86,,0,0.08354610450215642,False,False
+GM152259,Stellar Outpost: Echoes,Action,2013,1,10.0,4.82,0,0,1.0,11.0,1.8,38.0,-50.0,Steam,Unity,16,4.44,3.71,,1,0.41407416130581504,True,False
+GM766162,Hollow Ember: Uprising,Sports,2024,1,13.0,3.13,1,0,1.0,4.0,1.2,4.2,26.9,Steam,Unity,3,2.89,2.41,,0,0.013420479165844667,False,False
+GM976937,Twilight Odyssey: Chronicles,Simulation,2012,0,211.0,47.73,0,0,1.0,12.0,18.5,10.0,65.3,Steam,Custom engine,3,44.01,36.75,,0,0.04620979622899524,False,False
+GM755206,Blazing Circuit: Chronicles,Strategy,2016,0,83.0,20.39,0,0,0.0,10.0,9.1,14.9,4.7,Steam,Unreal Engine,3,18.8,15.7,,0,0.028811199209216265,False,False
+GM738836,Celestial Dream: Echoes,Action,2018,0,104.0,28.98,0,0,0.0,16.0,28.7,4.4,41.7,Steam,Unreal Engine,16,26.72,22.31,,0,0.01151730443806182,False,False
+GM817491,Ivory Portal: Echoes,Simulation,2022,1,3.0,19.24,0,0,1.0,5.0,0.9,22.0,239.9,Steam,Unreal Engine,7,17.74,14.81,,1,0.25935097935295814,True,False
+GM647505,Faded Oracle: Reckoning,RPG,2021,1,2.0,0.0,0,0,0.0,5.0,0.8,19.7,16.7,Steam,GameMaker,12,0.0,0.0,,0,0.051026902450893696,False,False
+GM590508,Solar Orbit: Awakening,Simulation,2023,1,7.0,14.36,1,0,0.0,2.0,0.2,9.7,2.8,Steam,Unity,7,13.24,11.06,,0,0.027911345263001215,False,False
+GM596295,Golden Constellation: Awakening,Strategy,2025,1,11.0,0.0,0,0,1.0,,1.5,,10.1,Steam,Unreal Engine,16,0.0,0.0,,0,0.020138220108392217,False,False
+GM342735,Fractured Crown: Awakening,Action,2021,1,8.0,5.18,0,0,1.0,,1.7,4.0,35.4,Steam,Unity,12,4.78,3.99,,0,0.01582873612534092,False,False
+GM466250,Hollow Mirage: Legacy,Platformer,2012,0,73.0,38.61,1,1,0.0,12.0,51.3,36.1,,Steam,Unreal Engine,3,35.6,29.72,,1,0.29001783602857417,True,False
+GM445614,Violet Archipelago: Uprising,Strategy,2024,1,3.0,15.38,1,1,1.0,4.0,1.5,3.5,74.5,Steam,Unreal Engine,12,14.18,11.84,,0,0.025870203627654725,False,False
+GM548803,Ivory Beacon: Uprising,RPG,2023,0,106.0,39.48,0,1,1.0,16.0,11.0,15.0,17.7,Steam,Unity,12,36.4,30.39,3765.3,0,0.07634187496971284,False,False
+GM494518,Opal Mirage: Chronicles,Survival,2016,1,12.0,19.56,1,1,1.0,6.0,0.4,44.3,246.6,Steam,Unity,16,18.03,15.06,,1,0.7301682147783259,True,False
+GM258732,Lunar Temple: Awakening,Strategy,2024,1,14.0,14.32,0,1,1.0,5.0,0.7,1.3,2.4,Steam,Unity,12,13.2,11.02,,0,0.002126284637943128,False,False
+GM116155,Electric Spire: Legacy,Action,2025,1,10.0,14.46,0,0,0.0,4.0,1.1,10.4,44.6,Steam,Unreal Engine,12,13.33,11.13,,0,0.07122463644346382,False,False
+GM648520,Violet Compass: Uprising,Horror,2014,0,44.0,49.68,1,0,1.0,10.0,26.3,78.8,156.2,Steam,Other,12,45.8,38.25,,1,0.8111238815238443,True,False
+GM652728,Silver Fjord: Ascension,Simulation,2025,0,379.0,58.23,0,0,0.0,18.0,55.6,41.9,110.4,Steam,Unreal Engine,3,53.69,44.83,,0,0.38859141739442105,True,True
+GM337076,Distant Expedition: Reckoning,Simulation,2024,1,2.0,15.41,0,0,0.0,6.0,4.0,28.3,186.3,Steam,Unity,12,14.21,11.86,,1,0.3213105327242967,True,False
+GM460526,Obsidian Outpost: Odyssey,RPG,2012,0,328.0,50.18,0,0,0.0,14.0,48.5,48.2,,Steam,Custom engine,16,46.26,38.63,,1,0.5215991251082901,True,False
+GM140287,Gilded Enclave: Legacy,Action,2024,1,13.0,14.78,0,0,1.0,1.0,1.6,8.2,192.3,Steam,Unreal Engine,16,13.63,11.38,,0,0.1114420918890509,False,False
+GM108678,Violet Voyage: Echoes,RPG,2023,0,351.0,40.47,0,0,1.0,10.0,19.2,12.9,9.2,Steam,Unreal Engine,16,37.31,31.16,,0,0.0565148100187841,False,False
+GM356224,Silent Moon: Odyssey,Adventure,2012,1,1.0,2.92,1,1,1.0,3.0,1.6,1.8,19.2,Steam,Unity,12,2.69,2.25,,0,0.003969048389449884,False,False
+GM867506,Rogue Voyage: Reckoning,Shooter,2025,1,14.0,19.77,1,0,1.0,7.0,0.4,9.9,25.8,Steam,GameMaker,12,18.23,15.22,,0,0.1973643868584181,False,False
+GM705949,Phantom Labyrinth: Rebirth,Adventure,2020,0,77.0,19.28,0,1,0.0,14.0,17.5,15.8,4.3,Steam,Custom engine,16,17.78,14.84,,0,0.018380633502896,False,False
+GM894273,Celestial Oracle: Exodus,Simulation,2012,0,197.0,40.69,1,0,1.0,19.0,158.4,18.2,29.7,Steam,Unity,7,37.51,31.33,,0,0.17609021630422186,False,False
+GM627917,Electric Shores: Beyond,Survival,2017,1,14.0,14.3,1,0,1.0,3.0,2.4,53.0,321.5,Steam,Unreal Engine,16,13.18,11.01,,1,0.8319240037402412,True,False
+GM381440,Velvet Shores: Odyssey,Shooter,2024,1,14.0,10.28,1,0,1.0,7.0,1.5,4.8,12.6,Steam,Unity,16,9.48,7.91,,0,0.04350090616013768,False,False
+GM734099,Wandering Dream: Awakening,Adventure,2014,1,10.0,20.57,1,0,0.0,5.0,0.6,2.2,18.4,Steam,Unity,16,18.96,15.84,,0,0.009497576708828177,False,False
+GM735855,Obsidian Circuit: Rebirth,Adventure,2023,1,8.0,20.55,1,1,1.0,3.0,1.3,8.8,11.2,Steam,Unity,12,18.95,15.82,,0,0.04465520724430115,False,False
+GM785407,Hollow Mirage: Rebirth,Platformer,2025,1,10.0,9.92,1,0,1.0,6.0,0.8,3.9,17.7,Steam,Unity,3,9.15,7.64,,0,0.014547780525367593,False,False
+GM114444,Distant Frontier: Echoes,RPG,2015,1,1.0,5.13,0,0,1.0,11.0,0.9,2.9,84.6,Steam,Unity,12,4.73,3.95,,0,0.015001183550514573,False,False
+GM686817,Astral Tide: Origins,Survival,2020,0,353.0,20.49,1,0,,11.0,46.5,,11.2,Steam,Unreal Engine,7,18.89,15.77,,0,0.06091082093734258,False,False
+GM163347,Gilded Eclipse: Ascension,Strategy,2019,1,8.0,10.0,0,0,0.0,5.0,0.4,8.8,,Steam,Godot,7,9.22,7.7,,0,0.039336954414994865,False,False
+GM368069,Ruby Sentinel: Legacy,Shooter,2016,0,180.0,61.84,1,0,0.0,16.0,18.6,61.3,206.3,Steam,Custom engine,18,57.01,47.61,,0,0.8281068560954755,True,True
+GM695442,Silent Citadel: Exodus,Adventure,2017,1,12.0,15.36,1,0,1.0,3.0,0.5,7.2,10.6,Steam,Unity,16,14.16,11.82,,0,0.04223600741443933,False,False
+GM929433,Misty Skyline: Uprising,Puzzle,2023,1,1.0,10.43,0,0,0.0,5.0,1.3,1.5,2.6,Steam,Unity,3,9.62,8.03,,0,0.0014604523810010652,False,False
+GM603359,Bronze Portal: Beyond,Racing,2017,1,2.0,5.06,1,0,1.0,3.0,1.8,15.6,8.3,Steam,Unity,3,4.67,3.9,,0,0.05778288987956613,False,False
+GM737599,Obsidian Harbor: Odyssey,Adventure,2023,0,308.0,41.51,0,0,1.0,18.0,29.9,29.2,67.5,Steam,Unity,12,38.27,31.96,,0,0.2964600457203846,True,True
+GM835566,Misty Sentinel: Odyssey,Strategy,2012,1,1.0,10.42,0,0,1.0,5.0,0.7,21.5,6.0,Steam,Other,16,9.61,8.02,,0,0.09129670285134356,False,False
+GM516542,Phantom Summit: Rebirth,Shooter,2017,0,48.0,57.68,1,0,,18.0,,43.4,84.4,Steam,Unreal Engine,18,53.18,44.41,,1,0.6528242757010284,True,False
+GM861315,Blazing Summit: Rebirth,Adventure,2018,1,6.0,10.4,0,0,0.0,7.0,4.5,19.5,89.9,Steam,Godot,12,9.59,8.01,,0,0.19743509657516126,False,False
+GM613652,Scarlet Summit: Exodus,Simulation,2022,1,7.0,4.94,0,1,1.0,3.0,1.1,24.8,14.6,Steam,Unity,3,4.55,3.8,,0,0.07901068900780453,False,False
+GM613152,Opal Archipelago: Odyssey,Platformer,2017,1,13.0,10.0,0,0,1.0,2.0,3.2,,12.0,Steam,Unity,7,9.22,7.7,,0,0.03501407898289625,False,False
+GM687391,Astral Depths: Uprising,Racing,2019,1,9.0,10.34,1,0,1.0,5.0,3.2,7.2,,Steam,Unity,3,9.53,7.96,,0,0.037853502426816545,False,False
+GM377152,Twilight Citadel: Reckoning,RPG,2023,1,1.0,10.11,0,0,0.0,6.0,1.2,14.1,20.3,Steam,Godot,12,9.32,7.78,,0,0.09442527290564168,False,False
+GM398306,Silver Grove: Chronicles,Horror,2020,0,52.0,30.98,0,0,1.0,19.0,45.2,30.0,107.5,Steam,Custom engine,18,28.56,23.85,3078.2,0,0.3408398740188013,True,True
+GM573753,Fractured Mirage: Odyssey,RPG,2012,0,117.0,28.76,0,0,1.0,15.0,54.0,10.3,54.2,Steam,Unity,16,26.52,22.14,,0,0.08490437776266399,False,False
+GM157545,Crystal Lotus: Odyssey,Adventure,2025,1,4.0,3.09,0,1,1.0,4.0,0.8,4.7,74.7,Steam,GameMaker,7,2.85,2.38,,0,0.011358394991437253,False,False
+GM772778,Azure Mirage: Exodus,Shooter,2025,1,14.0,15.07,1,0,0.0,7.0,0.8,10.3,9.8,Steam,Unity,16,13.89,11.6,,0,0.11123933146625942,False,False
+GM243975,Faded Meadow: Reckoning,Survival,2019,1,14.0,,0,0,1.0,3.0,,6.9,32.6,Steam,Unreal Engine,16,,,,0,0.028485055615624755,False,False
+GM349480,Amber Orbit: Ascension,Strategy,2021,0,169.0,30.55,0,0,0.0,15.0,5.6,14.3,55.5,Steam,Custom engine,16,28.17,23.52,,0,0.08356899350103236,False,False
+GM788028,Distant Horizon: Odyssey,Adventure,2018,1,4.0,0.0,0,1,1.0,7.0,3.7,16.1,15.2,Steam,GameMaker,7,0.0,0.0,,0,0.02766149021821432,False,False
+GM832237,Silver Legacy: Echoes,Sports,2018,0,198.0,60.35,1,0,1.0,7.0,19.0,23.8,31.5,Steam,Unity,3,55.64,46.46,5688.1,0,0.2522425466752202,True,True
+GM331239,Crimson Fjord: Odyssey,Adventure,2023,1,3.0,4.85,1,0,1.0,2.0,0.7,16.5,20.1,Steam,Unreal Engine,7,4.47,3.73,,0,0.09754881711171648,False,False
+GM370916,Scarlet Haven: Exodus,,2016,0,312.0,20.15,1,0,0.0,17.0,14.6,16.4,91.4,Steam,Custom engine,7,18.58,15.51,,0,0.14301359138584227,False,False
+GM187242,Solar Requiem: Chronicles,Sports,2024,0,83.0,40.35,0,0,0.0,11.0,23.4,29.1,15.3,Steam,Unreal Engine,3,37.2,31.06,,0,0.11012783296715815,False,False
+GM762897,Hollow Oracle: Exodus,Action,2025,1,9.0,9.5,0,1,1.0,6.0,3.2,6.2,6.7,Steam,Other,16,8.76,7.31,,0,0.011187556942429686,False,False
+GM908892,Phantom Dream: Odyssey,Survival,2024,0,73.0,29.83,1,0,1.0,10.0,56.7,10.3,3.9,Steam,Custom engine,16,27.5,22.96,,0,0.03488156021645295,False,False
+GM779069,Scarlet Sanctuary: Ascension,Puzzle,2012,1,1.0,9.88,0,0,1.0,5.0,0.4,19.1,39.6,Steam,Unity,7,9.11,7.61,,0,0.09481742563202852,False,False
+GM212913,Shattered Frontier: Odyssey,Survival,2015,1,7.0,3.11,1,0,1.0,3.0,2.6,4.3,61.0,Steam,Unreal Engine,12,2.87,2.39,,0,0.02506523001056262,False,False
+GM667773,Ruby Wilds: Uprising,RPG,2014,1,12.0,15.71,0,0,1.0,2.0,1.7,4.1,2.8,Steam,Unity,18,14.48,12.09,,0,0.010546658085758885,False,False
+GM851459,Pale Empire: Origins,Shooter,2022,0,230.0,,1,0,1.0,18.0,9.0,,119.3,Steam,Custom engine,16,,,,1,0.6577487027258175,True,False
+GM921885,Ivory Requiem: Echoes,Simulation,2021,1,4.0,10.06,1,0,1.0,7.0,4.0,7.2,19.3,Steam,Godot,3,9.28,7.74,,0,0.04352855120538524,False,False
+GM967528,Dusky Ridge: Beyond,,2021,1,3.0,15.01,0,0,0.0,2.0,0.4,15.8,28.8,Steam,Unreal Engine,7,13.84,11.56,,0,0.07754687306045832,False,False
+GM458713,Crystal Dawn: Beyond,Platformer,2022,1,,2.94,1,1,0.0,3.0,3.7,121.3,46.0,Steam,Custom engine,12,2.71,2.26,,0,0.637053826887925,True,True
+GM708426,Ivory Enclave: Odyssey,Survival,2020,0,251.0,10.24,1,0,1.0,10.0,31.0,11.6,,Steam,Custom engine,7,9.44,7.88,,0,0.06193517586834078,False,False
+GM318983,Velvet Ridge: Beyond,Sports,2016,1,8.0,20.63,0,0,1.0,7.0,2.1,15.5,12.1,Steam,Unity,3,19.02,15.88,,0,0.08230484995047002,False,False
+GM186183,Gilded Haven: Chronicles,,2021,1,11.0,2.98,1,0,0.0,5.0,4.2,10.1,13.0,Steam,Unity,16,2.75,2.29,,0,0.045710232869656926,False,False
+GM799123,Radiant Summit: Uprising,Adventure,2017,0,207.0,28.98,0,0,1.0,11.0,46.0,126.9,67.1,Steam,Unreal Engine,12,26.72,22.31,,1,0.8007202315301373,True,False
+GM811576,Golden Odyssey: Reckoning,Action,2018,0,157.0,57.94,0,0,1.0,10.0,11.1,12.0,35.6,Steam,Unity,12,53.42,44.61,,0,0.09016668807951807,False,False
+GM141631,Velvet Vale: Origins,RPG,2023,0,372.0,49.98,0,0,1.0,16.0,,21.8,406.5,Steam,Unity,18,46.08,38.48,,1,0.4221881644615283,True,False
+GM653115,Distant Lotus: Echoes,Simulation,2022,1,4.0,15.62,0,0,1.0,6.0,2.8,11.9,47.5,Steam,GameMaker,3,14.4,12.03,,1,0.09374353694491987,False,True
+GM180787,Radiant Labyrinth: Origins,Simulation,2020,0,175.0,20.35,1,0,0.0,12.0,19.1,,154.2,Steam,Unreal Engine,12,18.76,15.67,,0,0.4218038257914611,True,True
+GM991785,Bronze Citadel: Chronicles,Racing,2019,1,9.0,19.39,1,0,1.0,11.0,1.8,1.7,7.0,Steam,GameMaker,7,17.88,14.93,,0,0.0052249684894656746,False,False
+GM370323,Crystal Vale: Uprising,Shooter,2024,0,205.0,38.52,0,0,1.0,14.0,7.7,9.5,39.3,Steam,Unreal Engine,16,35.51,29.65,,0,0.06535097477965335,False,False
+GM808612,Blazing Ember: Exodus,RPG,2025,0,157.0,62.31,0,0,0.0,14.0,6.4,7.3,102.0,Steam,GameMaker,12,57.45,47.97,,0,0.05720132391072992,False,False
+GM956087,Bronze Bloom: Awakening,Adventure,2023,0,286.0,48.48,1,0,1.0,13.0,35.0,27.8,62.2,Steam,GameMaker,18,44.7,37.32,,0,0.43768696680726926,True,True
+GM890365,Lunar Constellation: Chronicles,Puzzle,2019,1,3.0,20.34,0,1,1.0,6.0,2.2,15.1,34.6,Steam,Custom engine,7,18.75,15.66,56.0,0,0.06254054412758575,False,False
+GM941162,Neon Odyssey: Reckoning,RPG,2024,0,226.0,41.04,1,0,1.0,12.0,9.8,5.1,,Steam,Unreal Engine,16,37.84,31.59,,0,0.0304253053698843,False,False
+GM674791,Stellar Sentinel: Origins,Adventure,2021,1,3.0,4.84,0,0,1.0,5.0,1.1,,17.3,Steam,Unity,7,4.46,3.73,,0,0.04096703366215164,False,False
+GM382264,Opal Orbit: Uprising,RPG,2020,1,5.0,5.16,1,0,1.0,5.0,2.2,2.2,14.8,Steam,Unity,16,4.76,3.97,,0,0.011782547416108041,False,False
+GM662775,Sable Gateway: Chronicles,Shooter,2022,1,3.0,14.26,1,1,0.0,3.0,1.1,5.8,26.2,Steam,Unity,16,13.15,10.98,,0,0.043702591130413485,False,False
+GM896766,Phantom Legacy: Origins,Strategy,2015,1,3.0,10.44,0,1,1.0,6.0,1.3,12.6,29.0,Steam,Unreal Engine,12,9.63,8.04,,0,0.06960585054398755,False,False
+GM590447,Crimson Beacon: Chronicles,Platformer,2018,1,5.0,14.45,0,0,1.0,5.0,1.9,11.0,86.0,Steam,Unity,3,13.32,11.12,,1,0.0898658842309408,False,True
+GM571571,Ivory Lighthouse: Ascension,Adventure,2022,1,1.0,19.33,1,0,1.0,4.0,2.6,64.6,131.1,Steam,Unity,12,17.82,14.88,,1,0.8079116366522421,True,False
+GM702927,Violet Voyage: Odyssey,RPG,2015,1,13.0,14.31,1,1,1.0,6.0,0.8,19.7,17.4,Steam,Unreal Engine,18,13.19,11.02,,0,0.19392770926693847,False,False
+GM966871,Winter Compass: Chronicles,Action,2022,1,6.0,4.78,0,1,1.0,5.0,1.2,10.6,33.9,Steam,Godot,12,4.41,3.68,,0,0.0495396025149563,False,False
+GM387951,Hollow Beacon: Exodus,,2018,0,208.0,,1,0,1.0,13.0,32.3,32.9,420.2,Steam,Unreal Engine,12,,,5815.1,1,0.6635548934334358,True,False
+GM152910,Silent Spire: Legacy,Puzzle,2023,0,211.0,20.28,1,1,1.0,14.0,11.1,19.9,33.6,Steam,GameMaker,12,18.7,15.61,,0,0.1031121052724268,False,False
+GM500931,Violet Voyage: Exodus,Strategy,2015,1,4.0,4.98,0,0,1.0,4.0,1.3,2.0,21.4,Steam,Unity,7,4.59,3.83,,0,0.005204395894054558,False,False
+GM203222,Marble Bastion: Awakening,Strategy,2017,1,10.0,0.0,0,1,0.0,3.0,0.3,15.7,,Steam,Unity,7,0.0,0.0,,0,0.028524836223220315,False,False
+GM592824,Blazing Mirage: Reckoning,Shooter,2025,1,5.0,9.71,1,0,1.0,5.0,2.9,123.1,147.9,Steam,Unity,16,8.95,7.48,,1,0.9548889939332501,True,False
+GM630868,Rogue Compass: Chronicles,Strategy,2012,1,9.0,9.99,1,0,0.0,3.0,0.4,8.8,21.8,Steam,Unity,16,9.21,7.69,,1,0.0647284272010651,False,True
+GM101601,Fractured Compass: Legacy,Adventure,2012,1,3.0,0.0,0,0,1.0,6.0,1.3,13.2,65.2,Steam,Custom engine,18,0.0,0.0,,0,0.04843953819243211,False,False
+GM613462,Crimson Grove: Odyssey,Horror,2022,0,174.0,59.2,0,0,1.0,14.0,41.3,14.7,149.4,Steam,Unity,16,54.58,45.58,,0,0.21396122346838292,True,True
+GM327864,Sable Crown: Legacy,Simulation,2021,0,180.0,28.77,1,1,1.0,12.0,15.9,156.4,168.6,Steam,Unity,7,26.53,22.15,,0,0.8902314211309968,True,True
+GM410286,Twilight Ridge: Exodus,RPG,2022,1,7.0,5.23,0,0,1.0,7.0,3.2,20.4,,Steam,Unity,12,4.82,4.03,,0,0.17670361257366574,False,False
+GM306514,Marble Wilds: Odyssey,Survival,2022,1,13.0,20.32,1,0,1.0,7.0,,7.5,89.7,Steam,Unreal Engine,16,18.73,15.64,,0,0.10860146197221413,False,False
+GM391676,Velvet Trail: Odyssey,Simulation,2021,0,177.0,52.24,0,0,0.0,11.0,24.1,44.8,44.0,Steam,Unity,3,48.16,40.22,,1,0.3232324057622483,True,False
+GM806825,Stormbound Vale: Chronicles,Strategy,2025,1,12.0,0.0,0,0,0.0,5.0,1.1,,11.7,Steam,GameMaker,7,0.0,0.0,,1,0.017785326538463042,False,True
+GM244436,Silver Harbor: Rebirth,Shooter,2019,0,364.0,20.07,1,0,1.0,12.0,25.2,2.6,7.4,Steam,Unreal Engine,16,18.5,15.45,,0,0.009473067855215948,False,False
+GM695766,Celestial Constellation: Beyond,Racing,2024,1,13.0,10.07,1,0,1.0,3.0,1.1,11.0,49.0,Steam,Custom engine,7,9.28,7.75,,0,0.0852035265524771,False,False
+GM359262,Electric Spire: Echoes,Horror,2023,1,4.0,10.01,0,1,1.0,4.0,0.5,2.0,40.3,Steam,Unity,12,9.23,7.71,,0,0.006131431811802273,False,False
+GM912326,Neon Dawn: Awakening,Shooter,2020,1,7.0,10.29,1,0,0.0,8.0,0.8,69.2,100.0,Steam,Godot,16,9.49,7.92,,1,0.8485756781377759,True,False
+GM978494,Golden Crown: Awakening,Action,2021,0,298.0,39.14,0,0,0.0,16.0,17.2,110.4,181.7,Steam,Other,18,36.09,30.13,,1,0.8326738712338602,True,False
+GM772171,Distant Prism: Exodus,RPG,2018,1,11.0,15.05,0,1,1.0,6.0,0.8,15.5,37.6,Steam,Custom engine,12,13.88,11.59,,0,0.11259932391790099,False,False
+GM808728,Hollow Skyline: Ascension,Strategy,2021,1,9.0,0.0,1,0,1.0,1.0,1.0,2.3,6.5,Steam,Godot,12,0.0,0.0,,0,0.004163213026174329,False,False
+GM309465,Jade Fjord: Origins,Sports,2015,0,233.0,51.32,1,0,1.0,20.0,41.4,26.9,53.1,Steam,Custom engine,12,47.32,39.51,,0,0.31170577832299506,True,True
+GM984867,Silent Grove: Reckoning,RPG,2025,0,137.0,51.01,1,0,1.0,11.0,41.1,5.7,32.1,Steam,Unity,16,47.03,39.27,,0,0.05308642694690956,False,False
+GM130307,Cinder Lotus: Odyssey,Action,2018,0,244.0,50.17,0,0,1.0,13.0,10.5,55.9,138.2,Steam,Custom engine,16,46.26,38.62,,1,0.6331565923731484,True,False
+GM669829,Cinder Orbit: Legacy,Adventure,2018,1,12.0,19.27,1,0,0.0,8.0,3.5,3.5,13.4,Steam,Unity,7,17.77,14.84,,0,0.014000106984627655,False,False
+GM696472,Jade Nexus: Rebirth,,2015,0,346.0,58.37,1,0,0.0,13.0,4.6,41.8,67.8,Steam,Unreal Engine,12,53.82,44.94,,0,0.4934505371279471,True,True
+GM651532,Hidden Passage: Exodus,Puzzle,2019,0,355.0,30.65,1,0,0.0,10.0,35.1,1.8,3.4,Steam,GameMaker,7,28.26,23.6,8699.0,0,0.002742446060982483,False,False
+GM896558,Faded Zenith: Origins,Action,2013,0,241.0,9.81,0,0,0.0,13.0,29.5,61.3,79.9,Steam,Custom engine,12,9.04,7.55,2866.1,0,0.4526731931141843,True,True
+GM603199,Velvet Nexus: Echoes,Survival,2025,0,360.0,10.04,1,0,1.0,4.0,64.1,4.9,10.6,Steam,Unity,3,9.26,7.73,14573.6,0,0.012846072032830953,False,False
+GM174424,Radiant Wilds: Legacy,Platformer,2012,0,66.0,30.03,0,0,1.0,18.0,12.6,152.6,306.0,Steam,Unreal Engine,3,27.69,23.12,,1,0.873538196880886,True,False
+GM858302,Crystal Voyage: Ascension,Survival,2017,0,46.0,19.8,1,0,1.0,6.0,21.6,94.7,42.9,Steam,Unreal Engine,18,18.26,15.24,,1,0.7595958683370826,True,False
+GM788344,Scarlet Circuit: Chronicles,RPG,2025,1,6.0,9.73,0,1,0.0,6.0,1.6,2.3,6.2,Steam,Godot,16,8.97,7.49,,0,0.0033591538259214156,False,False
+GM547739,Electric Compass: Origins,Horror,2018,1,10.0,15.61,0,1,1.0,3.0,,61.1,75.8,Steam,Custom engine,18,14.39,12.02,,1,0.5730342460632321,True,False
+GM548704,Cinder Legacy: Chronicles,Action,2021,0,287.0,28.7,0,0,1.0,11.0,46.2,30.4,486.7,Steam,Custom engine,16,26.46,22.09,,1,0.5088497517442263,True,False
+GM523508,Amber Horizon: Rebirth,Adventure,2017,1,10.0,3.01,1,0,1.0,3.0,1.1,26.2,9.5,Steam,Unity,12,2.78,2.32,,0,0.1777161398888722,False,False
+GM258283,Stormbound Constellation: Origins,Horror,2025,0,263.0,51.35,0,0,1.0,17.0,46.0,4.1,2.8,Steam,Unity,18,47.34,39.53,,0,0.008204496538224068,False,False
+GM390553,Distant Dunes: Legacy,Shooter,2019,1,11.0,14.83,1,1,1.0,3.0,0.7,13.9,144.2,Steam,Unity,7,13.67,11.42,180.8,0,0.33321210231394527,True,True
+GM682184,Obsidian Requiem: Beyond,Horror,2022,0,233.0,30.87,0,0,0.0,10.0,8.4,8.1,,Steam,Godot,16,28.46,23.77,,0,0.02984481316046783,False,False
+GM106827,Astral Trail: Exodus,Survival,2019,1,5.0,14.35,0,0,1.0,2.0,0.7,4.3,11.1,Steam,Unreal Engine,16,13.23,11.05,102.8,0,0.010635091180351126,False,False
+GM126838,Jade Dominion: Chronicles,Horror,2025,1,10.0,5.0,0,0,0.0,5.0,0.8,4.1,197.8,Steam,Unity,18,4.61,3.85,,0,0.023014939568041702,False,False
+GM891461,Wild Trail: Legacy,Action,2019,1,,0.0,0,0,0.0,5.0,5.2,1.6,12.5,Steam,Unreal Engine,12,0.0,0.0,,0,0.0020518727102806704,False,False
+GM122170,Radiant Garden: Chronicles,Strategy,2024,0,58.0,19.33,0,0,0.0,11.0,75.6,38.2,,Steam,Unity,12,17.82,14.88,,1,0.3431928102608442,True,False
+GM869154,Stellar Constellation: Beyond,Adventure,2012,1,15.0,15.01,0,1,1.0,6.0,0.7,4.2,15.5,Steam,Unity,16,13.84,11.56,,0,0.009243784126688416,False,False
+GM412796,Stellar Grove: Chronicles,,2014,0,306.0,19.06,0,0,0.0,13.0,32.2,16.5,80.5,Steam,Unreal Engine,12,17.57,14.67,,0,0.09068752737444491,False,False
+GM981537,Pale Legacy: Odyssey,Sports,2024,0,48.0,62.77,1,0,1.0,11.0,47.1,10.1,89.3,Steam,Custom engine,3,57.87,48.32,,0,0.09143100694654806,False,False
+GM724579,Misty Fjord: Legacy,Action,2020,1,,9.67,0,0,0.0,5.0,2.4,19.9,146.4,Steam,Unreal Engine,16,8.92,7.44,,1,0.20350143936026838,True,False
+GM337281,Ivory Shores: Odyssey,Puzzle,2022,1,8.0,2.85,0,0,1.0,1.0,2.6,36.7,,Steam,Other,3,2.63,2.19,,0,0.19854799778433327,False,False
+GM807734,Bronze Moon: Legacy,Sports,2012,0,142.0,41.13,1,0,1.0,18.0,34.6,,,Steam,Unreal Engine,3,37.92,31.66,,0,0.2501021326258179,True,True
+GM188724,Blazing Compass: Reckoning,Survival,2025,1,10.0,5.15,0,0,0.0,2.0,0.4,4.5,11.8,Steam,Unreal Engine,16,4.75,3.96,,0,0.0066297250577706125,False,False
+GM853689,Shattered Mirage: Origins,Strategy,2021,1,3.0,5.06,0,1,0.0,11.0,1.5,2.0,8.4,Steam,Unity,3,4.67,3.9,,0,0.002029606555054182,False,False
+GM974199,Hidden Frontier: Beyond,Action,2024,1,2.0,2.88,1,0,0.0,7.0,2.6,24.0,769.3,Steam,Other,12,2.66,2.22,,0,0.3941671018081232,True,True
+GM970614,Dusky Dunes: Ascension,RPG,2022,1,7.0,3.05,1,1,1.0,5.0,4.1,12.0,31.5,Steam,Unreal Engine,7,2.81,2.35,,0,0.07364209779368519,False,False
+GM284385,Jade Labyrinth: Chronicles,Shooter,2020,1,4.0,14.47,1,0,0.0,4.0,2.4,8.9,77.7,Steam,Custom engine,18,13.34,11.14,,0,0.16056477331818564,False,False
+GM284586,Silver Temple: Exodus,Strategy,2015,1,12.0,9.8,0,0,0.0,5.0,1.4,8.0,16.9,Steam,GameMaker,12,9.04,7.54,,0,0.03380183366296719,False,False
+GM202077,Fractured Fjord: Awakening,RPG,2021,1,9.0,9.96,0,1,1.0,8.0,4.7,13.4,39.6,Steam,Unity,16,9.18,7.67,,0,0.11579751902839082,False,False
+GM148265,Hollow Citadel: Ascension,RPG,2022,0,369.0,19.33,0,1,0.0,17.0,38.3,18.8,25.0,Steam,Custom engine,16,17.82,14.88,,0,0.0632873171769469,False,False
+GM827013,Faded Nexus: Beyond,Platformer,2012,1,3.0,9.93,1,0,1.0,1.0,4.0,14.0,36.0,Steam,Unity,3,9.16,7.64,,0,0.13420822731863302,False,False
+GM706202,Marble Sanctuary: Odyssey,Puzzle,2025,0,356.0,39.69,0,1,1.0,13.0,52.7,52.5,271.1,Steam,Unity,7,36.59,30.56,,0,0.5125885246221358,True,True
+GM495230,Shattered Haven: Odyssey,Shooter,2018,1,4.0,14.88,1,0,1.0,4.0,2.2,49.9,,Steam,Unity,16,13.72,11.46,,1,0.8154293915972181,True,False
+GM493293,Crystal Moon: Odyssey,Simulation,2025,1,7.0,10.3,1,0,1.0,4.0,,1.8,6.7,Steam,Unity,12,9.5,7.93,,0,0.00427391635584202,False,False
+GM106877,Fractured Horizon: Odyssey,Horror,2020,1,5.0,15.13,0,1,1.0,7.0,0.4,2.8,4.3,Steam,Unity,12,13.95,11.65,324.9,0,0.004465145042707028,False,False
+GM618595,Electric Nexus: Echoes,Survival,2014,1,5.0,2.97,1,1,1.0,6.0,1.1,0.3,1.0,Steam,Custom engine,18,2.74,2.29,,0,0.0010330339927890066,False,False
+GM746958,Gilded Moon: Uprising,Platformer,2025,1,13.0,3.04,0,0,1.0,2.0,2.7,2.4,6.8,Steam,Unity,7,2.8,2.34,,0,0.0027769202598066454,False,False
+GM619471,Stellar Rift: Ascension,Puzzle,2023,0,381.0,49.56,0,0,0.0,14.0,34.5,201.2,515.6,Steam,Godot,3,45.69,38.15,,1,0.9368767122776864,True,False
+GM947692,Obsidian Dominion: Beyond,Adventure,2022,1,,20.86,0,0,1.0,6.0,3.3,1.6,2.0,Steam,Unreal Engine,12,19.23,16.06,,0,0.0025796105404272997,False,False
+GM833780,Blazing Compass: Rebirth,Shooter,2018,0,306.0,10.14,1,1,1.0,,34.0,100.6,176.5,Steam,Unreal Engine,16,9.35,7.81,11478.5,1,0.8722003193042933,True,False
+GM725999,Gilded Mirage: Awakening,Puzzle,2012,1,7.0,14.45,0,1,1.0,2.0,0.5,3.9,25.9,Steam,GameMaker,3,13.32,11.12,,0,0.006724075178121057,False,False
+GM993416,Distant Constellation: Beyond,Horror,2022,0,248.0,30.58,0,0,1.0,13.0,9.0,12.6,57.5,Steam,Custom engine,18,28.19,23.54,,0,0.09517270486646845,False,False
+GM715418,Wild Haven: Reckoning,Simulation,2023,0,220.0,19.44,1,0,1.0,16.0,22.3,16.0,23.4,Steam,Unity,3,17.92,14.97,,0,0.10109338670250081,False,False
+GM270685,Rogue Sanctuary: Awakening,Puzzle,2024,1,12.0,2.86,0,1,0.0,4.0,1.1,7.5,34.4,Steam,Unity,3,2.64,2.2,,0,0.008962660091553575,False,False
+GM101773,Marble Dunes: Echoes,Shooter,2021,0,172.0,19.25,1,0,1.0,14.0,11.8,4.8,25.9,Steam,Custom engine,12,17.75,14.82,,0,0.026581048728284568,False,False
+GM257753,Opal Eclipse: Legacy,Simulation,2019,0,233.0,,0,0,1.0,12.0,4.0,23.7,514.3,Steam,Unity,12,,,,1,0.3405066410640117,True,False
+GM237570,Stormbound Depths: Chronicles,Platformer,2013,0,309.0,61.02,0,0,1.0,13.0,17.9,,94.0,Steam,Unity,7,56.26,46.98,,1,0.3200643882455143,True,False
+GM395554,Phantom Beacon: Reckoning,Adventure,2015,1,1.0,9.69,0,0,1.0,5.0,2.0,7.2,103.4,Steam,Godot,12,8.93,7.46,,0,0.05105969633877112,False,False
+GM285828,Stormbound Orbit: Exodus,Strategy,2024,1,3.0,4.95,0,1,0.0,5.0,0.3,7.8,14.1,Steam,Other,12,4.56,3.81,,0,0.012214165199938164,False,False
+GM788146,Scarlet Archipelago: Echoes,Adventure,2017,1,2.0,15.26,1,0,0.0,6.0,4.8,,6.4,Steam,Unity,7,14.07,11.75,,0,0.036919811092877716,False,False
+GM223271,Misty Prism: Reckoning,Simulation,2012,0,36.0,41.69,1,0,1.0,16.0,82.6,18.9,26.0,Steam,Unreal Engine,7,38.44,32.1,,0,0.13973612060258103,False,False
+GM127765,Bronze Bastion: Legacy,Puzzle,2016,0,200.0,30.66,0,0,0.0,13.0,19.2,31.6,217.7,Steam,Other,3,28.27,23.6,,1,0.2128783705705241,True,False
+GM175893,Sable Requiem: Rebirth,Sports,2020,1,3.0,9.92,0,0,1.0,6.0,3.6,23.7,73.9,Steam,Unity,7,9.15,7.64,,1,0.21632130545505046,True,False
+GM680962,Astral Rift: Reckoning,Action,2023,0,112.0,28.51,1,0,0.0,9.0,23.3,16.8,13.4,Steam,Unreal Engine,12,26.29,21.95,,0,0.1025819429393919,False,False
+GM528104,Marble Crown: Rebirth,Survival,2025,0,177.0,51.0,1,0,0.0,,10.5,5.6,14.0,Steam,Unity,18,47.02,39.26,,0,0.022963392538169515,False,False
+GM272121,Echoing Bastion: Origins,RPG,2022,1,3.0,,0,1,0.0,3.0,1.4,11.4,40.1,Steam,Unreal Engine,12,,,,0,0.049047685299427005,False,False
+GM490433,Velvet Nexus: Exodus,Horror,2025,1,15.0,-9.99,0,1,1.0,3.0,1.1,86.6,176.2,Steam,Unreal Engine,16,-9.21,-7.69,,0,0.746134406150405,True,True
+GM423380,Opal Dunes: Beyond,Action,2017,0,188.0,59.62,0,0,1.0,14.0,22.9,2.1,4.2,Steam,Unreal Engine,16,54.97,45.9,6316.0,0,0.0045904479219329615,False,False
+GM154186,Misty Temple: Chronicles,Sports,2022,0,164.0,58.05,1,0,1.0,16.0,10.0,8.3,11.6,Steam,Unreal Engine,3,53.52,44.69,,0,0.031047659417697826,False,False
+GM255121,Wild Haven: Ascension,RPG,2017,1,12.0,9.85,1,0,1.0,3.0,1.1,9.8,7.9,Steam,Custom engine,16,9.08,7.58,,0,0.06465565875550604,False,False
+GM118748,Amber Citadel: Exodus,Strategy,2023,1,2.0,3.03,0,0,1.0,,0.8,49.9,113.9,Steam,Unity,3,2.79,2.33,,1,0.4774532672004951,True,False
+GM224916,Gilded Frontier: Exodus,Horror,2022,0,171.0,57.14,0,0,1.0,7.0,19.7,18.2,,Steam,Unreal Engine,16,52.68,43.99,,0,0.15207879556904963,False,False
+GM631196,Glass Archipelago: Rebirth,RPG,2023,0,154.0,29.82,0,0,1.0,21.0,12.7,5.3,17.7,Steam,Unity,16,27.49,22.96,,0,0.01738391026750067,False,False
+GM903715,Echoing Warden: Reckoning,Horror,2025,0,322.0,57.77,1,0,0.0,14.0,18.2,10.8,16.5,Steam,Unreal Engine,16,53.26,44.47,,0,0.06691101669755421,False,False
+GM136671,Ivory Wilds: Chronicles,Platformer,2016,1,10.0,2.97,0,0,0.0,7.0,1.0,6.0,33.5,Steam,GameMaker,3,2.74,2.29,,0,0.011534345561898675,False,False
+GM803511,Glass Ember: Origins,Simulation,2023,1,10.0,15.16,1,0,0.0,4.0,0.8,14.0,18.1,Steam,Unity,3,13.98,11.67,,0,0.09784272387209937,False,False
+GM498249,Phantom Rift: Rebirth,Shooter,2021,1,2.0,0.0,1,0,1.0,4.0,3.2,5.5,9.5,Steam,Unity,18,0.0,0.0,,0,0.02079421134745394,False,False
+GM646575,Silver Requiem: Reckoning,RPG,2016,1,3.0,4.9,0,0,0.0,4.0,2.9,11.6,30.7,Steam,Unity,16,4.52,3.77,,0,0.057447192038641175,False,False
+GM398197,Azure Nexus: Beyond,,2014,1,12.0,14.72,0,0,1.0,5.0,1.2,12.4,18.7,Steam,Unity,18,13.57,11.33,,1,0.08822998477581093,False,True
+GM441051,Hidden Temple: Reckoning,Platformer,2025,1,1.0,10.32,1,0,1.0,5.0,4.0,6.5,30.6,Steam,Custom engine,7,9.51,7.94,,0,0.031562099266857865,False,False
+GM139970,Velvet Sentinel: Uprising,Simulation,2025,1,11.0,9.91,0,1,0.0,9.0,6.4,26.0,,Steam,GameMaker,7,9.14,7.63,,0,0.15530224824667826,False,False
+GM590801,Solar Lighthouse: Legacy,Platformer,2025,1,3.0,15.44,0,0,0.0,6.0,2.3,48.6,12.6,Steam,Other,12,14.24,11.89,,0,0.2824767802203901,True,True
+GM951405,Amber Rift: Ascension,Action,2018,1,4.0,0.0,0,1,1.0,3.0,2.2,22.6,175.5,Steam,Unreal Engine,16,0.0,0.0,,0,0.10392101088333965,False,False
+GM254974,Stellar Labyrinth: Awakening,,2015,1,1.0,19.18,0,1,1.0,13.0,1.3,11.0,6.3,Steam,Unreal Engine,12,17.68,14.77,,0,0.026945934115760774,False,False
+GM730692,Obsidian Garden: Rebirth,Action,2012,1,,0.0,0,0,1.0,4.0,1.4,7.9,3.5,Steam,Unity,16,0.0,0.0,,0,0.009950139096914758,False,False
+GM280273,Phantom Dunes: Rebirth,Action,2019,0,207.0,20.07,0,0,1.0,17.0,24.5,3.4,2.3,Steam,Unity,18,18.5,15.45,,0,0.0046281425283876505,False,False
+GM335380,Crimson Sentinel: Ascension,Sports,2025,0,156.0,20.83,1,0,0.0,10.0,11.1,7.7,58.8,Steam,Other,16,19.2,16.04,,0,0.03748328434133524,False,False
+GM288718,Phantom Summit: Chronicles,RPG,2017,1,6.0,3.07,0,0,0.0,3.0,3.3,6.1,67.8,Steam,Unity,16,2.83,2.36,,0,0.029346159646458897,False,False
+GM772328,Blazing Eclipse: Origins,Platformer,2023,1,13.0,9.94,0,1,1.0,4.0,1.6,25.6,6.8,Steam,Unity,7,9.16,7.65,,0,0.08233854785007974,False,False
+GM621159,Ruby Crown: Uprising,Sports,2017,0,109.0,62.93,1,1,1.0,12.0,50.2,247.2,326.2,Steam,Custom engine,3,58.02,48.45,,1,0.9511507176838678,True,False
+GM871227,Crimson Labyrinth: Exodus,Platformer,2023,1,1.0,10.12,1,1,0.0,6.0,1.0,24.9,44.0,Steam,Unity,3,9.33,7.79,,0,0.16128437911331087,False,False
+GM837046,Dusky Lighthouse: Awakening,RPG,2018,1,5.0,10.38,1,0,0.0,9.0,2.2,5.3,,Steam,Unreal Engine,12,9.57,7.99,,0,0.028731136408046795,False,False
+GM772195,Misty Sanctuary: Beyond,Strategy,2025,1,5.0,15.58,0,0,1.0,7.0,3.1,3.6,36.6,Steam,Unity,7,14.36,11.99,,0,0.0190598254244752,False,False
+GM978339,Neon Lotus: Origins,Strategy,2023,1,9.0,10.39,0,0,1.0,6.0,3.6,17.5,67.4,Steam,Unity,12,9.58,8.0,,0,0.22335875204218153,True,True
+GM222806,Velvet Dunes: Origins,Adventure,2024,1,6.0,9.79,0,0,1.0,6.0,2.1,7.6,,Steam,Unity,3,9.03,7.54,,0,0.027752951694951816,False,False
+GM964219,Velvet Zenith: Rebirth,Strategy,2024,1,,10.32,1,0,1.0,7.0,3.2,22.0,65.7,Steam,Unreal Engine,12,9.51,7.94,,1,0.34482203798413286,True,False
+GM406429,Sable Citadel: Ascension,Action,2018,0,100.0,,0,0,0.0,16.0,29.8,11.5,295.3,Steam,Unreal Engine,16,,,,0,0.12260605701012162,False,False
+GM522579,Silent Frontier: Origins,Puzzle,2023,1,4.0,2.98,0,1,0.0,6.0,2.1,,182.3,Steam,Unity,3,2.75,2.29,,1,0.14753783024865885,False,True
+GM388260,Misty Horizon: Chronicles,Platformer,2021,1,8.0,14.26,0,1,1.0,3.0,1.4,57.0,88.3,Steam,Unity,7,13.15,10.98,,0,0.5120157550082518,True,True
+GM557546,Opal Outpost: Origins,Simulation,2023,1,13.0,4.8,0,0,0.0,4.0,1.9,7.2,,Steam,Godot,3,4.43,3.7,,0,0.015478818093995953,False,False
+GM956178,Shattered Circuit: Uprising,Action,2024,0,170.0,39.45,0,0,1.0,10.0,9.7,2.6,122.3,Steam,Custom engine,18,36.37,30.37,,0,0.014016429988803796,False,False
+GM176720,Gilded Empire: Odyssey,RPG,2015,1,6.0,15.32,0,0,1.0,4.0,1.4,35.5,108.5,Steam,Other,16,14.12,11.79,,1,0.5151068570649903,True,False
+GM133162,Hidden Horizon: Beyond,Platformer,2025,0,394.0,29.39,0,0,1.0,15.0,14.4,17.8,177.1,Steam,Custom engine,3,27.1,22.63,,0,0.13028455045546627,False,False
+GM411610,Astral Compass: Origins,Platformer,2014,0,388.0,38.09,1,0,0.0,12.0,23.5,64.6,,Steam,Unity,3,35.12,29.32,,1,0.6582569095779929,True,False
+GM350164,Blazing Haven: Origins,Shooter,2022,1,6.0,0.0,0,0,1.0,7.0,1.1,34.0,5.7,Steam,Godot,12,0.0,0.0,,0,0.14575891432024807,False,False
+GM354065,Violet Meadow: Legacy,Strategy,2016,0,343.0,61.1,1,0,1.0,12.0,34.3,31.3,32.5,Steam,Unity,3,56.33,47.04,,0,0.45965846264552357,True,True
+GM640060,Solar Shores: Ascension,Platformer,2015,1,3.0,4.77,0,0,0.0,2.0,2.5,81.0,93.3,Steam,Custom engine,7,4.4,3.67,,1,0.49602844980412053,True,False
+GM158290,Golden Empire: Rebirth,RPG,2023,1,7.0,19.45,0,1,0.0,8.0,2.4,,29.2,Steam,Unreal Engine,16,17.93,14.97,,0,0.0800212882278187,False,False
+GM514331,Radiant Mirage: Ascension,Survival,2017,1,3.0,10.47,0,0,1.0,9.0,0.5,19.7,11.1,Steam,Unity,16,9.65,8.06,,0,0.11650765476313454,False,False
+GM333320,Velvet Lagoon: Odyssey,Racing,2018,0,141.0,57.23,1,0,1.0,17.0,29.8,54.2,,Steam,Unreal Engine,3,52.76,44.06,,1,0.6181885509943441,True,False
+GM713347,Misty Warden: Odyssey,Simulation,2019,0,311.0,51.3,1,0,1.0,10.0,26.6,22.1,342.1,Steam,Unreal Engine,12,47.3,39.49,,1,0.3998296290363907,True,False
+GM328673,Wandering Dream: Legacy,Shooter,2015,1,9.0,4.83,1,0,0.0,5.0,2.0,2.9,20.8,Steam,Unreal Engine,16,4.45,3.72,,0,0.015639460956109623,False,False
+GM367646,Jade Citadel: Uprising,Survival,2020,0,294.0,58.86,1,0,0.0,11.0,8.2,51.0,665.2,Steam,Unreal Engine,16,54.27,45.31,,1,0.8019641535610975,True,False
+GM627628,Blazing Meadow: Echoes,Adventure,2016,1,10.0,15.15,1,0,0.0,5.0,0.6,4.6,3.5,Steam,Unreal Engine,7,13.97,11.66,,0,0.008693767894815047,False,False
+GM112920,Marble Temple: Origins,Simulation,2018,0,306.0,48.38,0,0,1.0,11.0,34.2,40.2,83.4,Steam,Custom engine,7,44.6,37.25,,1,0.37010893100747866,True,False
+GM573219,Lunar Zenith: Uprising,Simulation,2013,1,7.0,9.96,0,0,0.0,4.0,2.9,23.9,2.5,Steam,Unity,3,9.18,7.67,,0,0.06017422427391154,False,False
+GM407872,Dusky Vale: Rebirth,Shooter,2021,0,253.0,29.26,1,0,1.0,13.0,17.8,46.0,64.0,Steam,Unity,18,26.98,22.53,,1,0.7186639975240967,True,False
+GM930348,Neon Frontier: Origins,Horror,2018,0,174.0,59.16,0,0,1.0,11.0,67.4,53.7,,Steam,Unreal Engine,18,54.54,45.54,,1,0.636616859597808,True,False
+GM501160,Wild Shores: Origins,Action,2018,0,367.0,38.34,0,1,1.0,11.0,6.9,88.5,13.1,Steam,Unreal Engine,16,35.35,29.52,,0,0.496583420641127,True,True
+GM805605,Solar Ember: Awakening,Action,2021,1,3.0,10.16,0,0,0.0,7.0,2.0,12.5,9.5,Steam,GameMaker,12,9.37,7.82,,0,0.06743610818970586,False,False
+GM515426,Solar Circuit: Origins,Platformer,2018,0,136.0,38.19,0,0,0.0,19.0,9.0,,323.1,Steam,Custom engine,12,35.21,29.4,,0,0.5339708534499206,True,True
+GM832076,Hidden Lagoon: Chronicles,Puzzle,2024,1,9.0,15.15,0,1,0.0,6.0,1.8,127.5,33.9,Steam,GameMaker,3,13.97,11.66,,0,0.6673530050478169,True,True
+GM851100,Echoing Temple: Reckoning,Shooter,2021,1,14.0,20.01,1,1,1.0,7.0,2.5,,132.0,Steam,Unity,18,18.45,15.4,,0,0.6192580031278206,True,True
+GM305490,Azure Portal: Odyssey,Shooter,2016,1,1.0,0.0,0,0,1.0,5.0,1.4,4.8,18.9,Steam,Unity,16,0.0,0.0,,0,0.010399698264045507,False,False
+GM980860,Golden Summit: Origins,Racing,2016,0,389.0,31.26,1,0,,6.0,143.9,13.0,8.7,Steam,Unreal Engine,7,28.82,24.07,,1,0.04312541992133787,False,True
+GM699040,Shattered Spire: Chronicles,Horror,2015,0,201.0,40.84,1,0,1.0,13.0,16.5,8.1,610.3,Steam,Custom engine,16,37.65,31.44,,1,0.17353378112197432,False,True
+GM629407,Rogue Warden: Awakening,Racing,2025,0,294.0,31.17,1,0,0.0,8.0,28.8,19.8,89.7,Steam,Unity,7,28.74,24.0,12956.6,1,0.19323450170409145,False,True
+GM381043,Silent Voyage: Legacy,RPG,2024,1,1.0,2.93,1,0,1.0,5.0,1.3,10.4,9.7,Steam,Other,16,2.7,2.26,,0,0.047928372973608774,False,False
+GM542044,Fractured Compass: Beyond,Survival,2015,1,11.0,14.94,0,0,1.0,3.0,5.5,,35.6,Steam,Unity,16,13.77,11.5,,0,0.14396049383453108,False,False
+GM300561,Electric Gateway: Chronicles,Strategy,2015,1,6.0,5.2,0,1,1.0,3.0,1.3,3.5,23.4,Steam,Unity,12,4.79,4.0,,0,0.008119740961085998,False,False
+GM134943,Golden Sentinel: Ascension,Strategy,2013,1,12.0,9.86,0,0,1.0,8.0,1.4,27.4,133.3,Steam,Unity,3,9.09,7.59,,0,0.3975372664312684,True,True
+GM247658,Silent Requiem: Beyond,Platformer,2018,1,12.0,3.03,0,1,0.0,8.0,2.3,4.0,11.1,Steam,Unreal Engine,7,2.79,2.33,,0,0.00277613581262963,False,False
+GM919056,Echoing Dominion: Origins,Shooter,2019,1,13.0,10.01,1,1,1.0,,3.4,9.5,401.0,Steam,Godot,12,9.23,7.71,,1,0.2857073417853271,True,False
+GM968770,Celestial Grove: Echoes,RPG,2025,0,192.0,30.06,0,0,0.0,9.0,71.1,17.8,31.3,Steam,Unreal Engine,12,27.71,23.14,,0,0.10003231772779533,False,False
+GM592716,Phantom Trail: Chronicles,Action,2012,1,6.0,3.12,1,0,1.0,4.0,1.5,4.4,9.0,Steam,Unity,12,2.88,2.4,,0,0.015370392833847335,False,False
+GM506282,Distant Voyage: Legacy,Platformer,2015,0,211.0,40.5,0,0,0.0,14.0,19.2,16.0,26.3,Steam,Custom engine,3,37.34,31.18,,0,0.049903947142758316,False,False
+GM304745,Faded Frontier: Chronicles,Action,2015,1,7.0,19.01,0,0,0.0,5.0,1.6,12.2,67.0,Steam,Unity,16,17.53,14.63,,0,0.14218843566670353,False,False
+GM486023,Phantom Shard: Uprising,Simulation,2022,1,7.0,4.94,1,0,0.0,5.0,3.1,76.5,-50.0,Steam,Unity,3,4.55,3.8,,1,0.6566699183458502,True,False
+GM372492,Faded Shard: Origins,Survival,2012,1,2.0,2.87,1,0,1.0,5.0,1.0,8.0,137.5,Steam,GameMaker,18,2.65,2.21,,0,0.09019827229864479,False,False
+GM174755,Silent Expedition: Ascension,Sports,2022,1,13.0,5.0,1,0,0.0,3.0,0.9,11.6,112.6,Steam,Unreal Engine,16,4.61,3.85,,0,0.08855635756600817,False,False
+GM339230,Glass Vault: Exodus,Horror,2024,0,279.0,50.19,1,0,1.0,11.0,25.1,43.4,64.3,Steam,Unreal Engine,12,46.27,38.64,,1,0.6013969921986506,True,False
+GM728426,Hollow Dawn: Ascension,Shooter,2012,0,222.0,38.74,1,0,0.0,14.0,,5.6,24.7,Steam,Custom engine,16,35.72,29.82,,0,0.03129520557952535,False,False
+GM883282,Indigo Tide: Exodus,RPG,2023,0,,28.67,0,1,1.0,11.0,4.5,6.4,,Steam,Unreal Engine,12,26.43,22.07,,0,0.014253891370505405,False,False
+GM344341,Obsidian Enclave: Origins,Shooter,2019,1,6.0,19.37,0,0,1.0,8.0,5.5,6.2,54.4,Steam,Unity,18,17.86,14.91,,0,0.07722276269450604,False,False
+GM464072,Fractured Moon: Origins,Puzzle,2014,1,15.0,4.82,1,0,0.0,6.0,2.6,,10.2,Steam,GameMaker,7,4.44,3.71,,0,0.03022772131528076,False,False
+GM387259,Rogue Ember: Chronicles,Action,2016,1,10.0,19.46,1,0,1.0,6.0,4.8,6.5,,Steam,Unreal Engine,12,17.94,14.98,,0,0.05955568127636848,False,False
+GM939584,Pale Ridge: Reckoning,Strategy,2023,0,189.0,49.64,1,0,1.0,13.0,16.3,74.5,1343.9,Steam,Other,7,45.77,38.22,,1,0.9069813311545877,True,False
+GM324475,Hidden Odyssey: Awakening,Simulation,2021,0,111.0,,1,0,0.0,19.0,13.7,5.3,9.1,Steam,Custom engine,16,,,,0,0.01085707060936673,False,False
+GM707116,Distant Archipelago: Uprising,Adventure,2024,1,7.0,15.64,0,0,0.0,8.0,1.4,6.1,21.4,Steam,Custom engine,16,14.42,12.04,452.1,0,0.018274225217223956,False,False
+GM539929,Marble Harbor: Exodus,Racing,2025,1,12.0,3.13,1,0,0.0,1.0,1.0,33.6,34.6,Steam,GameMaker,3,2.89,2.41,,0,0.2558317170758364,True,True
+GM959189,Rogue Beacon: Legacy,Platformer,2014,1,13.0,4.97,0,1,0.0,6.0,1.5,16.1,17.8,Steam,Custom engine,7,4.58,3.83,,0,0.03239436720207303,False,False
+GM953232,Dusky Dawn: Origins,Shooter,2019,1,3.0,0.0,1,0,0.0,5.0,,13.1,27.5,Steam,Unreal Engine,18,0.0,0.0,,0,0.06732454172591762,False,False
+GM414857,Amber Archipelago: Odyssey,RPG,2017,1,2.0,5.05,0,0,0.0,6.0,0.5,6.9,27.2,Steam,Other,16,4.66,3.89,,0,0.018818542100517012,False,False
+GM346990,Golden Orbit: Ascension,Simulation,2013,1,5.0,15.06,0,0,1.0,4.0,0.8,3.2,5.8,Steam,GameMaker,3,13.88,11.59,,0,0.005352669285453691,False,False
+GM381624,Echoing Vault: Uprising,Action,2014,1,14.0,9.7,1,0,0.0,1.0,0.7,9.7,60.2,Steam,Unity,3,8.94,7.47,,0,0.10800678664055299,False,False
+GM483832,Jade Moon: Legacy,Simulation,2022,0,326.0,59.44,1,0,0.0,10.0,15.7,59.0,39.7,Steam,Unreal Engine,12,54.8,45.76,,0,0.5388561986100342,True,True
+GM447377,Rogue Lagoon: Uprising,Puzzle,2025,1,4.0,20.16,1,0,0.0,7.0,0.8,7.9,23.0,Steam,Unity,3,18.59,15.52,,0,0.0363050111854399,False,False
+GM828558,Indigo Lagoon: Odyssey,,2016,1,,5.14,1,0,0.0,1.0,4.2,4.8,90.1,Steam,Unity,7,4.74,3.96,,0,0.02810439162924376,False,False
+GM205840,Stellar Vault: Beyond,Shooter,2021,1,9.0,15.63,1,0,0.0,4.0,1.0,40.2,189.7,Steam,Custom engine,18,14.41,12.03,,1,0.7489252172941099,True,False
+GM239505,Crystal Requiem: Odyssey,Platformer,2015,1,7.0,15.13,1,0,1.0,4.0,1.8,7.9,74.8,Steam,Unreal Engine,12,13.95,11.65,,0,0.08811712359795908,False,False
+GM407268,Phantom Expedition: Chronicles,Action,2020,1,,15.04,1,0,1.0,1.0,1.6,19.2,15.4,Steam,Unity,12,13.87,11.58,,0,0.23371394452687794,True,True
+GM625993,Amber Dominion: Ascension,Simulation,2022,1,5.0,3.04,0,1,1.0,2.0,2.9,,6.7,Steam,Unity,3,2.8,2.34,,0,0.010606066984231489,False,False
+GM169209,Phantom Meadow: Reckoning,Simulation,2012,1,12.0,20.2,0,0,0.0,7.0,0.4,7.9,47.4,Steam,Unity,3,18.62,15.55,,0,0.03483664560608246,False,False
+GM541595,Sable Beacon: Chronicles,RPG,2015,0,33.0,59.67,1,0,1.0,19.0,9.8,36.2,187.6,Steam,Custom engine,16,55.01,45.94,,1,0.6272177976630553,True,False
+GM704610,Fractured Beacon: Origins,Puzzle,2023,0,235.0,58.45,0,0,0.0,17.0,7.2,5.3,14.0,Steam,Custom engine,7,53.89,45.0,,0,0.006272979607611697,False,False
+GM660525,Shattered Tide: Origins,Adventure,2022,1,10.0,20.55,1,0,1.0,7.0,0.5,9.2,132.9,Steam,Godot,16,18.95,15.82,,0,0.18366693787825392,False,False
+GM561358,Solar Beacon: Uprising,RPG,2023,0,380.0,49.21,0,0,0.0,15.0,10.6,23.7,,Steam,Unity,18,45.37,37.88,,0,0.2311673014319962,True,True
+GM977957,Celestial Spire: Legacy,Strategy,2022,0,339.0,20.03,0,0,1.0,13.0,18.6,87.4,44.5,Steam,Unity,12,18.47,15.42,,1,0.6837289019884131,True,False
+GM844963,Astral Bastion: Ascension,Survival,2018,0,96.0,20.07,1,0,1.0,12.0,21.7,10.3,35.2,Steam,Custom engine,7,18.5,15.45,,0,0.06031907374337821,False,False
+GM547472,Silver Haven: Odyssey,RPG,2015,0,53.0,19.73,0,1,1.0,,48.1,62.2,116.7,Steam,Unreal Engine,12,18.19,15.19,,1,0.5294162836807215,True,False
+GM336049,Blazing Labyrinth: Uprising,Sports,2021,1,9.0,20.51,1,0,1.0,5.0,2.1,3.0,14.4,Steam,Godot,3,18.91,15.79,,0,0.014795143795967435,False,False
+GM850754,Blazing Citadel: Odyssey,Platformer,2023,0,322.0,19.36,0,1,1.0,11.0,13.9,56.0,186.5,Steam,Custom engine,7,17.85,14.9,,1,0.40493778424569293,True,False
+GM176581,Golden Warden: Rebirth,Survival,2025,0,158.0,47.81,1,0,1.0,23.0,9.4,47.9,31.3,Steam,Unity,16,44.08,36.81,,1,0.5799613790478111,True,False
+GM645403,Ruby Shores: Chronicles,Racing,2021,0,147.0,62.81,1,0,1.0,12.0,40.2,50.1,128.3,Steam,Unreal Engine,7,57.91,48.35,,1,0.6102502635463528,True,False
+GM196737,Hollow Shard: Uprising,Shooter,2012,1,8.0,9.55,0,0,1.0,11.0,2.0,10.9,101.3,Steam,Unreal Engine,16,8.8,7.35,,0,0.14290759850490878,False,False
+GM128201,Golden Empire: Origins,Action,2019,0,406.0,52.14,0,0,1.0,12.0,13.9,32.8,11.3,Steam,Custom engine,16,48.07,40.14,,0,0.23415041171113762,True,True
+GM652113,Azure Garden: Beyond,RPG,2024,1,7.0,10.01,1,0,1.0,5.0,0.3,17.1,32.7,Steam,Unity,16,9.23,7.71,,1,0.26174169314744855,True,False
+GM902988,Golden Nexus: Awakening,Shooter,2018,0,228.0,50.65,1,0,,14.0,14.4,6.2,42.4,Steam,Unreal Engine,16,46.7,38.99,,0,0.06278411726645836,False,False
+GM404700,Opal Voyage: Beyond,Sports,2019,0,279.0,30.51,1,0,0.0,18.0,14.7,,127.2,Steam,Unreal Engine,3,28.13,23.49,3222.0,0,0.40137149513777676,True,True
+GM589025,Astral Horizon: Rebirth,RPG,2021,1,2.0,14.31,1,0,,1.0,0.7,,541.5,Steam,Unity,18,13.19,11.02,,1,0.8149347906435251,True,False
+GM550618,Solar Bastion: Echoes,RPG,2025,0,82.0,38.91,0,0,1.0,17.0,15.9,18.5,306.0,Steam,Custom engine,16,35.87,29.96,,1,0.27236634766839435,True,False
+GM449033,Jade Expedition: Legacy,Strategy,2015,0,68.0,9.9,0,0,0.0,15.0,100.8,3.7,15.4,Steam,Custom engine,3,9.13,7.62,,0,0.0041639728000933815,False,False
+GM527575,Glass Sanctuary: Chronicles,RPG,2015,0,236.0,51.02,0,0,0.0,16.0,40.9,4.9,17.6,Steam,Unity,12,47.04,39.28,,0,0.01509891192669656,False,False
+GM933118,Twilight Wilds: Echoes,Horror,2016,1,9.0,14.37,0,0,,7.0,3.9,13.9,63.8,Steam,Custom engine,16,13.25,11.06,,1,0.15396453801191679,False,True
+GM921248,Echoing Beacon: Echoes,Strategy,2012,1,5.0,20.11,1,0,1.0,4.0,2.0,5.9,21.1,Steam,Unity,7,18.54,15.48,,0,0.05421148437050411,False,False
+GM608701,Velvet Bloom: Rebirth,RPG,2017,1,8.0,5.15,0,0,1.0,3.0,2.1,,6.2,Steam,Unreal Engine,12,4.75,3.96,,0,0.02078235664723174,False,False
+GM144123,Marble Crown: Ascension,Survival,2013,0,374.0,10.43,1,0,1.0,13.0,,7.0,25.0,Steam,Unreal Engine,18,9.62,8.03,,0,0.02416293816167237,False,False
+GM812804,Indigo Prism: Reckoning,Platformer,2014,1,8.0,4.75,1,0,0.0,2.0,1.8,,4.0,Steam,GameMaker,7,4.38,3.66,538.6,0,0.018037458016854958,False,False
+GM933077,Wandering Labyrinth: Legacy,Action,2024,1,4.0,15.28,0,0,1.0,4.0,2.1,15.6,57.8,Steam,GameMaker,18,14.09,11.76,,0,0.23243864831608546,True,True
+GM703443,Scarlet Beacon: Exodus,Platformer,2021,1,2.0,10.49,0,0,0.0,5.0,1.2,2.5,1.8,Steam,Unity,3,9.67,8.08,,0,0.002150375668066096,False,False
+GM610795,Amber Warden: Origins,Adventure,2024,1,9.0,14.24,0,0,1.0,7.0,0.6,20.9,14.0,Steam,Unity,18,13.13,10.96,,0,0.13716118602923977,False,False
+GM412263,Neon Portal: Echoes,Strategy,2025,1,2.0,0.0,1,0,0.0,9.0,2.1,10.6,20.6,Steam,Unity,16,0.0,0.0,,0,0.035412112324476386,False,False
+GM859614,Ruby Mirage: Exodus,,2024,0,179.0,28.99,0,0,0.0,9.0,10.8,12.2,44.0,Steam,Other,7,26.73,22.32,,0,0.04660830904087128,False,False
+GM613535,Solar Constellation: Beyond,Platformer,2025,0,88.0,30.02,0,1,0.0,12.0,10.2,7.5,21.7,Steam,Unity,7,27.68,23.11,,0,0.009230420164153205,False,False
+GM727504,Faded Compass: Origins,Adventure,2016,0,233.0,29.54,1,0,1.0,12.0,37.5,73.9,938.0,Steam,Unreal Engine,12,27.23,22.74,,1,0.8710880036686726,True,False
+GM184647,Bronze Bloom: Origins,RPG,2022,1,1.0,14.49,1,1,1.0,7.0,6.7,11.3,48.1,Steam,Custom engine,18,13.36,11.16,,1,0.13381875676206692,False,True
+GM320272,Pale Compass: Odyssey,Horror,2014,1,,20.82,1,1,1.0,9.0,2.8,4.8,5.6,Steam,GameMaker,18,19.2,16.03,,0,0.018741982451468266,False,False
+GM716073,Azure Oracle: Exodus,Shooter,2013,1,1.0,9.92,1,0,0.0,5.0,2.4,7.3,29.7,Steam,Unity,18,9.15,7.64,,0,0.07540213587773772,False,False
+GM241915,Ivory Requiem: Ascension,Action,2015,1,6.0,5.21,0,1,1.0,3.0,1.2,4.7,7.7,Steam,Unity,16,4.8,4.01,,0,0.007388625306665368,False,False
+GM288811,Indigo Odyssey: Chronicles,Puzzle,2014,1,12.0,5.02,0,0,1.0,6.0,4.0,1.7,,Steam,Other,7,4.63,3.86,,0,0.002555901146652435,False,False
+GM338528,Sable Harbor: Exodus,RPG,2018,0,111.0,20.15,1,0,1.0,8.0,4.0,79.8,89.5,Steam,Unreal Engine,16,18.58,15.51,,1,0.7831855726079547,True,False
+GM889531,Astral Lighthouse: Legacy,Action,2025,0,66.0,29.54,0,0,1.0,8.0,52.8,33.1,21.4,Steam,Custom engine,12,27.23,22.74,,0,0.24737840856189594,True,True
+GM509242,Wild Citadel: Odyssey,Survival,2023,1,1.0,4.76,1,1,1.0,5.0,1.0,2.5,5.4,Steam,Unreal Engine,16,4.39,3.66,,0,0.0038097116370294374,False,False
+GM868368,Winter Lighthouse: Beyond,Action,2015,0,185.0,40.63,0,0,1.0,15.0,5.3,28.8,25.0,Steam,Unreal Engine,12,37.46,31.28,,0,0.2223232657834659,True,True
+GM993274,Crystal Lagoon: Uprising,Platformer,2025,1,13.0,10.06,0,0,1.0,,1.5,3.4,26.2,Steam,Unity,3,9.28,7.74,,0,0.008615613406388329,False,False
+GM898997,Jade Dream: Rebirth,Shooter,2025,1,13.0,14.48,0,0,1.0,11.0,2.2,1.9,27.2,Steam,Godot,16,13.35,11.15,,0,0.014202060848366012,False,False
+GM795991,Scarlet Portal: Rebirth,Action,2018,1,1.0,4.75,0,0,1.0,6.0,0.5,5.5,,Steam,Unreal Engine,16,4.38,3.66,,0,0.014304109894203828,False,False
+GM570213,Jade Crown: Uprising,Simulation,2015,1,,9.64,1,0,1.0,4.0,2.4,74.8,56.2,Steam,GameMaker,16,8.89,7.42,,1,0.7225755625462844,True,False
+GM369687,Azure Voyage: Reckoning,Horror,2012,1,7.0,10.03,1,0,1.0,3.0,2.0,16.1,21.9,Steam,Unity,18,9.25,7.72,,0,0.20846519244248793,True,True
+GM285739,Crimson Ember: Origins,Action,2022,1,9.0,5.21,1,0,1.0,4.0,0.4,1.6,18.2,Steam,GameMaker,7,4.8,4.01,,0,0.007822717241332355,False,False
+GM120789,Silent Sanctuary: Ascension,Horror,2023,1,3.0,0.0,0,0,1.0,6.0,1.8,18.4,79.6,Steam,Custom engine,16,0.0,0.0,,0,0.08367576311365343,False,False
+GM988904,Shattered Garden: Rebirth,Adventure,2014,0,57.0,48.93,1,0,0.0,10.0,6.9,2.3,10.5,Steam,Custom engine,16,45.11,37.67,,0,0.004273651609007533,False,False
+GM154922,Indigo Shores: Beyond,Puzzle,2020,1,13.0,5.02,1,0,1.0,2.0,2.4,3.6,54.2,Steam,Other,3,4.63,3.86,,0,0.01339441864589576,False,False
+GM332218,Echoing Spire: Uprising,Survival,2025,1,5.0,15.15,0,0,0.0,4.0,1.9,17.6,16.9,Steam,Unity,18,13.97,11.66,,0,0.11155583212642031,False,False
+GM755496,Cinder Constellation: Ascension,RPG,2025,1,,4.88,0,0,0.0,5.0,1.0,117.1,249.2,Steam,Unreal Engine,18,4.5,3.76,,0,0.8369852343736448,True,True
+GM391107,Stormbound Dawn: Echoes,Survival,2025,0,248.0,58.02,1,0,1.0,15.0,12.4,,153.8,Steam,Unity,16,53.49,44.67,,1,0.6629853361599257,True,False
+GM596975,Amber Expedition: Chronicles,Action,2013,1,14.0,10.08,1,0,0.0,3.0,3.1,9.3,59.3,Steam,Unity,16,9.29,7.76,1046.2,0,0.1290077429531,False,False
+GM300514,Echoing Portal: Awakening,RPG,2016,1,12.0,10.31,0,1,1.0,8.0,0.9,,28.0,Steam,Godot,16,9.51,7.94,,1,0.09384967609848742,False,True
+GM759227,Wild Crown: Echoes,Racing,2025,0,235.0,20.09,1,0,1.0,7.0,18.9,17.3,38.3,Steam,Custom engine,3,18.52,15.47,,0,0.09762467771650118,False,False
+GM517493,Pale Lighthouse: Awakening,Action,2025,1,4.0,10.47,0,1,0.0,2.0,,6.7,3.3,Steam,Unity,16,9.65,8.06,,0,0.009093781384601974,False,False
+GM120915,Marble Prism: Awakening,Strategy,2025,0,42.0,40.07,0,1,0.0,15.0,21.1,7.9,139.6,Steam,Other,16,36.94,30.85,,0,0.031292895008269116,False,False
+GM744666,Rogue Lagoon: Origins,Strategy,2021,0,305.0,47.62,0,0,1.0,11.0,44.2,11.2,8.7,Steam,Unity,12,43.9,36.66,,0,0.047562213198055855,False,False
+GM268237,Lunar Rift: Legacy,Adventure,2019,1,4.0,4.75,1,1,0.0,4.0,2.1,2.7,28.8,Steam,Godot,7,4.38,3.66,,0,0.006506011730545221,False,False
+GM576694,Echoing Nexus: Exodus,Platformer,2018,1,4.0,10.37,1,1,0.0,3.0,1.2,38.6,43.0,Steam,Unity,7,9.56,7.98,,0,0.33454168554658675,True,True
+GM878564,Glass Vale: Origins,Horror,2014,1,13.0,9.53,0,0,0.0,6.0,1.7,3.4,7.0,Steam,Unity,16,8.79,7.34,,0,0.00594591131728487,False,False
+GM388016,Hollow Orbit: Reckoning,Action,2019,1,13.0,0.0,0,0,0.0,3.0,1.1,13.3,27.6,Steam,GameMaker,16,0.0,0.0,,0,0.03961389037143748,False,False
+GM774506,Hollow Dream: Awakening,Adventure,2016,0,358.0,48.24,0,0,1.0,19.0,,24.3,83.8,Steam,GameMaker,7,44.48,37.14,,1,0.23913212171527337,True,False
+GM530832,Echoing Fjord: Legacy,Strategy,2021,1,8.0,10.04,0,0,0.0,4.0,2.7,28.5,113.2,Steam,Unreal Engine,12,9.26,7.73,,0,0.3273300805957281,True,True
+GM848854,Faded Ridge: Echoes,Puzzle,2021,0,365.0,41.22,0,0,1.0,10.0,4.1,11.9,44.8,Steam,Unreal Engine,3,38.0,31.73,,0,0.0422067813332222,False,False
+GM137125,Crimson Meadow: Odyssey,Sports,2022,1,5.0,15.56,1,0,1.0,3.0,5.0,20.7,31.7,Steam,GameMaker,3,14.35,11.98,,0,0.2489206215408799,True,True
+GM964216,Stormbound Grove: Uprising,Simulation,2024,0,332.0,9.87,0,1,1.0,15.0,22.4,15.6,146.5,Steam,Unity,3,9.1,7.6,,0,0.06631467578947102,False,False
+GM574959,Wandering Oracle: Uprising,Survival,2020,0,261.0,38.72,1,0,0.0,11.0,22.3,14.8,29.9,Steam,Other,16,35.7,29.81,,0,0.11462395015270725,False,False
+GM807006,Electric Passage: Chronicles,RPG,2015,1,,0.0,1,0,1.0,7.0,1.1,6.2,29.5,Steam,Custom engine,12,0.0,0.0,,0,0.01983195891881688,False,False
+GM971840,Glass Lotus: Odyssey,Sports,2023,1,7.0,9.63,0,0,1.0,6.0,,32.2,17.5,Steam,Custom engine,16,8.88,7.41,,1,0.1843120948584998,False,True
+GM602976,Marble Summit: Legacy,RPG,2015,1,11.0,4.84,1,0,1.0,4.0,1.7,6.6,25.4,Steam,Unreal Engine,12,4.46,3.73,,0,0.042662205204139034,False,False
+GM461493,Twilight Zenith: Uprising,Horror,2019,1,6.0,5.18,0,0,1.0,7.0,1.4,19.1,9.9,Steam,Unreal Engine,12,4.78,3.99,,0,0.08481810596808859,False,False
+GM659659,Golden Citadel: Echoes,Action,2018,0,57.0,38.49,1,0,0.0,14.0,38.0,5.0,19.6,Steam,Unreal Engine,16,35.49,29.63,4237.5,0,0.019638286555929,False,False
+GM553814,Cinder Passage: Awakening,Survival,2018,1,7.0,4.95,1,1,0.0,6.0,0.7,33.2,102.1,Steam,Godot,18,4.56,3.81,,0,0.38607067917559834,True,True
+GM627951,Twilight Lotus: Awakening,Adventure,2019,1,6.0,0.0,1,0,1.0,6.0,1.6,33.0,76.4,Steam,Unity,7,0.0,0.0,,0,0.2607944158047918,True,True
+GM278735,Neon Requiem: Beyond,Survival,2022,0,206.0,41.01,1,0,1.0,12.0,24.0,44.0,44.1,Steam,Custom engine,16,37.81,31.57,,1,0.5328343756217561,True,False
+GM170289,Crimson Enclave: Exodus,Adventure,2020,0,109.0,30.1,0,0,1.0,6.0,28.9,47.8,59.6,Steam,Unity,12,27.75,23.17,,0,0.4369570927353652,True,True
+GM226688,Radiant Ember: Ascension,Action,2025,0,208.0,61.06,0,0,1.0,13.0,7.0,111.5,418.8,Steam,Unreal Engine,12,56.3,47.01,,0,0.916070965666212,True,True
+GM941494,Ivory Empire: Ascension,RPG,2015,1,4.0,5.0,1,0,0.0,5.0,3.4,5.4,8.4,Steam,GameMaker,16,4.61,3.85,,0,0.02089367687573093,False,False
+GM182960,Phantom Legacy: Beyond,RPG,2012,0,259.0,19.27,0,1,0.0,8.0,18.2,10.1,27.2,Steam,Unity,16,17.77,14.84,,0,0.028337753156305375,False,False
+GM421755,Misty Zenith: Legacy,Simulation,2023,0,53.0,39.07,1,0,1.0,14.0,14.7,235.9,201.3,Steam,Unity,12,36.02,30.08,,1,0.9539435628087343,True,False
+GM391547,Amber Labyrinth: Legacy,Racing,2019,0,323.0,28.87,1,0,0.0,11.0,31.3,95.9,70.3,Steam,Unreal Engine,3,26.62,22.23,,1,0.6804055752653675,True,False
+GM666432,Scarlet Dunes: Awakening,Adventure,2021,0,86.0,30.6,1,1,0.0,18.0,89.4,5.1,67.5,Steam,Unreal Engine,12,28.21,23.56,6235.1,0,0.0177305829000141,False,False
+GM995857,Crimson Depths: Odyssey,Survival,2013,1,14.0,0.0,1,0,1.0,6.0,0.9,7.6,72.0,Steam,Unity,16,0.0,0.0,,0,0.040281317639834016,False,False
+GM142235,Electric Labyrinth: Beyond,Adventure,2017,1,10.0,3.1,0,0,1.0,5.0,2.2,6.3,80.1,Steam,GameMaker,16,2.86,2.39,,0,0.03298808110656212,False,False
+GM853065,Stellar Meadow: Echoes,Action,2023,1,4.0,15.53,0,0,1.0,6.0,1.1,9.5,13.8,Steam,Custom engine,18,14.32,11.96,,0,0.05636621989529721,False,False
+GM575100,Twilight Tide: Exodus,Strategy,2024,1,6.0,9.54,0,0,1.0,5.0,1.2,7.3,16.8,Steam,Unity,3,8.8,7.34,,0,0.030531915230530816,False,False
+GM604761,Velvet Crown: Odyssey,Adventure,2017,0,260.0,9.83,0,0,1.0,9.0,23.5,26.5,495.0,Steam,Unreal Engine,7,9.06,7.57,,1,0.2614657499659344,True,False
+GM167522,Shattered Odyssey: Reckoning,Adventure,2018,1,10.0,15.27,0,0,1.0,6.0,1.2,4.6,9.6,Steam,Other,7,14.08,11.76,,0,0.00933883224892592,False,False
+GM223200,Fractured Shores: Reckoning,Shooter,2025,0,152.0,50.48,1,0,1.0,9.0,4.6,32.2,65.2,Steam,Unreal Engine,18,46.54,38.86,,1,0.5541182648094837,True,False
+GM904747,Distant Spire: Awakening,Platformer,2025,0,87.0,20.76,0,0,1.0,8.0,26.9,7.2,67.1,Steam,Custom engine,3,19.14,15.98,,0,0.0208221972577542,False,False
+GM608006,Jade Haven: Echoes,Shooter,2020,1,2.0,5.21,1,0,1.0,9.0,0.4,4.3,2.2,Steam,Unity,16,4.8,4.01,,0,0.015881291871430097,False,False
+GM913737,Indigo Ridge: Echoes,Survival,2023,1,9.0,10.05,1,0,1.0,7.0,0.8,5.9,21.8,Steam,Unreal Engine,16,9.27,7.74,,0,0.035216054540164604,False,False
+GM674607,Blazing Nexus: Legacy,Adventure,2019,1,10.0,4.9,1,0,1.0,2.0,6.5,68.2,27.6,Steam,Unity,12,4.52,3.77,,1,0.6464571389930153,True,False
+GM913837,Celestial Sanctuary: Rebirth,Shooter,2013,1,4.0,4.94,1,0,1.0,3.0,0.8,6.7,26.3,Steam,Unreal Engine,18,4.55,3.8,,0,0.05706440792719093,False,False
+GM240320,Astral Gateway: Awakening,Survival,2017,0,317.0,57.08,1,1,1.0,13.0,31.2,8.1,12.1,Steam,Unreal Engine,16,52.63,43.94,,0,0.03359175253130786,False,False
+GM425587,Neon Shard: Odyssey,Simulation,2021,1,4.0,5.21,0,1,1.0,7.0,1.2,5.3,49.4,Steam,Unreal Engine,7,4.8,4.01,,0,0.009945786567869784,False,False
+GM860555,Neon Crown: Uprising,Puzzle,2021,1,12.0,4.9,0,0,1.0,3.0,2.3,20.3,50.3,Steam,Unity,3,4.52,3.77,,0,0.10361865870123525,False,False
+GM492469,Neon Garden: Uprising,Puzzle,2022,1,9.0,10.29,0,0,0.0,2.0,1.7,86.4,130.7,Steam,Unity,3,9.49,7.92,,0,0.650664044847011,True,True
+GM264793,Electric Wilds: Exodus,Action,2013,1,2.0,15.34,0,0,1.0,2.0,0.8,8.8,34.7,Steam,Unity,12,14.14,11.81,,0,0.06131739562615275,False,False
+GM894922,Cinder Dominion: Legacy,Strategy,2021,0,100.0,29.96,0,0,0.0,10.0,17.1,2.7,30.9,Steam,Unreal Engine,3,27.62,23.06,,0,0.00499629574184392,False,False
+GM116538,Emerald Moon: Origins,RPG,2019,0,356.0,61.0,1,0,1.0,17.0,,54.0,416.7,Steam,Unreal Engine,16,56.24,46.96,,1,0.8542615770395685,True,False
+GM700970,Glass Empire: Ascension,RPG,2024,1,1.0,10.34,0,0,1.0,7.0,0.8,28.8,116.8,Steam,Custom engine,16,9.53,7.96,,0,0.385227235890412,True,True
+GM893671,Neon Dawn: Ascension,Action,2022,1,9.0,15.29,1,0,1.0,10.0,0.5,2.3,28.9,Steam,Unreal Engine,16,14.1,11.77,,0,0.016673921940331467,False,False
+GM917921,Golden Shores: Rebirth,Shooter,2025,1,2.0,10.23,1,0,1.0,5.0,1.8,5.0,13.2,Steam,Unreal Engine,16,9.43,7.88,,0,0.03804821608192202,False,False
+GM676034,Violet Meadow: Ascension,Adventure,2022,1,9.0,5.04,0,0,0.0,5.0,,2.4,7.8,Steam,Unity,12,4.65,3.88,,0,0.0025562150165411713,False,False
+GM469656,Bronze Rift: Ascension,Platformer,2021,0,75.0,58.92,0,0,0.0,7.0,15.1,33.0,90.4,Steam,Custom engine,3,54.32,45.36,,0,0.23349568027556183,True,True
+GM899564,Lunar Bloom: Chronicles,Strategy,2013,1,7.0,5.1,1,0,1.0,6.0,2.4,30.7,113.7,Steam,Unity,12,4.7,3.93,283.2,1,0.5033214143164337,True,False
+GM426417,Indigo Enclave: Reckoning,Adventure,2023,1,7.0,14.36,0,0,0.0,,3.9,10.9,,Steam,GameMaker,7,13.24,11.06,,0,0.0571405412525656,False,False
+GM930957,Silver Ember: Origins,Simulation,2021,1,6.0,4.94,1,0,1.0,8.0,0.6,14.4,76.9,Steam,Other,3,4.55,3.8,,0,0.12873693620038204,False,False
+GM854141,Jade Zenith: Exodus,Horror,2015,1,10.0,9.71,0,0,1.0,5.0,1.1,2.9,31.6,Steam,Unity,16,8.95,7.48,,0,0.011483646834957756,False,False
+GM709030,Rogue Gateway: Legacy,Shooter,2015,1,5.0,4.86,1,0,1.0,5.0,1.2,2.3,14.9,Steam,Unreal Engine,16,4.48,3.74,219.4,0,0.014396609155053088,False,False
+GM738319,Rogue Compass: Rebirth,Strategy,2022,0,374.0,9.66,0,1,1.0,15.0,17.2,,18.4,Steam,Custom engine,3,8.91,7.44,,0,0.034715319754861994,False,False
+GM958604,Velvet Ridge: Echoes,Simulation,2025,1,10.0,10.43,0,0,0.0,7.0,2.3,18.4,,Steam,Other,12,9.62,8.03,,0,0.09226456925397278,False,False
+GM765743,Golden Lagoon: Ascension,Action,2018,1,1.0,9.81,0,0,0.0,5.0,0.8,52.7,119.8,Steam,Unity,12,9.04,7.55,,0,0.5680212197431846,True,True
+GM686213,Marble Citadel: Uprising,Shooter,2016,1,4.0,9.72,0,0,1.0,4.0,1.5,9.5,65.2,Steam,Unity,16,8.96,7.48,,0,0.12187691686505249,False,False
+GM868567,Pale Legacy: Exodus,RPG,2018,1,6.0,5.09,1,0,1.0,7.0,3.8,1.8,11.5,Steam,Unity,18,4.69,3.92,,0,0.008672303777458274,False,False
+GM214095,Indigo Portal: Exodus,Survival,2018,0,298.0,49.25,1,1,1.0,12.0,19.6,,79.0,Steam,Unreal Engine,16,45.41,37.92,,0,0.3472830177645543,True,True
+GM739506,Solar Crown: Origins,RPG,2021,1,15.0,2.94,0,1,1.0,4.0,3.3,22.4,24.4,Steam,Other,12,2.71,2.26,,0,0.09876109090127985,False,False
+GM319363,Wild Circuit: Rebirth,RPG,2023,1,6.0,2.87,0,1,0.0,,1.0,10.8,18.9,Steam,Unity,12,2.65,2.21,,0,0.027304635741351908,False,False
+GM264606,Radiant Depths: Exodus,Shooter,2024,1,1.0,14.73,0,0,1.0,5.0,1.4,7.0,13.3,Steam,GameMaker,16,13.58,11.34,,0,0.0485806033696945,False,False
+GM485872,Celestial Dawn: Rebirth,Simulation,2014,1,6.0,14.66,0,1,1.0,8.0,2.2,2.8,36.8,Steam,Unity,3,13.52,11.29,,0,0.006477075265503917,False,False
+GM867742,Sable Garden: Uprising,Action,2019,1,7.0,9.62,1,1,1.0,7.0,2.9,8.9,19.6,Steam,Unreal Engine,16,8.87,7.41,,0,0.052283328795487735,False,False
+GM875759,Phantom Expedition: Legacy,RPG,2018,1,8.0,9.63,1,1,1.0,4.0,2.3,21.5,321.7,Steam,GameMaker,12,8.88,7.41,,0,0.45297981441860424,True,True
+GM964724,Jade Lotus: Awakening,Strategy,2017,0,323.0,29.11,1,0,1.0,13.0,6.2,30.5,,Steam,Custom engine,12,26.84,22.41,,0,0.4010734412567124,True,True
+GM504372,Bronze Meadow: Ascension,Action,2021,0,262.0,40.1,0,1,1.0,14.0,87.6,32.0,156.1,Steam,Unreal Engine,16,36.97,30.87,,0,0.3536776924924457,True,True
+GM315552,Glass Zenith: Chronicles,Horror,2016,0,149.0,59.21,1,1,1.0,12.0,22.9,138.7,125.6,Steam,Custom engine,18,54.59,45.58,,1,0.9109115078079728,True,False
+GM608138,Silver Zenith: Echoes,,2015,0,137.0,30.52,1,0,0.0,15.0,10.5,60.2,187.6,Steam,Unreal Engine,7,28.14,23.5,,0,0.6530014963378322,True,True
+GM733629,Wandering Mirage: Odyssey,Action,2018,1,6.0,3.07,0,0,0.0,6.0,1.2,16.5,24.5,Steam,Unity,18,2.83,2.36,,1,0.08146797966200522,False,True
+GM301075,Obsidian Citadel: Uprising,Platformer,2015,0,271.0,19.28,0,0,1.0,18.0,32.1,8.1,16.4,Steam,Custom engine,3,17.78,14.84,,1,0.014959007785690367,False,True
+GM351264,Opal Moon: Uprising,Adventure,2020,0,60.0,41.41,0,0,1.0,19.0,,,,Steam,Custom engine,16,38.18,31.88,,1,0.16378796204155754,False,True
+GM522451,Neon Rift: Ascension,Platformer,2023,0,266.0,59.05,1,0,0.0,11.0,17.6,1088.4,,Steam,Unity,7,54.44,45.46,,1,0.969551571981186,True,False
+GM375622,Ivory Meadow: Uprising,Platformer,2017,1,6.0,0.0,1,0,1.0,4.0,0.7,3.8,4.8,Steam,Unity,7,0.0,0.0,,0,0.0036185092385392767,False,False
+GM959337,Wild Shard: Exodus,Survival,2019,0,204.0,49.28,1,0,1.0,17.0,7.7,37.6,10.5,Steam,Custom engine,16,45.43,37.94,,0,0.3341151756933937,True,True
+GM857967,Marble Meadow: Rebirth,RPG,2022,1,5.0,14.4,0,0,1.0,2.0,5.4,7.6,152.6,Steam,Unity,18,13.28,11.09,,0,0.10884302078509217,False,False
+GM802194,Phantom Compass: Legacy,RPG,2024,0,332.0,29.01,1,1,1.0,12.0,11.5,,48.9,Steam,Unreal Engine,12,26.75,22.33,,0,0.2453602753057596,True,True
+GM394632,Neon Orbit: Rebirth,Puzzle,2015,0,55.0,41.14,1,0,0.0,16.0,11.3,37.8,302.6,Steam,Unity,3,37.93,31.67,,0,0.48788490430348064,True,True
+GM584566,Pale Gateway: Origins,Simulation,2024,1,14.0,9.93,1,0,1.0,5.0,0.2,10.3,19.3,Steam,Unity,12,9.16,7.64,,0,0.07051748050841544,False,False
+GM751511,Electric Bastion: Ascension,Action,2021,1,1.0,2.88,1,0,1.0,7.0,1.8,5.5,6.0,Steam,Godot,16,2.66,2.22,,0,0.019467102444800162,False,False
+GM469993,Lunar Harbor: Beyond,Action,2018,1,8.0,20.84,0,0,0.0,4.0,4.2,156.4,35.1,Steam,Unity,18,19.21,16.04,,0,0.8806377882252864,True,True
+GM793095,Astral Shard: Echoes,Shooter,2024,1,11.0,3.13,1,0,1.0,5.0,3.3,21.8,83.8,Steam,Unity,16,2.89,2.41,,0,0.44152330821703556,True,True
+GM558669,Wandering Ridge: Legacy,,2024,0,343.0,38.22,0,0,0.0,10.0,13.0,3.3,26.3,Steam,Custom engine,3,35.24,29.42,,0,0.005368713039006621,False,False
+GM806802,Indigo Oracle: Exodus,RPG,2024,0,105.0,30.08,0,0,0.0,23.0,5.8,22.4,137.3,Steam,Unreal Engine,16,27.73,23.16,,0,0.197704479644712,False,False
+GM297040,Lunar Vault: Reckoning,Strategy,2025,0,365.0,10.08,0,0,1.0,10.0,28.6,34.7,16.7,Steam,Unreal Engine,12,9.29,7.76,,0,0.2054396983854694,True,True
+GM969325,Pale Garden: Chronicles,Adventure,2017,1,10.0,0.0,0,0,1.0,7.0,3.4,68.3,420.8,Steam,Unity,16,0.0,0.0,,1,0.5824139917843638,True,False
+GM988984,Celestial Lagoon: Uprising,Racing,2016,1,3.0,9.62,1,0,0.0,4.0,4.8,23.8,102.8,Steam,Unreal Engine,3,8.87,7.41,,1,0.22238261625826308,True,False
+GM729521,Lunar Odyssey: Reckoning,RPG,2018,0,78.0,39.92,1,0,1.0,12.0,50.4,29.7,328.2,Steam,Unity,18,36.81,30.73,,0,0.6627238805604456,True,True
+GM302580,Wild Archipelago: Exodus,Action,2019,0,355.0,41.83,0,1,1.0,16.0,8.1,15.2,8.5,Steam,Custom engine,16,38.57,32.2,21057.1,0,0.04608988289259636,False,False
+GM886519,Sable Passage: Awakening,RPG,2016,1,12.0,19.61,1,0,1.0,8.0,1.1,30.0,52.0,Steam,Unity,16,18.08,15.1,,1,0.5847083778750339,True,False
+GM968697,Celestial Shores: Rebirth,Strategy,2018,0,295.0,9.59,1,1,1.0,10.0,16.7,89.5,167.2,Steam,Unreal Engine,12,8.84,7.38,,0,0.7327835521584826,True,True
+GM636523,Jade Lotus: Chronicles,Adventure,2024,1,5.0,10.0,1,0,0.0,5.0,3.0,1.1,2.8,Steam,Unity,7,9.22,7.7,,0,0.002243321566922571,False,False
+GM383852,Golden Lotus: Ascension,RPG,2014,0,66.0,49.64,0,0,1.0,14.0,22.0,26.7,72.8,Steam,Unreal Engine,12,45.77,38.22,,1,0.29140417545725833,True,False
+GM826470,Scarlet Empire: Odyssey,Shooter,2014,0,83.0,19.34,0,1,,12.0,19.2,32.3,23.4,Steam,Unity,18,17.83,14.89,,0,0.21275224119618918,True,True
+GM709999,Astral Vault: Awakening,Survival,2020,1,7.0,15.46,1,1,1.0,2.0,1.2,54.6,153.4,Steam,Unreal Engine,16,14.25,11.9,,1,0.7200135283240128,True,False
+GM940426,Stormbound Empire: Chronicles,Survival,2024,1,2.0,15.25,1,0,1.0,2.0,0.9,33.1,74.6,Steam,Unreal Engine,18,14.06,11.74,,1,0.5305493009922715,True,False
+GM230399,Lunar Mirage: Uprising,Action,2017,1,13.0,15.0,1,0,0.0,5.0,3.2,5.2,66.0,Steam,Unity,16,13.83,11.55,212.3,0,0.05898519236479893,False,False
+GM712463,Marble Gateway: Chronicles,Puzzle,2025,0,278.0,9.56,0,0,0.0,16.0,12.7,30.0,179.2,Steam,GameMaker,3,8.81,7.36,,0,0.1463396372156836,False,False
+GM830843,Blazing Bastion: Exodus,Strategy,2023,0,316.0,28.93,0,0,1.0,11.0,33.0,238.7,870.8,Steam,Custom engine,7,26.67,22.27,,1,0.9656648514228439,True,False
+GM655396,Lunar Compass: Legacy,Survival,2016,1,3.0,5.18,1,0,1.0,3.0,1.2,5.9,26.5,Steam,Unity,16,4.78,3.99,,0,0.03483683132200753,False,False
+GM923848,Hollow Archipelago: Exodus,Platformer,2012,1,11.0,5.06,1,0,1.0,1.0,,13.7,46.4,Steam,Unity,16,4.67,3.9,,0,0.13893168112445758,False,False
+GM853998,Glass Crown: Rebirth,RPG,2023,1,8.0,19.12,0,0,1.0,5.0,2.6,47.9,467.5,Steam,Other,16,17.63,14.72,,1,0.7768732403616729,True,False
+GM449687,Silver Sentinel: Exodus,Platformer,2024,1,4.0,9.83,1,1,1.0,7.0,1.9,28.3,,Steam,Godot,12,9.06,7.57,,0,0.29633289548666925,True,True
+GM173669,Hollow Empire: Beyond,Adventure,2025,1,6.0,19.9,0,0,1.0,5.0,3.1,13.4,11.3,Steam,Unity,12,18.35,15.32,,1,0.08301868461316653,False,True
+GM800153,Winter Warden: Ascension,Adventure,2023,1,11.0,5.07,0,0,0.0,4.0,7.2,44.1,166.5,Steam,Unity,12,4.67,3.9,,0,0.4350562680757964,True,True
+GM708552,Stellar Passage: Origins,Shooter,2017,1,8.0,2.85,0,1,1.0,9.0,1.8,5.1,54.0,Steam,Unity,18,2.63,2.19,,0,0.023868126395725442,False,False
+GM352754,Sable Tide: Legacy,Shooter,2018,1,8.0,14.9,1,0,0.0,4.0,0.4,18.6,159.7,Steam,Unreal Engine,12,13.74,11.47,,0,0.4105887161047438,True,True
+GM981423,Distant Lighthouse: Echoes,Adventure,2016,1,12.0,4.76,1,0,0.0,3.0,2.8,9.8,28.5,Steam,Godot,18,4.39,3.66,,0,0.06579559438163168,False,False
+GM531975,Crystal Dawn: Exodus,Horror,2021,0,309.0,57.05,0,0,1.0,9.0,19.3,45.1,39.5,Steam,Unity,18,52.6,43.92,,1,0.4861442163539633,True,False
+GM783704,Jade Legacy: Ascension,Action,2014,1,8.0,5.07,0,1,1.0,2.0,0.5,4.8,29.6,Steam,Unity,16,4.67,3.9,,0,0.012170541408979673,False,False
+GM988752,Neon Skyline: Ascension,Action,2022,0,386.0,62.36,0,0,0.0,15.0,4.6,50.9,35.0,Steam,Unity,16,57.49,48.01,,0,0.46753096266246197,True,True
+GM276402,Wandering Sanctuary: Legacy,Puzzle,2013,1,13.0,9.65,0,0,1.0,3.0,2.0,7.0,6.7,Steam,Unity,7,8.9,7.43,,0,0.011458612126625021,False,False
+GM476658,Ivory Orbit: Odyssey,Sports,2017,1,12.0,15.44,0,0,1.0,7.0,7.5,7.1,26.7,Steam,Unity,3,14.24,11.89,,0,0.03071161997464876,False,False
+GM287773,Sable Summit: Rebirth,RPG,2019,1,6.0,4.92,1,0,1.0,4.0,1.5,11.5,,Steam,GameMaker,16,4.54,3.79,,0,0.12863701340444217,False,False
+GM311923,Wandering Lighthouse: Legacy,Platformer,2024,1,6.0,5.03,0,0,0.0,3.0,2.9,7.4,7.0,Steam,Unity,3,4.64,3.87,,0,0.009387783677583115,False,False
+GM286802,Misty Enclave: Beyond,Action,2016,1,8.0,4.77,1,0,1.0,4.0,1.1,11.2,15.2,Steam,Unity,16,4.4,3.67,,1,0.08920989253123772,False,True
+GM886116,Crystal Nexus: Awakening,Platformer,2025,1,13.0,5.03,0,0,0.0,5.0,1.5,34.8,58.3,Steam,Other,16,4.64,3.87,,0,0.23135832976092488,True,True
+GM950791,Rogue Portal: Beyond,Puzzle,2016,1,14.0,9.61,1,0,1.0,6.0,3.5,56.3,60.9,Steam,GameMaker,3,8.86,7.4,,0,0.6302388236373739,True,True
+GM270366,Astral Orbit: Uprising,Adventure,2020,1,12.0,5.16,1,0,1.0,5.0,0.4,22.6,54.9,Steam,GameMaker,18,4.76,3.97,,1,0.29131859829227014,True,False
+GM732420,Stellar Lagoon: Chronicles,Puzzle,2018,1,,15.04,0,0,0.0,11.0,0.2,4.5,28.5,Steam,Unity,12,13.87,11.58,,0,0.008177747266542813,False,False
+GM767604,Marble Odyssey: Awakening,Adventure,2021,1,2.0,4.91,1,0,1.0,10.0,5.7,84.0,46.6,Steam,Unreal Engine,12,4.53,3.78,,1,0.6705913522758429,True,False
+GM849160,Ivory Beacon: Reckoning,Platformer,2023,0,143.0,,1,0,1.0,12.0,15.5,7.6,27.2,Steam,Unreal Engine,12,,,,0,0.041149528273662306,False,False
+GM101788,Radiant Harbor: Origins,Strategy,2014,1,6.0,5.0,0,0,0.0,2.0,0.9,8.4,14.3,Steam,Unity,7,4.61,3.85,,0,0.021384500361595976,False,False
+GM622110,Radiant Empire: Ascension,Action,2018,1,13.0,0.0,1,0,1.0,9.0,0.9,2.3,55.2,Steam,Godot,18,0.0,0.0,,0,0.011243638097479351,False,False
+GM231279,Glass Citadel: Exodus,Action,2024,1,6.0,9.85,1,0,1.0,7.0,1.0,5.1,19.4,Steam,Unreal Engine,7,9.08,7.58,,0,0.028770935348946876,False,False
+GM573596,Stellar Bloom: Odyssey,Racing,2014,0,388.0,28.74,1,0,1.0,16.0,20.2,,5.0,Steam,GameMaker,3,26.5,22.13,,0,0.033656426423679844,False,False
+GM700441,Rogue Oracle: Odyssey,Racing,2022,0,270.0,51.12,1,1,1.0,10.0,35.1,8.9,21.0,Steam,Custom engine,12,47.13,39.35,,0,0.025785032787659076,False,False
+GM549509,Scarlet Lotus: Ascension,RPG,2021,0,160.0,49.22,0,0,0.0,13.0,48.0,20.6,74.0,Steam,Unreal Engine,12,45.38,37.89,,0,0.18311472931084263,False,False
+GM754664,Wandering Lagoon: Echoes,Action,2024,1,13.0,10.12,0,1,1.0,3.0,2.2,36.1,30.3,Steam,Custom engine,16,9.33,7.79,,0,0.31574109087448093,True,True
+GM673476,Hollow Crown: Beyond,Action,2016,0,253.0,10.18,0,0,0.0,11.0,36.4,29.6,143.8,Steam,Unreal Engine,12,9.39,7.84,,0,0.2306680265051087,True,True
+GM740309,Silver Eclipse: Reckoning,Strategy,2012,1,,9.57,0,1,0.0,3.0,7.7,23.8,35.9,Steam,Unreal Engine,16,8.82,7.37,166.2,0,0.13947989405208283,False,False
+GM903566,Faded Empire: Echoes,Adventure,2025,0,273.0,29.23,0,1,0.0,9.0,15.1,36.6,69.3,Steam,Unreal Engine,16,26.95,22.5,,1,0.199749710178703,False,True
+GM833882,Silent Circuit: Reckoning,Simulation,2025,1,,3.13,1,0,0.0,5.0,,26.3,22.6,Steam,Unity,12,2.89,2.41,,0,0.1633966845524536,False,False
+GM199317,Misty Outpost: Odyssey,Adventure,2014,0,333.0,50.76,0,0,1.0,10.0,13.2,50.9,230.5,Steam,Unity,12,46.8,39.08,3610.3,0,0.6619144529569685,True,True
+GM937036,Jade Vale: Uprising,Strategy,2020,1,14.0,4.76,0,0,1.0,3.0,2.6,7.1,52.5,Steam,Unity,16,4.39,3.66,,0,0.04315261587463603,False,False
+GM140893,Distant Portal: Uprising,Platformer,2023,1,12.0,15.5,0,0,1.0,10.0,1.9,17.6,94.6,Steam,GameMaker,7,14.29,11.93,,1,0.203760034187995,True,False
+GM477064,Neon Temple: Echoes,RPG,2019,0,181.0,28.5,0,0,0.0,9.0,10.1,177.2,115.6,Steam,Unity,16,26.28,21.94,,1,0.9013851276895182,True,False
+GM544184,Lunar Nexus: Reckoning,Action,2017,0,155.0,19.55,0,1,,17.0,8.0,37.5,111.5,Steam,Other,16,18.02,15.05,,0,0.28360013614632407,True,True
+GM755521,Neon Beacon: Uprising,Simulation,2023,1,11.0,9.91,0,0,1.0,,1.6,,8.5,Steam,Godot,7,9.14,7.63,,0,0.026205261860275733,False,False
+GM710892,Ruby Archipelago: Odyssey,Horror,2024,1,10.0,10.47,0,1,1.0,5.0,0.6,3.0,4.1,Steam,Unreal Engine,18,9.65,8.06,,0,0.003616271143314579,False,False
+GM159261,Emerald Citadel: Origins,Shooter,2021,1,,9.59,1,0,0.0,4.0,3.0,0.5,0.5,Steam,Unreal Engine,18,8.84,7.38,,0,0.0027631484196650033,False,False
+GM674485,Phantom Summit: Beyond,Puzzle,2019,0,232.0,51.51,1,0,1.0,14.0,77.3,30.8,89.3,Steam,Custom engine,7,47.49,39.66,,0,0.3587999654018042,True,True
+GM435316,Pale Requiem: Rebirth,Horror,2015,1,12.0,14.91,1,0,0.0,5.0,0.8,,52.9,Steam,Unity,12,13.75,11.48,,0,0.2731118905878501,True,True
+GM786497,Velvet Bloom: Beyond,Platformer,2023,0,287.0,30.86,0,0,1.0,16.0,12.3,35.9,99.4,Steam,GameMaker,3,28.45,23.76,,0,0.35324524422647247,True,True
+GM208014,Twilight Summit: Exodus,Puzzle,2022,0,237.0,38.89,1,0,1.0,16.0,10.7,17.2,89.0,Steam,Unity,3,35.86,29.94,,1,0.19140544464287865,False,True
+GM843537,Hollow Ember: Odyssey,Simulation,2022,1,10.0,19.23,1,0,0.0,,0.7,,46.5,Steam,Custom engine,7,17.73,14.8,,1,0.17062682237469462,False,True
+GM902495,Pale Fjord: Legacy,Action,2021,1,3.0,10.18,0,0,0.0,3.0,2.8,9.5,39.0,Steam,GameMaker,16,9.39,7.84,,0,0.06501457588855898,False,False
+GM677590,Wild Enclave: Origins,Adventure,2021,1,6.0,4.9,0,0,0.0,6.0,6.8,4.7,11.3,Steam,Unreal Engine,16,4.52,3.77,,0,0.0066232313634914785,False,False
+GM233675,Velvet Empire: Legacy,Platformer,2024,1,8.0,15.66,0,0,1.0,8.0,1.1,6.6,17.0,Steam,GameMaker,3,14.44,12.06,,0,0.023267891340792067,False,False
+GM704815,Stellar Shard: Uprising,Platformer,2016,0,,58.93,0,0,1.0,18.0,18.2,11.5,18.3,Steam,Custom engine,12,54.33,45.37,,0,0.03514328692917177,False,False
+GM210435,Celestial Warden: Uprising,Shooter,2016,0,61.0,40.85,1,0,1.0,10.0,13.0,54.5,35.9,Steam,Custom engine,16,37.66,31.45,,1,0.6833522462221098,True,False
+GM337315,Silent Orbit: Echoes,Action,2023,1,,5.13,0,0,0.0,4.0,2.7,19.3,506.5,Steam,Custom engine,16,4.73,3.95,,0,0.2364008131190871,True,True
+GM876500,Misty Crown: Exodus,Simulation,2012,1,12.0,3.13,0,0,1.0,3.0,1.2,10.7,21.5,Steam,GameMaker,3,2.89,2.41,,0,0.03380761098576372,False,False
+GM902145,Dusky Harbor: Origins,RPG,2021,0,299.0,38.01,1,0,1.0,12.0,6.8,109.9,282.6,Steam,Unity,7,35.04,29.26,,1,0.9406157755716668,True,False
+GM214249,Opal Harbor: Reckoning,Strategy,2025,0,185.0,41.72,0,0,0.0,16.0,22.4,2.1,17.7,Steam,Unity,7,38.46,32.12,,0,0.0047209937268210475,False,False
+GM798794,Distant Outpost: Awakening,Shooter,2017,0,230.0,,1,0,0.0,15.0,21.7,2.3,9.4,Steam,Custom engine,7,,,,0,0.009746943067534779,False,False
+GM479150,Ivory Portal: Exodus,Adventure,2014,1,4.0,19.31,1,1,0.0,7.0,2.2,3.0,44.3,Steam,Unity,16,17.8,14.87,,0,0.013513255147693241,False,False
+GM741993,Wandering Labyrinth: Ascension,Adventure,2024,0,119.0,41.7,1,0,1.0,10.0,10.4,5.2,24.0,Steam,Unity,16,38.45,32.1,,0,0.02400727055219363,False,False
+GM367269,Solar Passage: Origins,Platformer,2018,0,77.0,49.43,0,1,0.0,,14.1,10.0,197.6,Steam,Custom engine,3,45.57,38.05,,0,0.03439086917339654,False,False
+GM766673,Radiant Horizon: Awakening,Simulation,2025,1,5.0,9.91,0,1,1.0,5.0,2.4,11.3,18.8,Steam,Unity,3,9.14,7.63,,0,0.03281613881911628,False,False
+GM745362,Emerald Requiem: Awakening,Puzzle,2023,1,8.0,14.55,0,1,1.0,7.0,2.6,18.0,70.9,Steam,GameMaker,3,13.41,11.2,,0,0.12126172880598061,False,False
+GM314817,Emerald Shores: Reckoning,Racing,2013,0,399.0,40.11,1,0,0.0,8.0,22.3,41.4,52.1,Steam,Unreal Engine,3,36.98,30.88,,0,0.3463541013314269,True,True
+GM936887,Hollow Expedition: Rebirth,Survival,2016,0,366.0,20.16,1,1,0.0,10.0,13.4,26.4,113.7,Steam,Unreal Engine,16,18.59,15.52,,0,0.232757468902214,True,True
+GM242853,Violet Meadow: Echoes,Shooter,2013,0,119.0,51.15,0,0,1.0,20.0,23.4,36.0,227.9,Steam,Unity,16,47.16,39.38,,0,0.6236617040860792,True,True
+GM108107,Crystal Bastion: Awakening,Survival,2022,1,10.0,9.75,1,0,0.0,2.0,4.0,,82.0,Steam,Unreal Engine,16,8.99,7.51,,0,0.31139847032570056,True,True
+GM306013,Electric Spire: Origins,Adventure,2019,0,74.0,62.96,0,0,1.0,8.0,9.5,9.7,151.0,Steam,Unreal Engine,7,58.05,48.47,,0,0.06811629852956744,False,False
+GM304656,Pale Dominion: Chronicles,Adventure,2023,0,306.0,59.44,1,0,0.0,18.0,30.8,14.2,48.9,Steam,Custom engine,12,54.8,45.76,,0,0.13562993101113757,False,False
+GM679576,Pale Oracle: Legacy,Platformer,2021,1,8.0,9.52,0,0,0.0,5.0,,3.6,16.7,Steam,Unity,12,8.78,7.33,,0,0.0055425998946103845,False,False
+GM562726,Shattered Circuit: Origins,RPG,2016,1,5.0,4.82,1,0,1.0,5.0,0.9,1.5,3.8,Steam,GameMaker,3,4.44,3.71,,0,0.004371902082975651,False,False
+GM104541,Rogue Dunes: Echoes,Action,2021,1,5.0,14.79,1,1,0.0,6.0,3.5,43.3,33.8,Steam,Unreal Engine,18,13.64,11.39,,1,0.49049074505667556,True,False
+GM742486,Wandering Grove: Uprising,Action,2019,0,74.0,41.17,0,0,1.0,13.0,17.1,54.7,50.1,Steam,Unreal Engine,12,37.96,31.69,,0,0.5213314956064298,True,True
+GM102296,Stellar Summit: Chronicles,Action,2022,1,13.0,9.93,1,0,0.0,5.0,0.8,2.9,26.1,Steam,Unity,16,9.16,7.64,,0,0.015393200505389022,False,False
+GM559339,Radiant Orbit: Echoes,Adventure,2021,1,8.0,9.55,0,0,0.0,5.0,,6.8,18.1,Steam,Other,18,8.8,7.35,,0,0.013879947216355047,False,False
+GM997390,Ruby Garden: Uprising,Survival,2023,1,,9.78,1,0,1.0,2.0,2.3,3.3,4.7,Steam,Other,16,9.02,7.53,,0,0.007858411630528134,False,False
+GM808398,Opal Tide: Reckoning,Shooter,2017,1,3.0,15.08,1,0,0.0,3.0,0.7,10.8,6.4,Steam,Unity,16,13.9,11.61,,0,0.08919651668531114,False,False
+GM506297,Ivory Legacy: Ascension,Racing,2021,0,134.0,59.37,1,0,1.0,14.0,14.2,12.2,54.6,Steam,Unity,3,54.74,45.71,,0,0.11514433098237285,False,False
+GM665092,Sable Outpost: Awakening,Platformer,2025,0,291.0,30.02,1,0,1.0,9.0,13.0,,44.7,Steam,Custom engine,7,27.68,23.11,,0,0.19618785477209436,False,False
+GM933505,Crystal Bastion: Beyond,Strategy,2018,0,213.0,30.13,0,0,1.0,13.0,16.2,17.2,49.3,Steam,Custom engine,12,27.78,23.2,,0,0.12356095972486375,False,False
+GM478562,Sable Warden: Chronicles,Simulation,2024,0,197.0,47.83,1,1,0.0,9.0,11.6,,242.5,Steam,Unreal Engine,12,44.1,36.82,4636.5,1,0.5292363578004498,True,False
+GM891754,Silent Ridge: Reckoning,Adventure,2023,1,2.0,3.01,0,0,1.0,3.0,3.1,10.5,28.4,Steam,Unreal Engine,7,2.78,2.32,,0,0.029716957739781995,False,False
+GM946905,Silver Odyssey: Rebirth,Action,2019,0,353.0,38.41,1,0,0.0,11.0,25.0,,51.8,Steam,Unreal Engine,12,35.41,29.57,,0,0.2972345469486207,True,True
+GM407597,Misty Garden: Rebirth,Horror,2025,1,15.0,2.84,0,0,1.0,5.0,1.9,3.5,15.3,Steam,Godot,16,2.62,2.19,,0,0.009393923882038151,False,False
+GM877358,Misty Depths: Odyssey,RPG,2020,0,83.0,61.84,0,0,0.0,14.0,9.4,,15.2,Steam,Unity,16,57.01,47.61,,0,0.08480623423386839,False,False
+GM471063,Electric Fjord: Exodus,Action,2025,0,173.0,41.56,0,1,0.0,8.0,10.7,7.1,26.0,Steam,Unity,16,38.32,32.0,,0,0.016309268209586975,False,False
+GM779756,Hidden Haven: Exodus,Strategy,2022,0,144.0,49.26,0,0,1.0,11.0,26.8,4.5,,Steam,Unity,7,45.42,37.92,,0,0.015648524601076484,False,False
+GM759236,Opal Haven: Echoes,Puzzle,2018,1,11.0,10.3,0,0,0.0,3.0,0.8,6.7,16.1,Steam,Unity,3,9.5,7.93,,0,0.011790360975766731,False,False
+GM104828,Pale Oracle: Origins,Action,2022,0,319.0,9.62,1,0,0.0,14.0,8.3,184.2,425.5,Steam,Unreal Engine,12,8.87,7.41,,1,0.9155119529526071,True,False
+GM130193,Ivory Ember: Origins,RPG,2023,1,6.0,9.73,1,0,1.0,6.0,2.3,1.5,7.5,Steam,Unity,16,8.97,7.49,,0,0.006829751897493066,False,False
+GM887671,Ruby Grove: Legacy,Survival,2017,1,,10.33,1,0,1.0,5.0,1.8,3.5,6.1,Steam,Unity,7,9.52,7.95,,0,0.010884816362264727,False,False
+GM260466,Rogue Mirage: Ascension,Action,2022,1,1.0,5.14,1,0,1.0,2.0,1.1,16.9,89.6,Steam,Unity,16,4.74,3.96,,1,0.25860543608670583,True,False
+GM877470,Amber Temple: Exodus,RPG,2024,0,84.0,9.88,1,0,0.0,11.0,14.5,24.0,114.9,Steam,Unreal Engine,12,9.11,7.61,,1,0.2510656798943406,True,False
+GM443827,Blazing Shard: Ascension,Action,2017,1,5.0,2.87,0,0,1.0,6.0,4.5,24.9,90.8,Steam,Unity,16,2.65,2.21,,0,0.25914058950944774,True,True
+GM852629,Pale Tide: Chronicles,Strategy,2024,0,216.0,41.6,1,0,1.0,18.0,18.0,42.2,310.0,Steam,Unreal Engine,12,38.35,32.03,,0,0.7382934952493415,True,True
+GM162269,Blazing Nexus: Awakening,Simulation,2024,1,5.0,9.87,1,0,1.0,4.0,0.3,3.2,3.4,Steam,Unity,3,9.1,7.6,,0,0.006056170255867823,False,False
+GM416636,Bronze Sanctuary: Beyond,Survival,2021,0,44.0,31.46,1,0,1.0,15.0,8.2,2.0,59.3,Steam,Unreal Engine,16,29.01,24.22,,0,0.012277445741965447,False,False
+GM300734,Faded Prism: Uprising,,2023,1,8.0,19.18,1,0,1.0,5.0,1.6,13.3,32.1,Steam,Unreal Engine,12,17.68,14.77,,0,0.1689759910567407,False,False
+GM331717,Celestial Nexus: Echoes,Puzzle,2016,1,9.0,9.73,0,0,0.0,4.0,1.6,78.8,71.4,Steam,Other,3,8.97,7.49,,0,0.4763250255969875,True,True
+GM620169,Distant Circuit: Ascension,Strategy,2021,1,,19.57,0,0,1.0,5.0,0.8,5.3,9.4,Steam,GameMaker,7,18.04,15.07,,0,0.019494319476473253,False,False
+GM665349,Indigo Haven: Ascension,Horror,2024,1,,0.0,1,0,0.0,5.0,1.9,1.9,14.4,Steam,Custom engine,16,0.0,0.0,,0,0.003920540660126861,False,False
+GM324313,Opal Grove: Odyssey,Horror,2012,1,1.0,14.28,0,0,1.0,10.0,1.9,2.2,3.2,Steam,Unreal Engine,16,13.17,10.99,,0,0.004105965212632743,False,False
+GM321893,Wandering Circuit: Exodus,Adventure,2024,0,277.0,51.79,1,0,0.0,16.0,21.7,7.1,37.3,Steam,Unreal Engine,12,47.75,39.87,,0,0.034826398240312945,False,False
+GM629449,Misty Garden: Exodus,Action,2015,1,,14.55,0,0,0.0,7.0,0.3,21.0,10.6,Steam,Custom engine,12,13.41,11.2,,1,0.09413109503689515,False,True
+GM516938,Rogue Spire: Beyond,Adventure,2020,1,1.0,0.0,0,0,1.0,4.0,1.0,3.4,6.9,Steam,GameMaker,7,0.0,0.0,,0,0.0026140942807059363,False,False
+GM916110,Astral Ridge: Chronicles,Simulation,2023,0,233.0,52.22,1,0,0.0,8.0,6.4,129.6,679.5,Steam,Unreal Engine,16,48.15,40.2,,1,0.9274120515802121,True,False
+GM552787,Hollow Enclave: Echoes,Action,2017,0,253.0,,1,0,0.0,7.0,12.5,7.3,37.5,Steam,Unity,12,,,,0,0.05456792088518213,False,False
+GM406473,Wandering Circuit: Beyond,RPG,2012,1,15.0,10.09,0,0,0.0,3.0,1.3,7.3,26.4,Steam,Custom engine,7,9.3,7.77,,0,0.02683744603637348,False,False
+GM189712,Wandering Passage: Origins,Adventure,2012,1,4.0,5.2,1,0,0.0,1.0,0.9,3.5,35.2,Steam,Unity,7,4.79,4.0,168.3,0,0.011193731592494566,False,False
+GM398349,Amber Odyssey: Ascension,Puzzle,2013,1,4.0,10.04,1,0,1.0,8.0,4.6,29.6,56.3,Steam,Unity,3,9.26,7.73,,0,0.34513815529284353,True,True
+GM417769,Glass Prism: Chronicles,Adventure,2018,1,5.0,2.97,1,0,0.0,4.0,3.0,,15.1,Steam,GameMaker,18,2.74,2.29,,0,0.06099760697079485,False,False
+GM490214,Lunar Haven: Echoes,Racing,2016,1,10.0,10.25,1,0,0.0,5.0,2.7,91.6,72.2,Steam,Unity,12,9.45,7.89,,1,0.7616658205278547,True,False
+GM919336,Hidden Trail: Odyssey,Shooter,2018,1,11.0,20.75,1,0,0.0,3.0,0.9,3.4,10.2,Steam,Unity,16,19.13,15.97,,0,0.02379429171466762,False,False
+GM110649,Shattered Tide: Ascension,Action,2017,1,10.0,14.3,1,0,1.0,7.0,2.3,6.8,21.6,Steam,Unity,12,13.18,11.01,,0,0.06971154091578172,False,False
+GM976879,Glass Gateway: Odyssey,Puzzle,2014,1,4.0,2.99,1,0,1.0,,0.8,3.0,8.7,Steam,GameMaker,3,2.76,2.3,,0,0.004885118728169077,False,False
+GM387323,Stormbound Archipelago: Rebirth,Sports,2013,1,1.0,10.29,1,0,0.0,7.0,0.7,24.5,273.2,Steam,Unreal Engine,3,9.49,7.92,,0,0.3058026984522249,True,True
+GM639198,Misty Circuit: Uprising,Adventure,2019,1,3.0,0.0,0,0,1.0,3.0,3.3,3.5,12.7,Steam,Unity,12,0.0,0.0,,0,0.0036970953630663396,False,False
+GM856612,Stellar Constellation: Reckoning,Action,2023,1,6.0,14.92,1,1,1.0,2.0,4.7,23.9,100.6,Steam,Unity,18,13.76,11.49,,1,0.43206097981466834,True,False
+GM648836,Marble Garden: Rebirth,Adventure,2020,0,116.0,,0,0,1.0,9.0,,13.3,23.1,Steam,Custom engine,12,,,,0,0.05884691809989481,False,False
+GM589067,Emerald Meadow: Rebirth,Strategy,2025,1,13.0,4.81,0,0,1.0,4.0,0.2,19.9,42.9,Steam,Custom engine,12,4.43,3.7,,0,0.13830323391490706,False,False
+GM400227,Gilded Nexus: Ascension,RPG,2023,0,109.0,28.73,0,0,1.0,10.0,22.9,2.8,,Steam,Unreal Engine,16,26.49,22.12,,0,0.007837073911757305,False,False
+GM910540,Stellar Shores: Odyssey,Strategy,2025,0,102.0,38.67,0,0,0.0,12.0,26.5,23.3,,Steam,Custom engine,7,35.65,29.77,,0,0.1550339383840205,False,False
+GM874164,Glass Ember: Odyssey,Simulation,2022,1,14.0,9.89,1,1,1.0,7.0,2.8,25.1,107.6,Steam,Godot,3,9.12,7.61,,0,0.34122673323157415,True,True
+GM659621,Astral Trail: Beyond,Puzzle,2021,1,2.0,10.05,0,1,1.0,3.0,3.6,27.6,119.6,Steam,Unity,3,9.27,7.74,,0,0.20549209376186392,True,True
+GM547488,Faded Bastion: Chronicles,Shooter,2018,0,190.0,31.26,1,0,1.0,17.0,21.9,100.1,55.5,Steam,Unity,16,28.82,24.07,,1,0.9021297616730907,True,False
+GM412897,Wandering Passage: Awakening,Action,2018,1,5.0,3.11,1,0,1.0,1.0,0.9,1.9,16.8,Steam,Godot,7,2.87,2.39,,0,0.008053683128094525,False,False
+GM846728,Ruby Shard: Echoes,Simulation,2018,0,368.0,31.47,0,0,1.0,4.0,23.4,18.8,112.0,Steam,Custom engine,3,29.01,24.23,,0,0.12621323505510162,False,False
+GM952703,Blazing Temple: Rebirth,Action,2021,1,15.0,10.14,0,1,0.0,3.0,5.6,30.8,196.3,Steam,Unity,16,9.35,7.81,,1,0.3762822760770739,True,False
+GM871721,Ruby Bloom: Ascension,Sports,2025,1,15.0,0.0,1,0,0.0,6.0,1.5,5.5,20.9,Steam,Unity,7,0.0,0.0,,0,0.00822721734725632,False,False
+GM749358,Dusky Depths: Exodus,,2021,1,2.0,9.69,0,0,0.0,8.0,2.4,35.9,33.5,Steam,Unity,16,8.93,7.46,,0,0.28615307875558205,True,True
+GM529693,Shattered Mirage: Echoes,Platformer,2022,0,45.0,19.52,1,1,0.0,10.0,17.0,6.7,49.5,Steam,Custom engine,3,18.0,15.03,,0,0.012737146861224053,False,False
+GM689672,Hollow Grove: Exodus,Sports,2023,0,124.0,19.25,1,0,1.0,9.0,27.4,51.5,58.2,Steam,Unity,7,17.75,14.82,,0,0.5335407442862017,True,True
+GM712628,Golden Shard: Legacy,RPG,2019,1,9.0,4.84,0,0,1.0,4.0,1.5,18.6,63.5,Steam,Unity,18,4.46,3.73,,0,0.20030768417812927,True,True
+GM187484,Twilight Warden: Odyssey,Shooter,2021,1,7.0,14.56,1,0,0.0,6.0,3.4,5.2,10.9,Steam,Unity,12,13.42,11.21,,0,0.03780871845048238,False,False
+GM907836,Indigo Skyline: Chronicles,Sports,2018,1,4.0,10.21,1,0,0.0,8.0,3.7,3.7,11.1,Steam,Unreal Engine,12,9.41,7.86,68.6,0,0.008475844260189196,False,False
+GM766176,Jade Lighthouse: Chronicles,Action,2024,1,1.0,15.71,0,0,0.0,3.0,2.0,7.4,11.2,Steam,Unity,18,14.48,12.09,,0,0.02741872511355108,False,False
+GM436205,Emerald Crown: Reckoning,Survival,2021,1,4.0,14.8,0,0,1.0,,0.4,12.0,191.5,Steam,Godot,16,13.65,11.39,,0,0.19327954260651015,False,False
+GM224647,Winter Dream: Rebirth,Strategy,2022,0,289.0,19.5,1,0,0.0,9.0,48.0,,17.8,Steam,Custom engine,12,17.98,15.01,,0,0.09490257945463075,False,False
+GM672402,Blazing Zenith: Echoes,Simulation,2013,1,13.0,3.12,1,0,1.0,4.0,1.4,7.3,26.9,Steam,GameMaker,3,2.88,2.4,,0,0.0323849312550349,False,False
+GM456763,Radiant Bloom: Uprising,Platformer,2018,1,13.0,0.0,0,0,,7.0,1.0,0.5,13.0,Steam,GameMaker,3,0.0,0.0,,0,0.00104861568460124,False,False
+GM545711,Cinder Nexus: Beyond,Horror,2018,1,4.0,9.54,1,0,1.0,6.0,,8.2,23.2,Steam,Unity,12,8.8,7.34,,0,0.06333421613889396,False,False
+GM754363,Velvet Eclipse: Echoes,Sports,2020,0,310.0,60.01,1,0,1.0,10.0,29.4,37.7,31.0,Steam,Unity,7,55.33,46.2,,0,0.445363858813372,True,True
+GM290658,Silent Horizon: Exodus,Survival,2015,0,361.0,59.45,1,0,1.0,11.0,14.5,30.3,35.6,Steam,Unity,16,54.81,45.77,,0,0.4254722379857607,True,True
+GM889962,Wandering Voyage: Exodus,Action,2024,0,325.0,50.71,0,0,1.0,21.0,14.9,,4.6,Steam,Custom engine,16,46.75,39.04,6670.4,0,0.04453046904771029,False,False
+GM915697,Astral Gateway: Rebirth,Adventure,2025,0,340.0,51.04,1,1,1.0,15.0,31.3,18.6,,Steam,Unreal Engine,7,47.06,39.29,,0,0.15747161653914687,False,False
+GM308538,Twilight Portal: Exodus,Platformer,2020,1,13.0,9.99,0,1,1.0,5.0,0.4,14.5,,Steam,Unity,7,9.21,7.69,,0,0.05787768597909489,False,False
+GM669817,Wandering Moon: Rebirth,Action,2025,1,14.0,9.93,0,0,1.0,5.0,1.0,,41.9,Steam,Unreal Engine,16,9.16,7.64,,0,0.16060533926788192,False,False
+GM108312,Crystal Vault: Awakening,Survival,2017,0,296.0,30.2,1,1,1.0,18.0,36.4,1.8,55.5,Steam,Custom engine,16,27.84,23.25,,0,0.009151139023225226,False,False
+GM623529,Twilight Oracle: Ascension,Strategy,2020,1,10.0,15.27,0,0,0.0,2.0,2.6,,50.7,Steam,Unity,18,14.08,11.76,,1,0.19783246264606755,False,True
+GM550978,Pale Orbit: Reckoning,Puzzle,2016,0,239.0,9.76,1,0,1.0,16.0,19.9,13.7,11.4,Steam,Unreal Engine,3,9.0,7.51,,0,0.04090729686869192,False,False
+GM190649,Wandering Vault: Exodus,Strategy,2018,1,10.0,15.48,0,0,1.0,,4.5,8.5,41.9,Steam,Unity,18,14.27,11.92,,0,0.08122083589443108,False,False
+GM428174,Wandering Wilds: Chronicles,Puzzle,2024,1,1.0,10.02,1,0,1.0,6.0,3.7,7.3,123.0,Steam,GameMaker,12,9.24,7.71,,1,0.07728047929289095,False,True
+GM962488,Faded Ember: Awakening,RPG,2019,1,7.0,4.98,0,0,1.0,4.0,,3.2,18.8,Steam,Unity,12,4.59,3.83,,0,0.00877326594844768,False,False
+GM685404,Hollow Odyssey: Exodus,RPG,2023,0,167.0,49.94,1,1,0.0,21.0,6.7,38.1,67.8,Steam,Unity,12,46.04,38.45,,0,0.4555403996902667,True,True
+GM498669,Celestial Tide: Legacy,Racing,2015,1,9.0,20.4,1,0,1.0,6.0,1.3,4.0,49.2,Steam,Unity,7,18.81,15.71,,0,0.025251639496979526,False,False
+GM490186,Dusky Lighthouse: Legacy,Horror,2023,1,,4.76,0,0,1.0,5.0,0.8,11.8,,Steam,Unity,18,4.39,3.66,,0,0.058127762528769236,False,False
+GM778244,Velvet Trail: Rebirth,Shooter,2025,1,13.0,9.59,1,0,0.0,4.0,1.4,5.3,57.3,Steam,Unity,18,8.84,7.38,,0,0.0679339518590758,False,False
+GM629370,Phantom Odyssey: Origins,Adventure,2015,0,307.0,20.63,0,0,1.0,16.0,43.2,65.6,675.6,Steam,Unity,18,19.02,15.88,,1,0.7781620672222462,True,False
+GM820613,Obsidian Mirage: Exodus,Action,2021,0,299.0,31.41,0,0,0.0,15.0,77.4,34.1,608.0,Steam,Custom engine,18,28.96,24.18,21917.8,1,0.5622966731242465,True,False
+GM641692,Hidden Summit: Chronicles,Sports,2025,1,2.0,5.14,1,0,0.0,5.0,0.3,2.5,7.6,Steam,Unity,7,4.74,3.96,,0,0.003626715055513959,False,False
+GM439026,Emerald Summit: Rebirth,RPG,2023,1,9.0,2.91,0,0,1.0,6.0,,33.2,88.0,Steam,GameMaker,16,2.68,2.24,,0,0.37721058729736257,True,True
+GM837404,Cinder Circuit: Beyond,,2020,0,203.0,60.85,1,1,0.0,12.0,9.5,56.8,1131.8,Steam,Unreal Engine,18,56.1,46.85,,1,0.7863865850141486,True,False
+GM897526,Hidden Warden: Legacy,Horror,2020,1,10.0,4.85,0,0,1.0,9.0,1.6,4.6,7.2,Steam,Unreal Engine,16,4.47,3.73,,0,0.0081791011205859,False,False
+GM787827,Obsidian Summit: Rebirth,Racing,2014,0,280.0,58.99,0,0,1.0,16.0,17.6,3.8,16.6,Steam,Unreal Engine,7,54.39,45.41,,0,0.0064565077534735355,False,False
+GM568030,Glass Requiem: Chronicles,Puzzle,2020,0,,40.42,0,0,1.0,11.0,12.6,9.9,8.8,Steam,Custom engine,12,37.27,31.12,,0,0.015346901252915292,False,False
+GM928655,Fractured Spire: Uprising,Simulation,2023,0,115.0,19.62,1,0,0.0,16.0,15.9,89.6,58.0,Steam,Unity,12,18.09,15.1,,0,0.679422662026898,True,True
+GM806060,Crimson Temple: Reckoning,Adventure,2014,0,101.0,39.95,1,0,1.0,17.0,,10.1,41.9,Steam,Godot,16,36.83,30.76,,0,0.08876688017469217,False,False
+GM253233,Ruby Spire: Uprising,Shooter,2025,0,202.0,10.06,0,0,1.0,10.0,45.3,,42.3,Steam,Unity,16,9.28,7.74,,0,0.21244161110048024,True,True
+GM578122,Bronze Dunes: Uprising,Platformer,2020,1,15.0,20.22,1,0,1.0,5.0,0.7,6.3,65.1,Steam,Unity,3,18.64,15.57,,0,0.06275556003789376,False,False
+GM637346,Celestial Bastion: Ascension,Sports,2024,0,119.0,31.07,0,0,1.0,13.0,18.4,62.1,143.6,Steam,Unity,16,28.65,23.92,,1,0.595769159967785,True,False
+GM227604,Astral Horizon: Chronicles,RPG,2019,0,215.0,57.97,1,1,1.0,13.0,13.5,16.7,21.7,Steam,Custom engine,16,53.45,44.63,,0,0.1364291218599131,False,False
+GM871900,Stormbound Rift: Reckoning,Sports,2014,0,359.0,19.83,1,1,0.0,,13.2,69.7,16.8,Steam,Unity,3,18.28,15.27,,1,0.3657135824724746,True,False
+GM522053,Echoing Garden: Reckoning,Shooter,2015,1,13.0,0.0,1,0,0.0,5.0,0.8,12.9,22.3,Steam,Custom engine,16,0.0,0.0,,0,0.06735486224700585,False,False
+GM678331,Twilight Mirage: Legacy,Platformer,2015,1,3.0,9.6,1,0,1.0,5.0,4.6,28.4,,Steam,Unity,7,8.85,7.39,,1,0.34213536193350935,True,False
+GM110164,Azure Grove: Chronicles,Shooter,2017,1,11.0,5.07,1,0,1.0,5.0,8.1,4.5,40.0,Steam,Unity,12,4.67,3.9,495.4,0,0.053623576103789525,False,False
+GM497801,Indigo Crown: Uprising,Simulation,2014,0,89.0,10.16,0,1,1.0,10.0,10.9,9.2,183.1,Steam,Other,16,9.37,7.82,,0,0.029629702685853965,False,False
+GM475737,Lunar Prism: Ascension,Simulation,2023,0,,29.81,0,0,1.0,14.0,14.9,8.0,37.0,Steam,Custom engine,7,27.48,22.95,,0,0.01940312494103157,False,False
+GM542969,Stellar Outpost: Legacy,Platformer,2023,1,6.0,14.74,0,0,0.0,5.0,1.1,5.1,16.3,Steam,Unity,7,13.59,11.35,,0,0.010000616465385867,False,False
+GM411407,Azure Meadow: Awakening,Strategy,2016,1,9.0,4.91,0,0,0.0,10.0,3.5,41.1,70.4,Steam,Other,12,4.53,3.78,,0,0.3667545801947701,True,True
+GM835084,Phantom Vale: Legacy,Puzzle,2021,1,11.0,5.16,1,1,1.0,4.0,2.1,1.2,0.4,Steam,Godot,3,4.76,3.97,,0,0.0012105941590786862,False,False
+GM225582,Hidden Trail: Rebirth,Puzzle,2022,1,8.0,10.18,1,1,1.0,4.0,1.0,2.0,39.1,Steam,Custom engine,3,9.39,7.84,,0,0.005008274792151307,False,False
+GM456987,Crystal Crown: Echoes,Racing,2014,1,5.0,14.54,1,0,0.0,6.0,1.5,8.4,37.6,Steam,Unity,3,13.41,11.19,,0,0.04533141533034092,False,False
+GM500544,Echoing Rift: Awakening,Adventure,2019,0,153.0,39.19,1,0,1.0,11.0,15.0,29.3,23.2,Steam,Custom engine,16,36.13,30.17,,1,0.2802910737191173,True,False
+GM873143,Silver Spire: Echoes,Survival,2025,1,4.0,0.0,0,0,1.0,6.0,3.2,13.1,87.2,Steam,Unreal Engine,7,0.0,0.0,,0,0.049643819450923436,False,False
+GM800091,Scarlet Dream: Uprising,,2025,0,117.0,19.67,1,0,0.0,13.0,14.7,9.9,46.2,Steam,Custom engine,3,18.14,15.14,,0,0.049741985833965,False,False
+GM240248,Shattered Mirage: Legacy,Survival,2025,1,13.0,15.52,1,0,0.0,4.0,5.4,41.1,17.0,Steam,Unreal Engine,12,14.31,11.95,,1,0.46139433543391584,True,False
+GM685707,Silent Temple: Uprising,Adventure,2014,1,3.0,5.06,0,0,0.0,7.0,1.3,42.3,29.7,Steam,Unity,12,4.67,3.9,,1,0.2694030503590675,True,False
+GM616741,Velvet Temple: Ascension,Puzzle,2024,1,5.0,19.14,0,0,1.0,4.0,1.1,2.7,83.0,Steam,Unreal Engine,3,17.65,14.74,,0,0.009725607245721395,False,False
+GM461499,Pale Dawn: Echoes,Horror,2020,0,131.0,41.93,0,0,1.0,13.0,9.7,15.4,81.5,Steam,Unity,18,38.66,32.28,,0,0.16221808298652712,False,False
+GM632672,Solar Constellation: Origins,Horror,2025,1,12.0,0.0,1,1,0.0,5.0,1.0,,12.8,Steam,Unreal Engine,16,0.0,0.0,,0,0.02260989360816188,False,False
+GM555145,Radiant Bloom: Origins,Horror,2015,0,,19.32,1,0,0.0,18.0,4.1,6.8,20.9,Steam,Unreal Engine,18,17.81,14.87,,0,0.021544785219567084,False,False
+GM812465,Gilded Citadel: Echoes,Adventure,2023,0,331.0,30.39,0,1,1.0,15.0,10.4,6.7,42.5,Steam,Unreal Engine,7,28.02,23.4,,1,0.014408251191953145,False,True
+GM553981,Neon Beacon: Rebirth,Platformer,2023,1,,3.04,1,0,1.0,8.0,2.4,,141.8,Steam,Unity,3,2.8,2.34,,0,0.3373051536736128,True,True
+GM930100,Amber Dream: Rebirth,Simulation,2019,1,,10.36,0,0,0.0,4.0,2.8,5.8,19.8,Steam,Unity,7,9.55,7.98,,0,0.011979841337946743,False,False
+GM162777,Blazing Harbor: Chronicles,Shooter,2025,1,4.0,3.07,1,0,1.0,1.0,1.0,10.1,31.9,Steam,Unity,16,2.83,2.36,,0,0.13023782802432368,False,False
+GM837630,Fractured Lotus: Echoes,Shooter,2024,1,8.0,10.17,1,1,0.0,6.0,0.8,4.7,36.6,Steam,Unreal Engine,16,9.38,7.83,,0,0.02672067741178087,False,False
+GM360082,Crimson Rift: Rebirth,Platformer,2022,0,115.0,19.01,0,0,1.0,13.0,46.1,83.1,558.5,Steam,Unreal Engine,3,17.53,14.63,,1,0.735277044723667,True,False
+GM121020,Twilight Dunes: Chronicles,Racing,2025,1,14.0,14.86,1,0,1.0,7.0,1.3,16.8,73.6,Steam,GameMaker,3,13.7,11.44,,0,0.2408363198685469,True,True
+GM599943,Stormbound Sanctuary: Awakening,Shooter,2021,1,,15.14,1,1,1.0,6.0,0.5,1.2,40.1,Steam,Unreal Engine,18,13.96,11.66,,0,0.011967018138182305,False,False
+GM126567,Cinder Nexus: Odyssey,Survival,2019,1,1.0,14.82,1,1,1.0,9.0,0.7,,116.7,Steam,Custom engine,16,13.66,11.41,,1,0.3813163990449004,True,False
+GM538895,Scarlet Compass: Beyond,Horror,2012,1,3.0,19.83,1,0,0.0,6.0,2.3,,66.7,Steam,Unity,16,18.28,15.27,,1,0.3662615915901131,True,False
+GM923891,Faded Portal: Odyssey,Strategy,2025,1,9.0,,0,0,1.0,9.0,0.8,0.9,3.4,Steam,Unity,3,,,,0,0.0024059525765814513,False,False
+GM851708,Glass Spire: Reckoning,Survival,2017,1,3.0,20.14,1,0,0.0,6.0,0.5,11.3,39.7,Steam,Unity,18,18.57,15.5,,0,0.12830901165372585,False,False
+GM766653,Obsidian Outpost: Chronicles,Puzzle,2013,0,37.0,49.18,1,0,1.0,11.0,31.1,7.9,33.2,Steam,Unreal Engine,3,45.34,37.86,,0,0.03066684845431221,False,False
+GM509301,Crimson Meadow: Legacy,Simulation,2019,1,1.0,9.82,0,0,0.0,6.0,4.6,31.1,,Steam,Unity,3,9.05,7.56,,1,0.19186804178167535,False,True
+GM229339,Velvet Haven: Rebirth,Strategy,2025,1,3.0,3.07,0,1,0.0,6.0,2.6,8.1,30.5,Steam,Unity,12,2.83,2.36,,0,0.017634649870215874,False,False
+GM716988,Blazing Trail: Origins,Action,2021,0,82.0,28.57,0,0,0.0,15.0,12.6,18.9,71.6,Steam,Unreal Engine,16,26.34,21.99,,0,0.1318329418789338,False,False
+GM175338,Wandering Beacon: Uprising,Horror,2018,1,12.0,5.24,0,0,0.0,1.0,2.3,,179.7,Steam,Unity,18,4.83,4.03,,0,0.36645147772443964,True,True
+GM996006,Rogue Passage: Beyond,Platformer,2017,1,6.0,15.61,1,1,1.0,4.0,3.0,1.9,3.8,Steam,Other,12,14.39,12.02,,0,0.003210951291898105,False,False
+GM218193,Neon Sentinel: Echoes,Survival,2023,1,3.0,5.18,0,0,1.0,5.0,3.7,3.6,13.1,Steam,Unity,18,4.78,3.99,,0,0.008999259511682301,False,False
+GM598757,Wild Constellation: Uprising,Action,2020,1,12.0,2.99,0,0,0.0,4.0,7.4,276.3,374.1,Steam,Unreal Engine,12,2.76,2.3,,1,0.9263223859486037,True,False
+GM196979,Stormbound Warden: Reckoning,Simulation,2014,0,203.0,20.69,0,1,1.0,13.0,12.2,22.1,3.7,Steam,Custom engine,3,19.08,15.93,,0,0.02891329267628677,False,False
+GM701499,Echoing Garden: Odyssey,Action,2017,1,4.0,20.11,1,0,1.0,5.0,1.6,10.6,81.5,Steam,Unreal Engine,12,18.54,15.48,249.6,0,0.2022523017522931,True,True
+GM891245,Phantom Temple: Uprising,Shooter,2023,0,331.0,30.14,1,0,1.0,16.0,9.6,93.7,429.6,Steam,Custom engine,16,27.79,23.2,,1,0.9363304948307635,True,False
+GM736583,Marble Lagoon: Uprising,RPG,2019,0,77.0,9.86,0,1,1.0,16.0,16.5,36.8,21.8,Steam,Custom engine,12,9.09,7.59,,0,0.1661883043658854,False,False
+GM160552,Lunar Ridge: Awakening,Shooter,2014,0,0.0,51.86,1,0,1.0,17.0,28.9,81.8,548.0,Steam,Custom engine,12,47.81,39.92,,1,0.9131913525821944,True,False
+GM963694,Obsidian Oracle: Chronicles,RPG,2025,1,1.0,15.3,0,0,1.0,7.0,1.0,34.5,75.9,Steam,Unity,12,14.11,11.78,,1,0.48713941436171865,True,False
+GM238854,Hidden Lighthouse: Rebirth,,2015,0,230.0,30.25,0,0,1.0,13.0,47.9,9.5,119.5,Steam,Unreal Engine,16,27.89,23.29,,0,0.06524130632647533,False,False
+GM396002,Velvet Temple: Origins,Sports,2025,1,7.0,3.01,1,0,1.0,1.0,0.7,2.7,23.7,Steam,Unity,3,2.78,2.32,,0,0.007284809062172893,False,False
+GM773986,Dusky Nexus: Uprising,Adventure,2023,1,4.0,5.14,0,1,1.0,5.0,1.0,5.6,4.9,Steam,Other,3,4.74,3.96,,0,0.004841700310241187,False,False
+GM231346,Ivory Lotus: Odyssey,Action,2014,0,219.0,57.7,0,0,,16.0,10.6,5.1,63.2,Steam,Unity,16,53.2,44.42,,0,0.02796220598480809,False,False
+GM554066,Marble Dunes: Rebirth,Shooter,2024,1,1.0,15.12,1,0,1.0,3.0,2.9,45.9,268.2,Steam,Godot,18,13.94,11.64,,1,0.8655836526376626,True,False
+GM926444,Neon Mirage: Legacy,Shooter,2017,1,9.0,0.0,1,0,1.0,6.0,1.7,10.9,33.3,Steam,Unity,16,0.0,0.0,,0,0.0871750671362295,False,False
+GM801970,Hidden Vault: Uprising,Horror,2018,1,2.0,15.65,0,0,0.0,6.0,2.4,24.1,10.1,Steam,Unity,16,14.43,12.05,,0,0.1521512193989148,False,False
+GM428487,Crimson Vale: Legacy,Survival,2025,0,254.0,39.83,0,0,0.0,20.0,13.1,4.9,27.0,Steam,Unreal Engine,12,36.72,30.66,,0,0.010307745587291237,False,False
+GM132622,Distant Circuit: Echoes,Action,2021,1,1.0,9.89,0,0,1.0,3.0,1.6,12.8,73.5,Steam,Unreal Engine,7,9.12,7.61,,0,0.12045976974165351,False,False
+GM731031,Rogue Tide: Echoes,Platformer,2025,1,8.0,9.64,0,0,1.0,5.0,0.8,13.5,6.6,Steam,Unity,7,8.89,7.42,,0,0.03954903595149015,False,False
+GM730344,Fractured Lighthouse: Origins,Platformer,2023,0,141.0,39.52,0,1,1.0,21.0,22.7,24.0,346.3,Steam,Unity,7,36.44,30.42,,0,0.24182263139087717,True,True
+GM252537,Hidden Lighthouse: Chronicles,Horror,2021,1,2.0,0.0,0,1,1.0,10.0,1.6,7.7,33.5,Steam,Unity,12,0.0,0.0,,0,0.012776890173706973,False,False
+GM254723,Phantom Bastion: Uprising,Adventure,2021,1,8.0,2.86,1,1,1.0,1.0,1.3,7.6,50.8,Steam,GameMaker,7,2.64,2.2,,0,0.03591188924727405,False,False
+GM812845,Echoing Dream: Awakening,RPG,2020,1,8.0,10.25,0,0,0.0,4.0,1.7,1.4,18.2,Steam,Unity,12,9.45,7.89,,0,0.0043313929576024495,False,False
+GM445674,Rogue Beacon: Beyond,Action,2016,1,5.0,4.88,1,0,0.0,3.0,1.0,,5.3,Steam,Custom engine,16,4.5,3.76,,0,0.02770578279734792,False,False
+GM685843,Violet Sanctuary: Legacy,Survival,2017,1,10.0,10.29,1,0,0.0,5.0,1.1,1.7,44.7,Steam,Unity,12,9.49,7.92,,0,0.010296737398403134,False,False
+GM258084,Bronze Vault: Uprising,Survival,2017,1,5.0,5.04,1,0,1.0,2.0,1.2,36.2,146.2,Steam,Unity,16,4.65,3.88,,1,0.5614954720205448,True,False
+GM926954,Violet Shores: Rebirth,Strategy,2020,1,12.0,4.89,0,0,1.0,6.0,1.9,5.7,,Steam,Unity,7,4.51,3.76,,0,0.019008193916677296,False,False
+GM583921,Twilight Ember: Beyond,Action,2025,1,5.0,10.18,0,1,0.0,6.0,,31.9,61.7,Steam,Unity,16,9.39,7.84,,0,0.26514064208050625,True,True
+GM241061,Misty Sentinel: Uprising,Adventure,2018,1,6.0,4.87,0,0,0.0,9.0,6.4,10.2,47.5,Steam,Unity,7,4.49,3.75,,0,0.04291057989177903,False,False
+GM592067,Glass Voyage: Reckoning,Platformer,2024,1,5.0,5.1,1,1,0.0,5.0,0.6,8.3,8.4,Steam,Unreal Engine,3,4.7,3.93,85.3,0,0.011588597255953462,False,False
+GM435148,Wild Moon: Origins,RPG,2023,1,2.0,4.77,0,0,0.0,3.0,0.9,4.3,21.3,Steam,GameMaker,16,4.4,3.67,,0,0.011084577905209858,False,False
+GM207565,Fractured Vault: Uprising,Platformer,2017,0,204.0,19.04,1,1,0.0,11.0,7.0,,390.4,Steam,Unity,3,17.55,14.66,,0,0.5614596386005487,True,True
+GM830896,Astral Requiem: Origins,Survival,2012,1,7.0,10.26,1,0,1.0,3.0,1.1,1.6,12.7,Steam,Unreal Engine,18,9.46,7.9,,0,0.006628291600663171,False,False
+GM924476,Echoing Orbit: Awakening,Adventure,2014,0,349.0,31.4,0,0,0.0,13.0,56.5,5.2,87.9,Steam,Unity,16,28.95,24.17,,0,0.019961839264135126,False,False
+GM563054,Wild Constellation: Rebirth,Survival,2015,0,49.0,49.56,1,0,1.0,15.0,6.9,5.8,104.9,Steam,Unreal Engine,12,45.69,38.15,,0,0.052860338704697404,False,False
+GM728865,Jade Passage: Origins,Shooter,2023,0,280.0,38.73,1,0,0.0,6.0,33.0,22.0,7.7,Steam,Custom engine,16,35.71,29.82,,0,0.16569603913790665,False,False
+GM144744,Golden Circuit: Rebirth,Shooter,2022,0,350.0,9.55,1,0,1.0,13.0,20.7,31.4,12.4,Steam,Other,16,8.8,7.35,,0,0.26323791597969964,True,True
+GM390126,Azure Grove: Rebirth,Horror,2012,1,9.0,14.36,0,0,1.0,6.0,1.0,6.0,14.4,Steam,Unreal Engine,18,13.24,11.06,,0,0.023505096441547357,False,False
+GM549623,Hidden Nexus: Origins,Simulation,2012,0,399.0,31.02,0,0,1.0,16.0,41.4,19.9,,Steam,Custom engine,3,28.6,23.88,,0,0.10822644632948283,False,False
+GM910409,Celestial Harbor: Origins,Survival,2021,1,3.0,3.09,1,0,1.0,5.0,0.4,29.3,60.9,Steam,Custom engine,16,2.85,2.38,,0,0.30610196377808807,True,True
+GM523366,Indigo Archipelago: Chronicles,Simulation,2019,1,2.0,19.29,0,1,1.0,4.0,2.0,10.6,29.8,Steam,Custom engine,12,17.78,14.85,,0,0.03949775331588246,False,False
+GM941323,Marble Constellation: Chronicles,Simulation,2017,1,4.0,0.0,1,0,1.0,5.0,5.2,3.7,16.7,Steam,Other,3,0.0,0.0,,0,0.0050603711428259405,False,False
+GM466606,Sable Garden: Reckoning,Simulation,2025,0,67.0,28.49,0,1,1.0,13.0,26.7,43.8,17.5,Steam,GameMaker,7,26.27,21.93,,0,0.21543718698779762,True,True
+GM920589,Jade Requiem: Reckoning,Simulation,2025,0,351.0,58.61,0,0,1.0,7.0,18.2,8.0,158.4,Steam,Custom engine,3,54.04,45.12,,0,0.04885807150359619,False,False
+GM732650,Crimson Enclave: Rebirth,Action,2021,0,83.0,20.03,1,1,1.0,14.0,13.5,19.0,338.4,Steam,Unreal Engine,16,18.47,15.42,,0,0.2827195203759482,True,True
+GM577904,Stormbound Orbit: Echoes,Adventure,2018,1,5.0,9.77,1,0,1.0,7.0,1.0,34.3,37.2,Steam,Custom engine,7,9.01,7.52,,1,0.3901939113888842,True,False
+GM569231,Azure Ridge: Uprising,RPG,2015,0,270.0,40.32,0,0,1.0,8.0,44.1,33.9,175.5,Steam,Unreal Engine,12,37.17,31.04,,1,0.46986424041950686,True,False
+GM699986,Golden Tide: Origins,Strategy,2016,1,13.0,10.47,0,0,0.0,5.0,5.5,11.8,63.1,Steam,GameMaker,18,9.65,8.06,,0,0.11505222890418709,False,False
+GM908746,Silver Trail: Ascension,RPG,2016,1,6.0,5.22,0,0,1.0,6.0,1.7,8.9,24.6,Steam,Custom engine,16,4.81,4.02,,0,0.04068331609114569,False,False
+GM471850,Celestial Horizon: Legacy,Simulation,2021,0,219.0,51.9,0,0,1.0,6.0,75.7,9.3,51.8,Steam,Custom engine,3,47.85,39.96,,0,0.040614474690769585,False,False
+GM475777,Neon Ember: Origins,Survival,2017,0,365.0,51.53,1,0,1.0,10.0,5.9,34.7,63.1,Steam,Unity,18,47.51,39.67,,1,0.5227821200066168,True,False
+GM355511,Lunar Beacon: Odyssey,Platformer,2013,1,2.0,10.37,0,0,0.0,,1.6,4.9,11.2,Steam,Unity,3,9.56,7.98,,0,0.007611225326239848,False,False
+GM106492,Celestial Trail: Rebirth,Shooter,2021,1,9.0,4.9,1,0,1.0,7.0,2.0,6.8,88.0,Steam,Unreal Engine,16,4.52,3.77,,0,0.10859421860744428,False,False
+GM857850,Indigo Temple: Origins,Strategy,2013,0,255.0,40.79,0,1,1.0,16.0,17.2,,275.7,Steam,Custom engine,12,37.61,31.4,,0,0.538372805661375,True,True
+GM938031,Golden Horizon: Legacy,Platformer,2025,1,14.0,2.92,0,0,0.0,9.0,0.7,,29.1,Steam,Custom engine,3,2.69,2.25,,0,0.03806977371212107,False,False
+GM618056,Pale Warden: Legacy,Action,2022,1,10.0,5.17,0,0,0.0,5.0,0.2,58.7,61.2,Steam,Godot,16,4.77,3.98,,0,0.5534563366318437,True,True
+GM833229,Crystal Oracle: Rebirth,RPG,2018,0,,38.86,0,0,0.0,9.0,7.5,27.4,73.1,Steam,Custom engine,18,35.83,29.92,,1,0.22841395468293554,True,False
+GM495052,Faded Dominion: Ascension,Action,2021,1,2.0,4.99,1,0,1.0,5.0,1.8,5.1,10.9,Steam,Unity,16,4.6,3.84,,0,0.02270431323810686,False,False
+GM680761,Bronze Archipelago: Rebirth,Strategy,2022,0,177.0,31.42,0,0,0.0,11.0,16.9,98.3,66.0,Steam,Unreal Engine,12,28.97,24.19,5166.3,0,0.7337123343106273,True,True
+GM552789,Phantom Dunes: Legacy,Shooter,2017,1,3.0,0.0,1,0,1.0,6.0,,17.1,9.5,Steam,Unity,18,0.0,0.0,136.6,0,0.09835526898681743,False,False
+GM814998,Jade Dawn: Awakening,Puzzle,2020,1,1.0,9.65,1,0,1.0,3.0,2.9,4.7,,Steam,Godot,3,8.9,7.43,,0,0.01579768458252806,False,False
+GM432039,Misty Zenith: Rebirth,RPG,2019,1,2.0,10.02,1,0,1.0,2.0,1.6,27.2,27.5,Steam,Unity,12,9.24,7.71,,0,0.42385552768367224,True,True
+GM342418,Celestial Compass: Awakening,Simulation,2019,1,9.0,4.82,0,0,0.0,3.0,0.9,,13.3,Steam,Unity,16,4.44,3.71,,0,0.0320743891545279,False,False
+GM533687,Marble Odyssey: Beyond,Puzzle,2017,1,13.0,9.96,0,0,0.0,6.0,1.1,3.5,17.6,Steam,Unity,3,9.18,7.67,,0,0.00470939539455206,False,False
+GM256440,Rogue Frontier: Ascension,Simulation,2024,1,10.0,5.16,0,0,1.0,4.0,2.4,8.6,8.8,Steam,GameMaker,7,4.76,3.97,,0,0.019088058621763576,False,False
+GM635570,Echoing Wilds: Beyond,Action,2013,0,91.0,58.71,0,0,0.0,12.0,8.4,69.2,120.6,Steam,Unity,16,54.13,45.2,,0,0.6742816383314856,True,True
+GM401576,Azure Legacy: Odyssey,Action,2013,1,6.0,14.73,1,0,0.0,9.0,1.4,16.3,,Steam,Unreal Engine,18,13.58,11.34,,0,0.19695231611374006,False,False
+GM468802,Stormbound Fjord: Exodus,Action,2025,1,14.0,3.11,1,0,1.0,5.0,2.2,2.4,40.0,Steam,Unity,12,2.87,2.39,,0,0.015196684128502844,False,False
+GM886430,Wandering Lotus: Odyssey,Action,2024,1,5.0,19.51,0,0,,3.0,0.5,18.1,202.5,Steam,Unity,16,17.99,15.02,,1,0.3013070720772794,True,False
+GM202534,Crystal Crown: Beyond,RPG,2024,1,14.0,0.0,0,0,1.0,5.0,1.5,2.6,20.9,Steam,Custom engine,16,0.0,0.0,403.8,0,0.004009581210569735,False,False
+GM121218,Obsidian Dawn: Origins,Shooter,2012,1,2.0,15.0,0,0,0.0,7.0,2.4,24.3,74.1,Steam,Unity,18,13.83,11.55,,0,0.3556890857665869,True,True
+GM807503,Wild Archipelago: Odyssey,Adventure,2015,1,1.0,14.32,0,0,0.0,5.0,2.5,20.1,6.3,Steam,Unity,12,13.2,11.02,,0,0.06906382070406399,False,False
+GM516955,Bronze Sentinel: Rebirth,Horror,2016,1,3.0,10.46,1,0,0.0,3.0,0.9,13.3,21.2,Steam,Unity,18,9.64,8.05,,0,0.12727383508593582,False,False
+GM616189,Hollow Voyage: Uprising,Action,2023,0,255.0,41.46,0,0,1.0,11.0,38.5,3.9,,Steam,Unreal Engine,12,38.22,31.92,,0,0.012099910624702816,False,False
+GM628032,Velvet Horizon: Beyond,Platformer,2017,0,56.0,60.73,0,0,1.0,13.0,29.8,35.0,,Steam,Other,7,55.99,46.75,,0,0.30342088682271195,True,True
+GM125575,Solar Moon: Rebirth,RPG,2023,1,4.0,5.0,0,0,1.0,6.0,0.7,9.2,,Steam,Unreal Engine,16,4.61,3.85,,0,0.039571469967851144,False,False
+GM347646,Twilight Expedition: Chronicles,Strategy,2020,0,104.0,40.35,0,0,1.0,14.0,13.2,205.1,275.2,Steam,Custom engine,12,37.2,31.06,,1,0.9436823791339906,True,False
+GM202244,Obsidian Sanctuary: Odyssey,Sports,2024,1,10.0,0.0,1,0,1.0,5.0,,12.3,9.9,Steam,Unity,3,0.0,0.0,,0,0.029576843974389776,False,False
+GM931459,Neon Portal: Reckoning,Action,2023,1,12.0,0.0,0,0,1.0,,1.1,,17.8,Steam,Unity,18,0.0,0.0,,0,0.03609336649493348,False,False
+GM384276,Golden Tide: Odyssey,Survival,2021,1,8.0,20.82,1,0,0.0,6.0,0.8,2.5,33.2,Steam,Unreal Engine,7,19.2,16.03,,0,0.012237731831367806,False,False
+GM350089,Glass Prism: Echoes,Adventure,2017,1,3.0,9.91,1,0,1.0,8.0,1.7,65.8,165.2,Steam,GameMaker,16,9.14,7.63,,1,0.8016128426378519,True,False
+GM168024,Pale Spire: Uprising,Survival,2022,1,11.0,5.16,1,1,0.0,10.0,0.9,12.2,5.5,Steam,Unity,16,4.76,3.97,,0,0.035430416389577585,False,False
+GM140932,Rogue Bloom: Beyond,Action,2016,1,6.0,0.0,0,0,1.0,4.0,6.5,22.7,53.1,Steam,Unreal Engine,12,0.0,0.0,,0,0.10279608814449827,False,False
+GM511819,Azure Warden: Ascension,RPG,2016,0,48.0,39.53,1,0,0.0,11.0,54.5,17.5,30.5,Steam,Unity,16,36.45,30.43,,0,0.19307933123178633,False,False
+GM361422,Silent Spire: Odyssey,Survival,2012,0,222.0,60.18,0,0,1.0,13.0,13.2,15.5,78.1,Steam,Unreal Engine,12,55.48,46.33,,0,0.14579275527903496,False,False
+GM562218,Violet Odyssey: Origins,Adventure,2023,0,341.0,20.85,1,0,0.0,,15.1,7.0,213.0,Steam,Unreal Engine,12,19.22,16.05,15962.6,0,0.057922289986811225,False,False
+GM143844,Twilight Eclipse: Legacy,Action,2020,1,5.0,3.03,0,0,1.0,2.0,0.8,9.8,51.9,Steam,Unreal Engine,12,2.79,2.33,,0,0.05150829407256809,False,False
+GM372147,Golden Outpost: Legacy,RPG,2012,0,,29.21,1,1,0.0,15.0,19.1,78.4,258.3,Steam,Unity,12,26.93,22.49,,0,0.7905769872156079,True,True
+GM953949,Distant Dream: Chronicles,Sports,2013,1,5.0,14.69,1,1,1.0,10.0,0.2,18.0,122.7,Steam,Unity,7,13.54,11.31,82.9,0,0.21820176492679866,True,True
+GM938429,Glass Lotus: Beyond,Action,2018,1,13.0,14.26,0,0,1.0,6.0,1.9,9.0,19.3,Steam,Unreal Engine,16,13.15,10.98,,0,0.05348658253597314,False,False
+GM812397,Phantom Vale: Rebirth,Shooter,2017,1,12.0,10.39,1,0,1.0,8.0,0.7,8.7,21.5,Steam,Unity,16,9.58,8.0,156.3,0,0.12479466191219865,False,False
+GM413744,Silent Odyssey: Origins,RPG,2017,0,406.0,38.6,0,0,1.0,15.0,19.9,26.3,25.3,Steam,Unreal Engine,16,35.59,29.72,,0,0.23285227062351077,True,True
+GM362357,Lunar Archipelago: Odyssey,Strategy,2016,1,,14.49,1,0,1.0,3.0,1.8,7.9,16.8,Steam,Unreal Engine,7,13.36,11.16,,0,0.05721758597627097,False,False
+GM334406,Crimson Haven: Odyssey,Shooter,2014,0,311.0,40.83,1,1,1.0,11.0,33.0,5.8,3.9,Steam,Unreal Engine,16,37.64,31.43,,0,0.019096685007512014,False,False
+GM899641,Hidden Skyline: Uprising,Adventure,2016,1,12.0,0.0,0,0,1.0,4.0,4.2,5.8,28.3,Steam,Unity,7,0.0,0.0,,0,0.008763387936382443,False,False
+GM668219,Golden Passage: Origins,,2022,1,13.0,9.73,1,0,1.0,4.0,0.3,5.6,27.1,Steam,Unreal Engine,16,8.97,7.49,,0,0.03193078906009675,False,False
+GM654232,Emerald Fjord: Beyond,Sports,2021,1,10.0,15.55,1,0,1.0,2.0,6.2,15.2,40.6,Steam,Unity,3,14.34,11.97,,1,0.19958348583078028,False,True
+GM709436,Hollow Constellation: Awakening,Puzzle,2021,0,167.0,59.12,0,0,0.0,13.0,21.2,10.9,59.8,Steam,GameMaker,3,54.51,45.51,,0,0.04815431263186524,False,False
+GM373319,Amber Vale: Echoes,Shooter,2023,0,175.0,9.5,0,0,,18.0,32.7,127.4,240.8,Steam,Custom engine,18,8.76,7.31,,1,0.8469937235793603,True,False
+GM471827,Amber Frontier: Awakening,Action,2024,1,12.0,4.81,0,0,1.0,4.0,1.8,19.0,145.9,Steam,Unity,18,4.43,3.7,,0,0.2420777229069987,True,True
+GM356257,Indigo Constellation: Chronicles,Shooter,2013,0,100.0,57.29,0,1,0.0,12.0,27.4,4.5,4.1,Steam,Unreal Engine,12,52.82,44.1,,0,0.005797620293031496,False,False
+GM136430,Silver Frontier: Awakening,Action,2022,1,,19.33,0,0,1.0,3.0,1.8,45.4,50.9,Steam,Unreal Engine,16,17.82,14.88,,1,0.5341662950423288,True,False
+GM525794,Rogue Bloom: Exodus,Simulation,2013,0,35.0,28.53,0,0,1.0,6.0,25.2,7.4,98.1,Steam,Unreal Engine,16,26.3,21.96,,0,0.028656097020340134,False,False
+GM517853,Rogue Temple: Legacy,Survival,2020,0,44.0,19.06,0,1,1.0,14.0,49.5,10.8,25.2,Steam,Unreal Engine,18,17.57,14.67,,0,0.028655616007499954,False,False
+GM934614,Indigo Prism: Chronicles,Adventure,2018,1,,4.93,1,0,1.0,9.0,1.2,11.1,64.7,Steam,GameMaker,12,4.55,3.8,,1,0.11442329874936583,False,True
+GM879849,Phantom Fjord: Exodus,Simulation,2021,1,9.0,10.12,0,0,1.0,4.0,3.9,16.2,3.6,Steam,Unreal Engine,16,9.33,7.79,,0,0.048274238845264744,False,False
+GM724627,Neon Lotus: Reckoning,Action,2020,1,7.0,9.65,0,1,1.0,4.0,2.7,4.1,22.3,Steam,Custom engine,16,8.9,7.43,,0,0.010461406060984172,False,False
+GM432585,Rogue Legacy: Origins,Horror,2016,0,47.0,,0,0,1.0,16.0,20.4,50.3,145.7,Steam,Unreal Engine,18,,,,1,0.5778945094612399,True,False
+GM752983,Golden Moon: Odyssey,Adventure,2018,1,8.0,5.03,1,0,1.0,3.0,2.1,26.6,28.2,Steam,Unity,3,4.64,3.87,,0,0.2715546772359804,True,True
+GM164497,Dusky Wilds: Beyond,Sports,2013,1,14.0,15.6,1,0,0.0,6.0,5.6,20.9,31.3,Steam,Unreal Engine,3,14.38,12.01,,1,0.17359663582446083,False,True
+GM165291,Velvet Shard: Echoes,Simulation,2017,1,3.0,9.55,1,0,1.0,4.0,2.4,7.4,13.4,Steam,Unity,12,8.8,7.35,,0,0.034676317688272486,False,False
+GM755260,Hidden Archipelago: Uprising,Survival,2022,1,3.0,9.68,1,1,1.0,4.0,1.4,5.1,12.7,Steam,Unreal Engine,16,8.92,7.45,,0,0.015508931678699815,False,False
+GM931304,Indigo Labyrinth: Chronicles,RPG,2022,1,7.0,3.08,0,0,1.0,7.0,0.9,5.6,38.1,Steam,GameMaker,16,2.84,2.37,,0,0.025845492743890794,False,False
+GM881003,Golden Trail: Odyssey,Strategy,2024,1,9.0,19.4,0,0,1.0,7.0,1.8,2.6,27.5,Steam,Unity,16,17.89,14.94,,0,0.013401803485216402,False,False
+GM430362,Celestial Shard: Echoes,Action,2022,1,11.0,3.01,0,1,1.0,6.0,1.5,39.1,40.0,Steam,GameMaker,12,2.78,2.32,,0,0.3072174129286031,True,True
+GM413761,Distant Garden: Echoes,Adventure,2024,1,12.0,4.98,0,0,1.0,4.0,2.6,5.7,141.2,Steam,Unreal Engine,7,4.59,3.83,,0,0.027764990864395944,False,False
+GM428489,Hollow Frontier: Rebirth,Sports,2019,0,261.0,59.07,1,0,1.0,14.0,31.1,5.9,26.8,Steam,Unity,3,54.46,45.48,15987.6,0,0.03394785627948261,False,False
+GM139991,Stormbound Warden: Echoes,Shooter,2014,1,3.0,10.03,0,0,1.0,3.0,0.9,24.9,127.2,Steam,Unreal Engine,16,9.25,7.72,,0,0.3788228425438511,True,True
+GM576570,Azure Skyline: Odyssey,Adventure,2016,0,207.0,28.55,0,1,1.0,14.0,29.8,31.6,431.8,Steam,Unreal Engine,16,26.32,21.98,,1,0.3762157404883804,True,False
+GM355579,Stormbound Moon: Awakening,Simulation,2017,1,10.0,4.99,0,0,1.0,5.0,1.1,2.3,3.1,Steam,GameMaker,3,4.6,3.84,,0,0.002569153446412251,False,False
+GM687044,Winter Empire: Awakening,Platformer,2025,1,10.0,0.0,1,1,1.0,4.0,2.3,9.1,26.7,Steam,Godot,7,0.0,0.0,,0,0.019709954738439776,False,False
+GM299724,Rogue Haven: Reckoning,RPG,2019,1,3.0,15.25,1,1,0.0,3.0,0.9,8.8,32.1,Steam,Godot,16,14.06,11.74,,0,0.07173628186864198,False,False
+GM396239,Silver Spire: Legacy,Puzzle,2013,1,8.0,5.22,0,0,0.0,3.0,2.8,14.9,732.5,Steam,GameMaker,3,4.81,4.02,,0,0.14336306561920562,False,False
+GM960762,Ivory Dawn: Ascension,Puzzle,2021,1,11.0,5.08,0,1,1.0,5.0,1.9,5.8,18.1,Steam,Unreal Engine,3,4.68,3.91,,0,0.00663369472384185,False,False
+GM793726,Neon Frontier: Chronicles,Strategy,2014,1,6.0,9.69,0,1,0.0,7.0,1.4,6.0,,Steam,GameMaker,12,8.93,7.46,,0,0.016015626469930724,False,False
+GM290885,Echoing Frontier: Legacy,Survival,2022,1,1.0,10.05,1,0,0.0,8.0,1.4,17.0,8.0,Steam,Unity,18,9.27,7.74,,0,0.09727277185136343,False,False
+GM967465,Pale Portal: Reckoning,Shooter,2021,1,7.0,9.68,0,1,1.0,3.0,0.9,28.1,118.6,Steam,Unreal Engine,18,8.92,7.45,,1,0.3440584374400786,True,False
+GM704658,Shattered Lighthouse: Rebirth,Puzzle,2022,1,4.0,0.0,1,0,1.0,,1.9,19.1,51.2,Steam,Unity,3,0.0,0.0,284.9,0,0.0832675384387322,False,False
+GM195464,Dusky Sanctuary: Uprising,Survival,2015,1,9.0,10.33,0,0,0.0,3.0,8.5,21.0,59.3,Steam,Unity,16,9.52,7.95,,0,0.20316241204150676,True,True
+GM975865,Scarlet Harbor: Rebirth,Strategy,2023,1,6.0,19.88,0,0,0.0,4.0,1.1,6.0,27.6,Steam,GameMaker,7,18.33,15.3,,0,0.02867483320096721,False,False
+GM683473,Solar Haven: Awakening,Action,2025,0,,48.48,0,0,1.0,13.0,18.1,88.9,131.7,Steam,Unreal Engine,16,44.7,37.32,22727.1,1,0.7929839749571306,True,False
+GM881957,Crimson Bastion: Legacy,RPG,2021,1,,15.03,0,0,1.0,5.0,2.3,5.7,22.7,Steam,Unreal Engine,16,13.86,11.57,,0,0.027367257873036527,False,False
+GM809623,Indigo Bastion: Ascension,Shooter,2025,1,6.0,15.4,0,0,1.0,5.0,1.9,8.8,120.4,Steam,Godot,18,14.2,11.86,,0,0.1632417859487533,False,False
+GM759907,Misty Sanctuary: Chronicles,Simulation,2023,1,3.0,,1,0,1.0,3.0,1.1,1.5,7.1,Steam,GameMaker,7,,,,0,0.004933005774478083,False,False
+GM202401,Celestial Rift: Uprising,RPG,2019,1,9.0,4.95,1,0,0.0,7.0,1.3,4.8,,Steam,Unity,16,4.56,3.81,,0,0.021856564916323373,False,False
+GM896057,Pale Meadow: Exodus,Adventure,2021,1,7.0,0.0,1,0,0.0,7.0,1.9,5.4,187.4,Steam,Unreal Engine,12,0.0,0.0,,0,0.018129007493887486,False,False
+GM776600,Distant Orbit: Chronicles,Shooter,2024,0,115.0,59.41,1,0,0.0,13.0,39.2,54.6,290.8,Steam,Unity,16,54.77,45.74,,1,0.8591970693743183,True,False
+GM563790,Velvet Tide: Exodus,Action,2015,1,4.0,4.78,0,0,1.0,2.0,3.0,0.7,1.9,Steam,Unreal Engine,16,4.41,3.68,,0,0.0014726963862233553,False,False
+GM408550,Velvet Sanctuary: Origins,Strategy,2025,0,185.0,9.51,0,0,1.0,6.0,13.5,22.4,36.6,Steam,Custom engine,12,8.77,7.32,,0,0.10289448748488962,False,False
+GM793812,Distant Odyssey: Legacy,Adventure,2021,1,10.0,2.98,0,0,1.0,5.0,1.9,5.9,109.4,Steam,GameMaker,12,2.75,2.29,,0,0.03088561258174311,False,False
+GM822814,Stormbound Archipelago: Beyond,Adventure,2023,1,12.0,20.98,0,1,0.0,5.0,2.0,24.3,,Steam,Unity,16,19.34,16.15,,0,0.16791254018476504,False,False
+GM200083,Velvet Skyline: Echoes,Shooter,2012,1,10.0,9.54,0,0,1.0,7.0,4.0,,,Steam,Unreal Engine,16,8.8,7.34,,1,0.12310701869615988,False,True
+GM440645,Indigo Ember: Rebirth,Action,2021,0,396.0,56.99,0,0,1.0,12.0,17.2,32.3,8.1,Steam,Custom engine,16,52.54,43.87,,0,0.1977986525569988,False,False
+GM616030,Marble Meadow: Legacy,Strategy,2016,1,14.0,15.5,0,1,1.0,3.0,0.6,20.4,32.2,Steam,Unity,18,14.29,11.93,,0,0.16133685233012288,False,False
+GM706403,Golden Depths: Origins,Simulation,2013,0,228.0,39.01,0,0,1.0,10.0,51.3,12.5,43.8,Steam,Custom engine,18,35.97,30.03,,0,0.066684272645185,False,False
+GM706090,Marble Wilds: Chronicles,Shooter,2025,1,5.0,14.63,1,0,0.0,5.0,1.4,39.2,19.7,Steam,Unity,18,13.49,11.26,,0,0.583864453933634,True,True
+GM525667,Indigo Lagoon: Origins,Racing,2019,1,10.0,9.72,0,0,1.0,5.0,3.6,1.8,5.8,Steam,Custom engine,3,8.96,7.48,,0,0.0019588726017494068,False,False
+GM225817,Indigo Legacy: Chronicles,RPG,2016,0,53.0,20.33,0,0,1.0,14.0,16.3,8.5,107.9,Steam,Unreal Engine,12,18.74,15.65,,0,0.05163428574450978,False,False
+GM474823,Dusky Sanctuary: Odyssey,Action,2016,1,8.0,0.0,1,0,1.0,5.0,1.3,,20.0,Steam,Unity,12,0.0,0.0,,0,0.05708241201489921,False,False
+GM352040,Lunar Constellation: Ascension,Survival,2025,1,14.0,14.92,1,1,0.0,2.0,0.7,9.6,19.4,Steam,Unity,18,13.76,11.49,,0,0.05763005634035376,False,False
+GM407400,Shattered Ember: Rebirth,Survival,2016,1,11.0,20.07,0,0,1.0,3.0,0.9,1.4,3.7,Steam,Unity,16,18.5,15.45,,0,0.0033097097459402346,False,False
+GM438502,Marble Lighthouse: Awakening,RPG,2019,1,5.0,4.86,0,0,1.0,4.0,4.1,4.3,23.2,Steam,GameMaker,16,4.48,3.74,,0,0.017658207373079677,False,False
+GM823658,Astral Haven: Awakening,RPG,2012,0,,19.43,0,0,0.0,16.0,21.9,10.8,74.1,Steam,Unreal Engine,7,17.91,14.96,3301.6,0,0.059721770219996154,False,False
+GM258577,Hollow Empire: Rebirth,RPG,2022,1,11.0,10.47,1,0,1.0,3.0,0.4,1.2,14.0,Steam,GameMaker,12,9.65,8.06,,0,0.008442010093435946,False,False
+GM235433,Neon Ember: Chronicles,Simulation,2025,0,280.0,48.66,0,0,0.0,14.0,25.1,24.6,222.5,Steam,Unity,12,44.86,37.46,,0,0.2421358892921896,True,True
+GM953074,Ruby Nexus: Echoes,Strategy,2022,1,3.0,20.26,0,0,1.0,8.0,,4.5,23.6,Steam,GameMaker,7,18.68,15.6,,0,0.021171480002773267,False,False
+GM106227,Jade Tide: Legacy,Strategy,2023,1,10.0,9.68,0,0,0.0,3.0,0.1,6.4,65.8,Steam,Unity,18,8.92,7.45,,0,0.03706915765310338,False,False
+GM949491,Sable Sanctuary: Chronicles,Simulation,2021,0,117.0,50.81,1,0,1.0,13.0,16.3,18.9,60.0,Steam,Custom engine,12,46.85,39.12,,1,0.19420635766980857,False,True
+GM223733,Crystal Passage: Legacy,Survival,2025,1,6.0,3.04,1,0,0.0,,6.2,1.9,17.5,Steam,Godot,16,2.8,2.34,,0,0.0070362430932627215,False,False
+GM409060,Twilight Bastion: Echoes,Platformer,2025,1,9.0,19.55,0,0,0.0,9.0,1.6,12.7,12.4,Steam,Unity,7,18.02,15.05,,0,0.052925228779103696,False,False
+GM752325,Ruby Rift: Awakening,Strategy,2021,1,1.0,9.75,0,0,1.0,6.0,0.6,8.0,20.0,Steam,Unreal Engine,12,8.99,7.51,,0,0.03118151282532675,False,False
+GM185184,Crystal Warden: Uprising,Simulation,2014,1,2.0,4.82,0,0,0.0,3.0,1.3,39.4,13.2,Steam,GameMaker,12,4.44,3.71,,0,0.17854382167521873,False,False
+GM712734,Pale Garden: Origins,RPG,2015,0,62.0,40.73,0,0,0.0,8.0,30.6,14.6,506.1,Steam,Unreal Engine,16,37.55,31.36,,1,0.22534158647680166,True,False
+GM211307,Wandering Lotus: Origins,Sports,2020,1,1.0,20.22,1,0,0.0,,5.0,13.5,13.5,Steam,Unity,3,18.64,15.57,,0,0.09576876534673075,False,False
+GM161007,Shattered Expedition: Origins,Platformer,2022,1,4.0,9.83,1,0,,5.0,3.2,2.1,10.3,Steam,Unity,12,9.06,7.57,201.4,0,0.0060007373861436265,False,False
+GM675875,Amber Depths: Rebirth,Survival,2022,1,6.0,4.78,1,0,0.0,6.0,0.7,14.0,6.3,Steam,Unreal Engine,16,4.41,3.68,,0,0.05275070284577682,False,False
+GM178569,Radiant Haven: Chronicles,RPG,2021,0,351.0,38.6,0,0,1.0,10.0,54.2,,334.5,Steam,Custom engine,12,35.59,29.72,,1,0.6975865135834667,True,False
+GM315534,Wandering Prism: Awakening,Horror,2012,1,3.0,15.5,0,0,0.0,5.0,0.6,8.3,110.2,Steam,Unity,18,14.29,11.93,,0,0.0719256345693515,False,False
+GM304027,Violet Empire: Echoes,Strategy,2020,0,328.0,48.19,0,0,1.0,13.0,11.5,51.5,50.2,Steam,Unity,7,44.43,37.1,,0,0.5459438295657875,True,True
+GM366981,Gilded Orbit: Echoes,Platformer,2024,0,370.0,61.4,0,0,1.0,13.0,28.2,40.5,346.5,Steam,Custom engine,3,56.61,47.27,,0,0.5495850319100786,True,True
+GM508061,Cinder Haven: Beyond,Platformer,2012,1,5.0,10.48,0,0,1.0,4.0,0.6,33.5,75.3,Steam,Unreal Engine,3,9.66,8.07,,0,0.30776333277740864,True,True
+GM670968,Obsidian Citadel: Ascension,Survival,2013,1,6.0,5.06,0,0,1.0,5.0,,4.5,53.7,Steam,Unity,18,4.67,3.9,311.7,0,0.018413448467856596,False,False
+GM113094,Marble Labyrinth: Legacy,Action,2023,1,5.0,10.35,0,1,0.0,5.0,3.5,16.8,34.0,Steam,Unity,16,9.54,7.97,,0,0.10235040735289998,False,False
+GM343278,Lunar Ridge: Chronicles,Adventure,2021,0,222.0,31.4,1,0,1.0,15.0,10.2,37.0,330.1,Steam,Custom engine,7,28.95,24.17,,1,0.5874257166010208,True,False
+GM708891,Dusky Spire: Exodus,Platformer,2021,1,8.0,0.0,0,0,1.0,3.0,1.1,,141.2,Steam,Custom engine,7,0.0,0.0,,0,0.12844525128332102,False,False
+GM248909,Stormbound Meadow: Exodus,Action,2022,0,98.0,19.18,1,0,1.0,21.0,18.6,5.3,17.3,Steam,Unity,18,17.68,14.77,,0,0.02443851070567101,False,False
+GM507591,Dusky Enclave: Uprising,Simulation,2012,1,5.0,5.03,0,0,1.0,6.0,1.3,8.2,15.6,Steam,GameMaker,7,4.64,3.87,179.3,0,0.022171708735215213,False,False
+GM739617,Electric Constellation: Reckoning,Platformer,2013,0,345.0,20.0,0,0,0.0,16.0,18.5,8.6,83.7,Steam,GameMaker,16,18.44,15.4,,0,0.033340203847655146,False,False
+GM574900,Faded Grove: Awakening,Adventure,2022,1,6.0,19.9,0,0,1.0,8.0,1.7,27.0,146.8,Steam,Unity,12,18.35,15.32,,1,0.3969177773780555,True,False
+GM356843,Hidden Sentinel: Ascension,,2019,1,8.0,9.92,0,0,0.0,1.0,1.5,3.5,124.4,Steam,Unity,12,9.15,7.64,,0,0.016757521860516482,False,False
+GM413078,Lunar Archipelago: Legacy,Strategy,2023,0,244.0,10.15,0,0,1.0,11.0,42.4,44.8,292.6,Steam,Unity,7,9.36,7.81,,0,0.5577512769145719,True,True
+GM445514,Rogue Ember: Odyssey,Platformer,2024,1,6.0,4.78,0,1,1.0,5.0,2.7,6.0,23.8,Steam,Unity,16,4.41,3.68,,0,0.012069277895062836,False,False
+GM776314,Electric Summit: Origins,Adventure,2018,1,11.0,,1,0,0.0,5.0,3.6,77.5,66.5,Steam,Unity,7,,,,1,0.7318155096747445,True,False
+GM477646,Pale Requiem: Origins,Puzzle,2200,0,234.0,30.36,1,0,0.0,14.0,32.7,77.4,496.7,Steam,Unity,12,27.99,23.37,,1,0.49588243745394006,True,False
+GM953260,Opal Bastion: Chronicles,Action,2017,1,14.0,,0,0,0.0,3.0,0.9,11.5,17.2,Steam,Unreal Engine,16,,,,1,0.050324606530559306,False,True
+GM654845,Phantom Trail: Odyssey,Shooter,2015,1,10.0,9.68,0,0,1.0,5.0,2.0,30.1,103.3,Steam,Unreal Engine,12,8.92,7.45,,1,0.4425528609411483,True,False
+GM853606,Faded Summit: Beyond,Action,2023,0,231.0,57.61,1,0,1.0,14.0,18.0,7.6,24.8,Steam,Unreal Engine,18,53.11,44.35,5622.4,0,0.06597260071284178,False,False
+GM495732,Lunar Portal: Awakening,Strategy,2013,1,,14.43,1,0,1.0,3.0,0.4,3.9,11.9,Steam,Unity,12,13.3,11.11,,0,0.019978019996213736,False,False
+GM300615,Velvet Ember: Uprising,RPG,2018,1,9.0,2.85,0,0,1.0,4.0,2.1,40.2,,Steam,GameMaker,16,2.63,2.19,,1,0.4467547431885771,True,False
+GM392075,Silent Frontier: Odyssey,Strategy,2019,1,14.0,10.27,1,1,1.0,6.0,1.8,1.7,7.4,Steam,Unity,12,9.47,7.91,,0,0.005028888871622689,False,False
+GM655544,Silver Gateway: Uprising,Racing,2020,1,14.0,10.35,1,0,0.0,5.0,2.2,9.1,,Steam,Unity,3,9.54,7.97,,0,0.04501802083918821,False,False
+GM254087,Indigo Circuit: Origins,Action,2016,1,8.0,0.0,0,0,1.0,4.0,1.2,25.1,28.0,Steam,Godot,12,0.0,0.0,,0,0.12853019143956423,False,False
+GM977007,Twilight Temple: Uprising,Strategy,2025,1,2.0,2.84,1,0,0.0,3.0,0.9,38.2,23.6,Steam,Other,7,2.62,2.19,,0,0.2712365478697648,True,True
+GM562182,Wild Moon: Legacy,Simulation,2016,1,2.0,0.0,1,1,1.0,7.0,1.5,5.1,15.4,Steam,Unity,3,0.0,0.0,,0,0.005615492694973278,False,False
+GM943644,Amber Sanctuary: Awakening,Sports,2025,0,371.0,38.13,1,0,1.0,9.0,24.6,40.2,53.7,Steam,Unreal Engine,12,35.15,29.35,,0,0.450752061582547,True,True
+GM305772,Wandering Ember: Echoes,RPG,2022,1,13.0,15.13,1,0,1.0,7.0,2.7,3.5,9.9,Steam,Unity,18,13.95,11.65,,0,0.024102654724803947,False,False
+GM524885,Stormbound Mirage: Awakening,Platformer,2021,0,179.0,49.71,0,1,1.0,11.0,49.4,1.8,59.2,Steam,GameMaker,3,45.83,38.27,,0,0.005837874214946942,False,False
+GM227310,Jade Garden: Rebirth,Sports,2023,0,115.0,51.15,1,0,0.0,8.0,16.1,,80.9,Steam,Unity,7,47.16,39.38,,0,0.3344796840127153,True,True
+GM445872,Faded Legacy: Uprising,,2023,1,12.0,10.28,0,0,1.0,5.0,1.4,5.7,4.7,Steam,Unity,18,9.48,7.91,,0,0.013127626968076064,False,False
+GM942335,Azure Ridge: Rebirth,Horror,2016,0,236.0,9.63,0,0,0.0,12.0,29.3,46.8,160.8,Steam,Unreal Engine,18,8.88,7.41,,0,0.3609315052971908,True,True
+GM612549,Faded Tide: Odyssey,Action,2025,1,11.0,10.45,0,0,1.0,4.0,4.9,8.1,67.6,Steam,Unreal Engine,16,9.63,8.04,557.1,1,0.07657444584587003,False,True
+GM799877,Emerald Horizon: Odyssey,RPG,2018,1,13.0,2.89,0,0,1.0,6.0,3.5,11.9,,Steam,Unity,12,2.66,2.22,,1,0.06994411330358588,False,True
+GM948084,Phantom Mirage: Legacy,Action,2022,1,2.0,0.0,1,1,1.0,8.0,0.4,,122.9,Steam,Unreal Engine,18,0.0,0.0,,0,0.2083853362473343,True,True
+GM218048,Velvet Zenith: Legacy,Adventure,2021,1,5.0,10.33,0,0,1.0,3.0,6.0,5.9,22.4,Steam,Other,7,9.52,7.95,,0,0.017689935909879696,False,False
+GM132489,Obsidian Circuit: Chronicles,Survival,2015,1,,10.04,1,0,0.0,8.0,1.1,4.9,1.3,Steam,Unreal Engine,16,9.26,7.73,,0,0.007823106118635566,False,False
+GM716232,Sable Portal: Awakening,Shooter,2014,1,5.0,19.64,1,0,1.0,3.0,4.1,,71.3,Steam,Custom engine,18,18.11,15.12,,0,0.4975740406161653,True,True
+GM390847,Dusky Frontier: Uprising,Action,2017,1,5.0,0.0,0,0,0.0,2.0,0.9,36.1,129.7,Steam,Unreal Engine,12,0.0,0.0,,0,0.19008067443334015,False,False
+GM426607,Violet Eclipse: Rebirth,Racing,2022,0,231.0,38.05,1,0,0.0,12.0,14.0,5.8,118.1,Steam,Unreal Engine,3,35.08,29.29,,0,0.027324851458948807,False,False
+GM756768,Emerald Ember: Legacy,Simulation,2024,1,8.0,19.19,0,0,1.0,7.0,3.3,5.4,85.6,Steam,Unity,7,17.69,14.77,,0,0.03351968365920812,False,False
+GM132052,Cinder Circuit: Odyssey,Action,2012,1,12.0,5.17,1,0,1.0,6.0,2.5,7.4,42.8,Steam,Unity,16,4.77,3.98,,0,0.07404931517161853,False,False
+GM370734,Solar Compass: Beyond,Puzzle,2018,0,157.0,59.81,0,0,1.0,16.0,5.8,12.3,92.4,Steam,Other,3,55.14,46.05,,0,0.07712238912374364,False,False
+GM439783,Crimson Sentinel: Echoes,,2024,1,5.0,,0,0,0.0,9.0,0.6,23.9,7.4,Steam,Unreal Engine,18,,,,0,0.08615976820979715,False,False
+GM723551,Hollow Nexus: Ascension,RPG,2018,1,11.0,9.61,0,1,1.0,4.0,1.5,4.4,33.8,Steam,Unity,16,8.86,7.4,,0,0.015828482420930448,False,False
+GM622424,Astral Frontier: Odyssey,Survival,2024,0,273.0,61.86,0,0,0.0,14.0,14.2,18.3,19.7,Steam,Unreal Engine,16,57.03,47.62,,0,0.08476591592128435,False,False
+GM688148,Marble Horizon: Rebirth,Survival,2017,1,6.0,9.92,1,1,1.0,3.0,2.2,7.4,55.2,Steam,Unity,18,9.15,7.64,,0,0.06047132813308303,False,False
+GM216778,Silent Oracle: Uprising,Shooter,2025,1,14.0,14.71,1,0,0.0,4.0,3.0,,4.5,Steam,Custom engine,18,13.56,11.32,,0,0.05728252599189877,False,False
+GM856954,Hidden Dunes: Beyond,Platformer,2022,1,15.0,20.92,0,0,1.0,4.0,2.0,7.7,90.1,Steam,Unreal Engine,7,19.29,16.11,,0,0.05347994999757807,False,False
+GM784209,Indigo Empire: Beyond,Puzzle,2014,1,4.0,5.23,0,0,0.0,7.0,1.7,3.2,25.1,Steam,Unity,3,4.82,4.03,,0,0.0041631199337412595,False,False
+GM319951,Rogue Moon: Odyssey,Shooter,2016,1,1.0,14.42,1,0,1.0,6.0,0.3,5.2,3.2,Steam,Other,18,13.29,11.1,,0,0.023302662281980777,False,False
+GM327455,Astral Mirage: Origins,RPG,2021,1,10.0,15.26,1,0,1.0,4.0,1.1,9.1,10.8,Steam,Unreal Engine,12,14.07,11.75,,0,0.0760625024288388,False,False
+GM745807,Fractured Requiem: Odyssey,Horror,2025,1,13.0,10.3,0,0,1.0,6.0,0.5,12.4,30.4,Steam,Unreal Engine,16,9.5,7.93,,0,0.0938453992113612,False,False
+GM717182,Amber Voyage: Uprising,Simulation,2024,1,2.0,5.09,1,0,1.0,6.0,1.4,,109.9,Steam,GameMaker,12,4.69,3.92,,0,0.36746592969481723,True,True
+GM389037,Stellar Summit: Odyssey,Action,2023,0,268.0,61.16,0,0,1.0,8.0,20.8,13.0,22.2,Steam,Unity,12,56.39,47.08,,1,0.09739529840558062,False,True
+GM234197,Marble Mirage: Ascension,Adventure,2018,1,11.0,9.68,1,1,1.0,7.0,2.4,4.9,16.7,Steam,Godot,16,8.92,7.45,,0,0.019598357520749603,False,False
+GM748608,Stellar Dunes: Chronicles,Shooter,2024,1,11.0,15.42,0,1,1.0,4.0,4.1,22.5,75.2,Steam,Unity,18,14.22,11.87,,1,0.3306655421138238,True,False
+GM370208,Faded Skyline: Odyssey,Horror,2018,1,13.0,20.75,1,0,1.0,4.0,0.9,16.2,59.9,Steam,Unreal Engine,18,19.13,15.97,,0,0.304391059829427,True,True
+GM640247,Opal Trail: Ascension,Simulation,2021,1,,0.0,0,0,0.0,6.0,1.9,,8.9,Steam,Godot,12,0.0,0.0,,0,0.013905750158547088,False,False
+GM407367,Ruby Dawn: Chronicles,Survival,2024,1,8.0,0.0,1,0,1.0,5.0,0.9,13.8,15.7,Steam,Unity,18,0.0,0.0,,1,0.06075829112456924,False,True
+GM763861,Wild Grove: Beyond,Platformer,2013,1,15.0,2.91,0,1,0.0,3.0,2.3,2.2,17.5,Steam,Custom engine,3,2.68,2.24,,0,0.0019184069882647906,False,False
+GM107843,Violet Beacon: Exodus,Puzzle,2020,0,66.0,31.1,1,0,1.0,12.0,14.4,9.0,35.9,Steam,Unity,3,28.67,23.94,,0,0.03918417289245288,False,False
+GM413660,Azure Odyssey: Odyssey,RPG,2023,0,83.0,62.81,0,0,0.0,18.0,34.9,22.8,46.0,Steam,Unreal Engine,16,57.91,48.35,,0,0.18898677638390404,False,False
+GM124010,Jade Passage: Odyssey,Action,2019,1,8.0,5.23,0,0,1.0,7.0,0.5,10.3,24.2,Steam,Other,16,4.82,4.03,,0,0.047494889337553824,False,False
+GM258466,Violet Lighthouse: Uprising,RPG,2025,1,5.0,14.48,0,0,1.0,8.0,1.4,16.2,24.4,Steam,Unity,18,13.35,11.15,,0,0.16464081732261684,False,False
+GM379245,Electric Zenith: Awakening,Racing,2024,0,390.0,60.34,1,0,1.0,10.0,71.3,9.1,21.1,Steam,Unreal Engine,3,55.63,46.45,24435.3,0,0.04791039028533302,False,False
+GM254967,Violet Fjord: Exodus,Adventure,2020,1,13.0,3.03,0,0,1.0,4.0,1.2,11.1,,Steam,Unreal Engine,12,2.79,2.33,,0,0.03665939210226527,False,False
+GM639007,Solar Constellation: Ascension,Horror,2017,1,5.0,15.72,0,0,1.0,4.0,1.3,9.9,12.1,Steam,Unity,18,14.49,12.1,,0,0.0604884103964481,False,False
+GM498667,Gilded Lagoon: Uprising,Shooter,2023,0,69.0,62.23,0,0,1.0,16.0,27.3,39.5,27.7,Steam,Unity,16,57.37,47.91,,0,0.48441369676153667,True,True
+GM752549,Bronze Empire: Awakening,Adventure,2025,1,12.0,10.29,0,1,1.0,8.0,2.9,3.7,15.5,Steam,GameMaker,7,9.49,7.92,,0,0.007313655559487197,False,False
+GM312229,Emerald Sentinel: Exodus,Platformer,2023,1,2.0,9.7,0,0,1.0,7.0,1.0,5.8,56.1,Steam,GameMaker,3,8.94,7.47,,0,0.025063020855750424,False,False
+GM908296,Fractured Bloom: Beyond,Action,2014,1,5.0,4.91,0,0,,6.0,1.0,10.7,39.5,Steam,Unreal Engine,12,4.53,3.78,,0,0.050561573526256585,False,False
+GM627651,Shattered Labyrinth: Origins,Survival,2019,1,6.0,9.77,1,1,1.0,4.0,1.8,18.9,50.2,Steam,Unity,12,9.01,7.52,,0,0.20480748784707545,True,True
+GM686375,Shattered Expedition: Reckoning,Shooter,2013,0,34.0,61.5,1,1,1.0,10.0,20.3,36.9,188.5,Steam,Other,16,56.7,47.35,,0,0.6143331926183154,True,True
+GM842865,Ivory Gateway: Odyssey,Platformer,2013,1,9.0,5.02,0,1,1.0,7.0,1.5,75.1,73.7,Steam,Unity,3,4.63,3.86,,0,0.4852565910528972,True,True
+GM820665,Distant Rift: Legacy,Sports,2023,1,12.0,14.26,0,1,1.0,10.0,,11.1,16.2,Steam,Unity,3,13.15,10.98,,0,0.03124805144828533,False,False
+GM445423,Opal Dunes: Origins,Strategy,2017,1,4.0,10.42,0,0,1.0,7.0,1.0,4.7,57.1,Steam,Godot,16,9.61,8.02,,0,0.032756117771498366,False,False
+GM708425,Jade Shores: Reckoning,Simulation,2021,1,8.0,10.39,0,0,1.0,7.0,1.6,0.9,4.4,Steam,Unity,3,9.58,8.0,,0,0.0015989434466535826,False,False
+GM235777,Indigo Passage: Legacy,Action,2020,0,79.0,50.85,0,0,1.0,11.0,4.7,6.7,54.3,Steam,Unreal Engine,16,46.88,39.15,,0,0.03358604528299853,False,False
+GM825732,Stellar Harbor: Ascension,,2017,0,268.0,50.07,1,0,1.0,10.0,8.7,17.4,268.9,Steam,Unreal Engine,12,46.16,38.55,,1,0.33335110768676945,True,False
+GM906921,Rogue Crown: Reckoning,Action,2015,1,3.0,20.48,0,0,0.0,3.0,,14.9,34.0,Steam,Unity,12,18.88,15.77,193.6,0,0.12121231599016821,False,False
+GM662279,Twilight Lotus: Chronicles,Platformer,2022,0,,58.27,1,0,1.0,,11.9,83.4,356.3,Steam,Unreal Engine,12,53.72,44.86,,1,0.8418042443591432,True,False
+GM493016,Solar Trail: Awakening,Strategy,2024,1,3.0,5.02,0,1,1.0,5.0,2.7,0.7,4.6,Steam,Unity,7,4.63,3.86,,0,0.001181032392993087,False,False
+GM671858,Gilded Outpost: Origins,RPG,2024,0,246.0,,0,0,0.0,19.0,32.3,3.0,71.1,Steam,Other,3,,,,0,0.012669436443823292,False,False
+GM420884,Rogue Empire: Beyond,Shooter,2019,0,289.0,57.74,1,0,1.0,19.0,18.6,122.2,90.6,Steam,Unreal Engine,16,53.23,44.45,,1,0.9367744062760963,True,False
+GM679340,Crystal Lotus: Uprising,Survival,2024,1,8.0,9.77,1,1,1.0,3.0,2.4,27.1,30.0,Steam,Unity,18,9.01,7.52,,0,0.30566286421158245,True,True
+GM371120,Hidden Garden: Echoes,RPG,2025,0,,59.21,1,1,0.0,13.0,13.1,12.2,71.2,Steam,Unreal Engine,12,54.59,45.58,,0,0.11033753955863027,False,False
+GM194959,Silver Summit: Uprising,Shooter,2015,1,11.0,14.71,1,0,1.0,8.0,2.3,50.9,120.3,Steam,Unity,18,13.56,11.32,,1,0.8603337936600872,True,False
+GM754621,Silver Temple: Legacy,Platformer,2020,1,4.0,15.25,0,1,1.0,9.0,3.8,17.1,31.8,Steam,GameMaker,7,14.06,11.74,,0,0.09589015567673365,False,False
+GM642212,Faded Oracle: Awakening,Sports,2021,0,152.0,38.97,1,1,0.0,17.0,53.2,36.7,17.3,Steam,Unreal Engine,3,35.93,30.0,,1,0.20383068567600957,True,False
+GM774691,Electric Outpost: Legacy,Action,2024,1,12.0,9.73,0,0,1.0,4.0,2.7,7.9,40.0,Steam,Godot,16,8.97,7.49,,0,0.0644258544415389,False,False
+GM345485,Rogue Mirage: Awakening,Horror,2016,1,5.0,20.7,0,0,1.0,6.0,0.7,5.7,9.6,Steam,Unreal Engine,16,19.08,15.94,,0,0.01919139157946593,False,False
+GM668133,Distant Mirage: Odyssey,Platformer,2024,1,12.0,14.48,0,0,1.0,2.0,2.0,4.7,18.8,Steam,Unity,7,13.35,11.15,873.6,0,0.013418705709737357,False,False
+GM883111,Echoing Gateway: Beyond,RPG,2022,1,14.0,9.8,0,0,1.0,5.0,1.4,1.4,1.5,Steam,Unity,7,9.04,7.54,,0,0.0025009249177312355,False,False
+GM389610,Fractured Frontier: Legacy,Platformer,2019,1,4.0,15.51,0,0,1.0,5.0,1.4,24.4,64.5,Steam,Unity,7,14.3,11.94,,1,0.23926718420003038,True,False
+GM516005,Lunar Moon: Reckoning,Horror,2018,1,,10.36,0,1,1.0,7.0,0.8,4.0,55.0,Steam,Unity,16,9.55,7.98,,0,0.015307101926897096,False,False
+GM626507,Hollow Lotus: Legacy,Strategy,2012,1,1.0,14.34,0,0,1.0,3.0,1.4,11.9,21.4,Steam,Unity,12,13.22,11.04,,0,0.08536262857190596,False,False
+GM515227,Emerald Gateway: Odyssey,Shooter,2024,1,9.0,14.49,1,0,1.0,3.0,1.1,8.0,71.8,Steam,Unity,16,13.36,11.16,,0,0.19805586374570092,False,False
+GM770721,Scarlet Frontier: Legacy,Platformer,2018,0,170.0,9.81,0,0,0.0,12.0,28.6,144.0,248.4,Steam,Unity,12,9.04,7.55,,0,0.793111273535404,True,True
+GM114519,Radiant Vault: Origins,Strategy,2022,0,177.0,29.77,0,1,0.0,13.0,12.4,26.3,185.2,Steam,Unity,12,27.45,22.92,,0,0.22200411061486194,True,True
+GM516536,Phantom Enclave: Exodus,Horror,2015,1,3.0,15.25,1,0,1.0,4.0,2.8,2.1,12.3,Steam,GameMaker,16,14.06,11.74,,0,0.013183144741956128,False,False
+GM377431,Silver Lagoon: Beyond,RPG,2018,0,373.0,19.68,1,0,1.0,11.0,32.4,119.5,914.3,Steam,Custom engine,16,18.14,15.15,,1,0.9492045578990046,True,False
+GM727395,Celestial Sanctuary: Reckoning,RPG,2015,1,1.0,10.49,0,0,1.0,3.0,0.8,33.7,345.9,Steam,Unity,16,9.67,8.08,,0,0.5932848530972965,True,True
+GM696711,Misty Lotus: Rebirth,Survival,2016,1,6.0,0.0,0,0,0.0,7.0,1.6,19.1,67.5,Steam,Unity,12,0.0,0.0,,0,0.06840319925099525,False,False
+GM112316,Celestial Zenith: Exodus,RPG,2023,1,3.0,10.43,0,0,0.0,,0.2,7.7,37.3,Steam,Unreal Engine,12,9.62,8.03,,0,0.03441651766876865,False,False
+GM629728,Astral Dream: Awakening,Adventure,2020,1,5.0,4.78,0,0,1.0,3.0,1.8,2.7,3.1,Steam,Godot,12,4.41,3.68,,0,0.003522993451270293,False,False
+GM924439,Sable Sentinel: Legacy,Racing,2023,0,147.0,9.7,1,1,0.0,15.0,9.0,12.4,66.8,Steam,Unity,7,8.94,7.47,,0,0.043532559049866526,False,False
+GM939018,Indigo Dunes: Odyssey,Adventure,2021,1,5.0,15.58,0,1,1.0,5.0,3.0,,13.1,Steam,Godot,18,14.36,11.99,,0,0.04408086822236317,False,False
+GM975709,Azure Constellation: Odyssey,Platformer,2020,1,2.0,10.25,0,0,1.0,3.0,1.4,10.6,6.3,Steam,GameMaker,16,9.45,7.89,,0,0.03216502554277062,False,False
+GM569949,Hollow Horizon: Legacy,Strategy,2015,1,,10.17,1,0,1.0,5.0,1.4,2.9,25.1,Steam,Custom engine,12,9.38,7.83,,0,0.015213925660634427,False,False
+GM807502,Fractured Zenith: Chronicles,RPG,2018,1,4.0,10.31,0,1,1.0,,2.3,42.4,19.1,Steam,Custom engine,12,9.51,7.94,,0,0.3401639733679702,True,True
+GM766784,Blazing Moon: Origins,Platformer,2020,1,1.0,10.26,1,0,1.0,5.0,1.3,14.6,,Steam,Godot,12,9.46,7.9,,1,0.1548228435416354,False,True
+GM892239,Gilded Skyline: Beyond,Survival,2017,1,10.0,9.71,1,0,1.0,5.0,0.2,3.6,12.8,Steam,Unity,18,8.95,7.48,,0,0.01637907483876626,False,False
+GM157537,Dusky Constellation: Chronicles,Strategy,2015,1,12.0,19.77,1,0,1.0,2.0,4.0,2.4,,Steam,Custom engine,7,18.23,15.22,,0,0.014742796300228178,False,False
+GM999377,Faded Trail: Reckoning,Survival,2018,1,14.0,15.64,1,1,0.0,3.0,1.8,49.5,177.4,Steam,Unity,18,14.42,12.04,,1,0.6777879474536358,True,False
+GM919305,Astral Sentinel: Exodus,Shooter,2025,1,1.0,4.93,0,0,1.0,8.0,2.7,8.9,75.0,Steam,Unreal Engine,16,4.55,3.8,,0,0.07254663451571773,False,False
+GM818283,Dusky Dawn: Rebirth,Horror,2024,1,10.0,0.0,0,0,0.0,3.0,0.6,6.6,3.1,Steam,Unreal Engine,18,0.0,0.0,,0,0.004163648671299837,False,False
+GM435470,Shattered Tide: Legacy,RPG,2020,1,5.0,0.0,0,1,0.0,4.0,1.4,5.3,5.8,Steam,Godot,12,0.0,0.0,,0,0.003576777742562519,False,False
+GM210100,Winter Zenith: Origins,Shooter,2016,0,246.0,48.27,1,0,1.0,20.0,38.0,15.2,95.2,Steam,Unreal Engine,16,44.5,37.16,4135.8,1,0.36094212262812075,True,False
+GM502702,Indigo Gateway: Ascension,Adventure,2019,1,1.0,14.73,0,0,0.0,5.0,1.0,6.2,13.9,Steam,Unity,12,13.58,11.34,,0,0.01600206417952113,False,False
+GM248088,Stellar Summit: Origins,Simulation,2015,0,123.0,20.88,1,0,1.0,21.0,15.3,28.9,150.9,Steam,Unity,18,19.25,16.07,,0,0.39864668228835637,True,True
+GM972473,Neon Vault: Beyond,Puzzle,2019,0,106.0,58.58,0,0,1.0,12.0,16.0,72.3,49.4,Steam,GameMaker,3,54.01,45.1,,1,0.5474354891501643,True,False
+GM791109,Astral Summit: Ascension,Platformer,2020,1,5.0,9.78,0,0,1.0,5.0,0.9,5.5,23.0,Steam,Unity,3,9.02,7.53,,0,0.01454385621448923,False,False
+GM927824,Radiant Frontier: Exodus,Simulation,2016,0,,40.92,1,0,1.0,13.0,11.0,13.6,4.9,Steam,Unreal Engine,3,37.73,31.5,,0,0.04434566636760249,False,False
+GM262793,Distant Bastion: Echoes,Action,2024,0,195.0,39.45,0,0,0.0,11.0,12.0,11.7,36.8,Steam,Unreal Engine,12,36.37,30.37,,0,0.05045793245297835,False,False
+GM548372,Bronze Moon: Awakening,Action,2021,0,67.0,30.69,0,0,1.0,14.0,6.8,51.6,32.9,Steam,Custom engine,12,28.3,23.63,,0,0.4050546741047317,True,True
+GM434433,Radiant Summit: Origins,Sports,2016,1,4.0,3.02,1,0,0.0,2.0,0.7,2.8,57.0,Steam,Custom engine,3,2.78,2.32,,0,0.00783041372188557,False,False
+GM940686,Silent Vale: Ascension,Platformer,2025,0,334.0,38.46,0,1,1.0,12.0,14.4,32.7,15.6,Steam,Custom engine,7,35.46,29.61,,1,0.13002732322923782,False,True
+GM953791,Ivory Warden: Ascension,,2014,1,11.0,19.03,1,0,1.0,3.0,2.3,2.6,2.7,Steam,Custom engine,7,17.55,14.65,,0,0.006811954944506173,False,False
+GM583783,Stormbound Rift: Odyssey,,2020,1,12.0,4.94,0,0,1.0,5.0,1.2,2.6,19.2,Steam,Unreal Engine,16,4.55,3.8,,0,0.005824678550691822,False,False
+GM266762,Lunar Spire: Awakening,Sports,2025,1,11.0,10.15,0,0,0.0,6.0,2.3,7.3,22.8,Steam,Custom engine,3,9.36,7.81,,0,0.01632590500115407,False,False
+GM513501,Misty Circuit: Awakening,Shooter,2014,0,243.0,19.44,0,0,1.0,11.0,6.5,4.0,121.6,Steam,Unreal Engine,18,17.92,14.97,8497.0,0,0.02506389050630435,False,False
+GM813458,Indigo Dream: Origins,RPG,2018,0,359.0,40.47,1,0,1.0,7.0,24.3,,100.6,Steam,Custom engine,16,37.31,31.16,,0,0.5336681931490844,True,True
+GM556616,Amber Circuit: Echoes,Survival,2012,1,3.0,3.11,0,0,,3.0,1.0,33.6,278.4,Steam,Unreal Engine,12,2.87,2.39,,0,0.33380845485934213,True,True
+GM976005,Opal Meadow: Ascension,RPG,2017,0,267.0,19.84,0,0,1.0,11.0,16.1,99.0,489.1,Steam,Unreal Engine,12,18.29,15.27,,1,0.8787427732956705,True,False
+GM134446,Indigo Lotus: Reckoning,RPG,2014,1,7.0,4.96,0,0,1.0,5.0,3.4,15.6,12.5,Steam,Unity,7,4.57,3.82,,0,0.0861414425013593,False,False
+GM338177,Emerald Shores: Rebirth,Shooter,2014,1,5.0,0.0,1,0,1.0,1.0,2.5,71.8,101.6,Steam,GameMaker,16,0.0,0.0,,1,0.7140377350426007,True,False
+GM304522,Silent Summit: Odyssey,Simulation,2023,1,5.0,19.35,0,0,1.0,6.0,0.4,14.5,31.9,Steam,Unity,7,17.84,14.9,,0,0.09580313963323138,False,False
+GM677280,Electric Requiem: Uprising,Strategy,2022,1,8.0,9.65,0,0,1.0,3.0,5.2,15.6,195.8,Steam,GameMaker,3,8.9,7.43,,0,0.2600587196848256,True,True
+GM672508,Cinder Tide: Echoes,RPG,2024,1,8.0,10.47,1,0,1.0,4.0,1.9,8.5,30.8,Steam,Godot,18,9.65,8.06,,0,0.11675960157350748,False,False
+GM932970,Cinder Haven: Rebirth,Sports,2024,0,286.0,48.03,1,0,0.0,10.0,18.3,43.1,112.5,Steam,Custom engine,3,44.28,36.98,5060.2,1,0.4976636378551075,True,False
+GM485131,Jade Skyline: Awakening,Strategy,2021,0,53.0,9.68,1,0,0.0,10.0,20.3,13.3,48.5,Steam,Unreal Engine,7,8.92,7.45,3450.6,0,0.0971135720090055,False,False
+GM901619,Violet Temple: Legacy,Strategy,2018,1,1.0,3.12,1,0,0.0,6.0,0.8,11.9,,Steam,Custom engine,3,2.88,2.4,,0,0.05508689767839511,False,False
+GM881419,Shattered Vale: Origins,Simulation,2014,1,4.0,10.24,0,1,1.0,7.0,0.7,3.2,3.1,Steam,GameMaker,12,9.44,7.88,,0,0.002960446703001692,False,False
+GM863511,Misty Dawn: Legacy,RPG,2020,1,2.0,0.0,0,0,1.0,5.0,1.7,11.9,180.2,Steam,Godot,12,0.0,0.0,,0,0.07722297646380019,False,False
+GM244065,Gilded Fjord: Reckoning,Action,2024,0,313.0,62.78,0,0,0.0,11.0,12.1,6.6,,Steam,Unreal Engine,18,57.88,48.33,,0,0.02338165846607005,False,False
+GM785188,Ruby Ridge: Chronicles,Platformer,2021,0,177.0,60.46,0,1,1.0,16.0,5.4,20.8,,Steam,Unity,16,55.74,46.55,,0,0.11256683507921857,False,False
+GM872448,Celestial Frontier: Ascension,Puzzle,2021,1,3.0,20.48,0,0,1.0,2.0,0.6,3.7,26.2,Steam,Godot,3,18.88,15.77,,0,0.009816531390704712,False,False
+GM842871,Velvet Bastion: Uprising,Action,2022,0,283.0,20.42,0,0,1.0,16.0,5.7,32.7,41.6,Steam,Unreal Engine,18,18.83,15.72,,0,0.2819063236055415,True,True
+GM354209,Astral Skyline: Legacy,Horror,2024,1,11.0,10.4,0,0,1.0,7.0,0.9,5.2,67.8,Steam,Unity,16,9.59,8.01,,0,0.03496747768848554,False,False
+GM476847,Jade Labyrinth: Ascension,Survival,2022,0,191.0,20.72,1,0,1.0,7.0,30.8,26.6,365.4,Steam,Custom engine,18,19.1,15.95,,1,0.48708202542992485,True,False
+GM499836,Stormbound Dawn: Ascension,Adventure,2020,0,92.0,28.82,1,0,0.0,8.0,7.6,39.3,,Steam,Unreal Engine,12,26.57,22.19,,1,0.3896341340449501,True,False
+GM396837,Ruby Prism: Rebirth,Platformer,2017,1,4.0,4.89,0,0,0.0,4.0,0.7,34.6,253.8,Steam,GameMaker,3,4.51,3.76,,1,0.3256062612938603,True,False
+GM380802,Bronze Empire: Odyssey,Adventure,2018,1,2.0,9.57,0,0,0.0,4.0,1.7,5.3,12.5,Steam,Custom engine,3,8.82,7.37,,0,0.007872627523200034,False,False
+GM418717,Jade Dream: Awakening,Action,2023,1,7.0,9.56,0,0,0.0,8.0,3.0,20.1,16.0,Steam,Unreal Engine,12,8.81,7.36,,0,0.10399598979510415,False,False
+GM830557,Shattered Sentinel: Exodus,RPG,2020,0,68.0,41.0,1,1,1.0,9.0,7.4,154.0,142.6,Steam,Unity,7,37.8,31.56,,1,0.9243144370058036,True,False
+GM537472,Faded Enclave: Rebirth,Strategy,2021,1,10.0,15.02,0,0,1.0,7.0,1.6,4.7,6.6,Steam,Godot,16,13.85,11.56,,0,0.016506212826479256,False,False
+GM152097,Glass Sanctuary: Uprising,RPG,2015,1,3.0,9.57,0,0,1.0,7.0,1.3,4.1,121.1,Steam,Godot,12,8.82,7.37,,0,0.03663054468844035,False,False
+GM334720,Ruby Tide: Origins,Strategy,2019,0,100.0,19.78,0,0,1.0,15.0,21.8,25.9,28.2,Steam,Unreal Engine,7,18.24,15.23,,1,0.16549249258961396,False,True
+GM298287,Twilight Nexus: Chronicles,Shooter,2023,1,8.0,5.14,0,0,0.0,7.0,13.6,10.7,192.0,Steam,Custom engine,18,4.74,3.96,,0,0.12078083562693476,False,False
+GM371493,Jade Nexus: Awakening,Action,2022,1,3.0,0.0,0,0,1.0,7.0,0.5,48.7,134.8,Steam,Godot,18,0.0,0.0,,1,0.404984369404294,True,False
+GM955785,Faded Dream: Uprising,Puzzle,2015,0,109.0,29.18,1,0,1.0,12.0,12.8,7.5,84.4,Steam,Unity,3,26.9,22.46,,0,0.0452365406875925,False,False
+GM698867,Indigo Citadel: Ascension,Shooter,2018,1,14.0,10.08,1,0,1.0,8.0,1.8,15.1,64.3,Steam,Unreal Engine,16,9.29,7.76,,0,0.34712697416821514,True,True
+GM126201,Scarlet Warden: Echoes,Platformer,2017,1,3.0,14.39,0,0,0.0,4.0,0.7,6.3,12.5,Steam,Unity,7,13.27,11.08,,0,0.012706394660546908,False,False
+GM403323,Shattered Passage: Reckoning,Survival,2020,0,120.0,62.24,1,0,0.0,14.0,58.9,89.2,41.1,Steam,Unity,18,57.38,47.92,,1,0.7780577232005922,True,False
+GM949530,Crimson Sentinel: Legacy,RPG,2022,0,235.0,31.28,0,0,,,21.7,9.7,602.1,Steam,Other,16,28.84,24.08,,1,0.1334008104566734,False,True
+GM528980,Azure Skyline: Legacy,Survival,2024,0,128.0,62.02,1,1,1.0,8.0,30.5,31.3,60.9,Steam,Custom engine,16,57.18,47.75,,0,0.36302478813148975,True,True
+GM319448,Dusky Gateway: Beyond,Shooter,2025,1,5.0,10.39,1,0,1.0,4.0,2.2,22.2,7.6,Steam,Unity,18,9.58,8.0,,0,0.28150771775081107,True,True
+GM493195,Wild Dominion: Beyond,RPG,2016,0,211.0,40.53,0,0,0.0,15.0,33.1,61.3,134.4,Steam,Other,3,37.37,31.2,,1,0.6037615516277756,True,False
+GM315423,Stormbound Lotus: Uprising,RPG,2013,1,10.0,5.13,1,1,1.0,7.0,2.8,5.0,23.5,Steam,Unity,18,4.73,3.95,,0,0.024603406713265538,False,False
+GM523194,Electric Dominion: Ascension,Shooter,2024,0,179.0,30.19,1,0,1.0,13.0,23.0,18.9,161.1,Steam,Unity,16,27.83,23.24,,0,0.45588197872278735,True,True
+GM637010,Winter Haven: Echoes,Shooter,2021,0,257.0,50.41,1,1,0.0,11.0,37.4,26.3,58.4,Steam,Unity,16,46.48,38.81,8689.6,0,0.40912958364221175,True,True
+GM980347,Hidden Dawn: Exodus,Adventure,2017,0,292.0,50.54,0,1,,10.0,19.8,42.3,64.6,Steam,Unreal Engine,16,46.6,38.91,,1,0.2910674684171299,True,False
+GM702726,Gilded Odyssey: Origins,Sports,2012,0,150.0,19.94,1,0,1.0,14.0,69.8,8.7,16.7,Steam,Other,3,18.38,15.35,,0,0.029452659947314698,False,False
+GM968577,Gilded Odyssey: Ascension,Shooter,2012,0,318.0,31.17,1,0,0.0,14.0,9.4,17.8,139.1,Steam,Unreal Engine,7,28.74,24.0,,1,0.30262646124877984,True,False
+GM998888,Fractured Haven: Odyssey,Adventure,2022,0,265.0,59.48,0,1,0.0,13.0,10.4,44.5,53.6,Steam,Unreal Engine,16,54.84,45.79,,0,0.2749598933541577,True,True
+GM176534,Dusky Lotus: Legacy,Action,2013,1,4.0,,1,0,1.0,5.0,1.6,7.1,7.8,Steam,Unreal Engine,16,,,,0,0.03654205371246213,False,False
+GM803722,Velvet Vault: Odyssey,Platformer,2013,0,224.0,58.88,1,0,1.0,14.0,7.4,9.6,36.0,Steam,Custom engine,7,54.29,45.33,,0,0.05712232354524556,False,False
+GM489242,Rogue Lagoon: Legacy,Shooter,2019,1,12.0,4.89,1,0,0.0,5.0,2.2,6.3,23.9,Steam,Unity,18,4.51,3.76,,0,0.052473316247018904,False,False
+GM130980,Faded Orbit: Legacy,Strategy,1899,1,11.0,2.94,0,0,0.0,4.0,1.7,2.7,8.9,Steam,Other,3,2.71,2.26,,0,0.0012051034611131586,False,False
+GM745889,Distant Warden: Echoes,RPG,2023,0,106.0,40.43,0,0,1.0,16.0,24.4,8.4,18.1,Steam,Unity,16,37.28,31.13,,0,0.03986376632195276,False,False
+GM895387,Glass Requiem: Reckoning,Survival,2023,1,10.0,,1,0,1.0,5.0,0.9,37.2,121.7,Steam,Godot,16,,,,0,0.6516545709082386,True,True
+GM610891,Ivory Tide: Uprising,Puzzle,2021,0,141.0,40.35,0,0,1.0,7.0,,43.7,333.7,Steam,Unreal Engine,3,37.2,31.06,,1,0.44646011559456117,True,False
+GM946927,Wild Gateway: Odyssey,Survival,2024,0,128.0,29.32,1,0,1.0,13.0,11.1,12.5,88.3,Steam,Unreal Engine,16,27.03,22.57,,0,0.1712924748122821,False,False
+GM816687,Indigo Citadel: Beyond,Simulation,2015,1,11.0,20.84,1,0,1.0,4.0,,20.4,52.0,Steam,Unreal Engine,12,19.21,16.04,,1,0.2564279072206859,True,False
+GM553647,Jade Dawn: Chronicles,Shooter,2015,1,1.0,15.23,0,0,1.0,4.0,3.0,78.7,104.0,Steam,Unreal Engine,16,14.04,11.72,,0,0.8089988329100659,True,True
+GM127466,Solar Rift: Uprising,Shooter,2021,1,7.0,19.84,1,0,1.0,7.0,0.9,56.6,15.7,Steam,Unity,16,18.29,15.27,,0,0.7554393730546438,True,True
+GM340154,Misty Grove: Chronicles,,2023,0,247.0,39.7,0,0,0.0,12.0,51.1,40.5,41.6,Steam,Custom engine,18,36.6,30.56,7065.8,0,0.3333797034377158,True,True
+GM887645,Silent Wilds: Chronicles,Shooter,2019,1,10.0,2.92,0,0,1.0,5.0,1.4,21.1,607.2,Steam,Unity,18,2.69,2.25,,0,0.4247916517877787,True,True
+GM856129,Wild Vault: Awakening,Action,2018,1,12.0,14.85,0,0,1.0,8.0,1.0,2.0,12.8,Steam,Custom engine,16,13.69,11.43,,0,0.006634029674777473,False,False
+GM668036,Stellar Zenith: Odyssey,Shooter,2024,1,8.0,0.0,1,0,1.0,5.0,2.6,23.9,42.8,Steam,Unreal Engine,16,0.0,0.0,,0,0.2296991119439852,True,True
+GM250329,Amber Passage: Awakening,Shooter,2017,0,407.0,19.23,1,0,1.0,12.0,14.8,391.6,348.9,Steam,Unreal Engine,18,17.73,14.8,,1,0.9806072450632074,True,False
+GM693134,Bronze Horizon: Echoes,Simulation,2016,0,336.0,20.08,0,1,1.0,15.0,12.4,18.2,29.8,Steam,Unreal Engine,12,18.51,15.46,,0,0.05339847382199875,False,False
+GM271223,Amber Garden: Echoes,Racing,2020,0,348.0,19.91,0,1,0.0,10.0,74.6,,47.6,Steam,Unity,3,18.36,15.33,,0,0.07036535443053443,False,False
+GM700836,Azure Moon: Origins,Strategy,2023,0,378.0,57.39,0,0,0.0,14.0,,16.1,,Steam,Unreal Engine,12,52.91,44.18,,0,0.09683135407825408,False,False
+GM553198,Bronze Fjord: Exodus,Shooter,2018,0,159.0,29.32,1,0,1.0,18.0,3.1,14.5,21.5,Steam,Custom engine,18,27.03,22.57,,0,0.15801025845216438,False,False
+GM876742,Faded Ember: Uprising,Action,2017,1,2.0,0.0,1,0,1.0,6.0,8.0,2.8,9.4,Steam,Unity,16,0.0,0.0,,0,0.006111263244110916,False,False
+GM602851,Celestial Enclave: Beyond,Platformer,2015,1,,19.77,0,0,0.0,2.0,0.4,38.2,24.3,Steam,GameMaker,3,18.23,15.22,,0,0.26716713012531595,True,True
+GM262023,Celestial Dunes: Chronicles,Strategy,2020,1,2.0,0.0,1,1,1.0,7.0,0.8,5.0,,Steam,Unreal Engine,18,0.0,0.0,,0,0.007784423254030621,False,False
+GM229281,Twilight Spire: Origins,RPG,2021,0,335.0,41.36,0,0,1.0,10.0,14.0,,46.4,Steam,Unreal Engine,12,38.13,31.84,,1,0.22101764900885168,True,False
+GM108486,Lunar Lighthouse: Exodus,Platformer,2022,1,,0.0,0,1,1.0,6.0,0.3,51.6,189.3,Steam,Other,3,0.0,0.0,,1,0.22810185886628362,True,False
+GM903911,Phantom Constellation: Ascension,Action,2023,0,,39.76,1,0,1.0,12.0,25.5,35.6,59.6,Steam,Unity,16,36.66,30.61,,1,0.5459322341429363,True,False
+GM579672,Silver Archipelago: Origins,Puzzle,2024,1,1.0,0.0,0,0,1.0,4.0,1.5,,7.4,Steam,Unity,7,0.0,0.0,,0,0.008883013552688761,False,False
+GM198153,Solar Garden: Exodus,Strategy,2024,1,11.0,10.06,0,0,1.0,2.0,3.5,69.9,39.0,Steam,Unity,12,9.28,7.74,,1,0.6864268417963518,True,False
+GM113178,Jade Lagoon: Odyssey,Shooter,2019,0,371.0,38.91,0,0,1.0,11.0,2.7,12.0,109.5,Steam,Unreal Engine,18,35.87,29.96,,0,0.1307260096775077,False,False
+GM339036,Neon Shard: Awakening,Horror,2019,1,11.0,5.05,0,0,1.0,5.0,0.5,14.1,14.6,Steam,Unreal Engine,18,4.66,3.89,,0,0.06935297705350965,False,False
+GM797850,Radiant Lighthouse: Exodus,Platformer,2020,0,91.0,9.67,0,0,1.0,18.0,28.1,29.5,80.2,Steam,Custom engine,12,8.92,7.44,,0,0.14521986861324618,False,False
+GM505568,Hollow Constellation: Ascension,RPG,2022,1,4.0,15.08,0,0,1.0,10.0,0.5,7.7,8.4,Steam,Unity,7,13.9,11.61,,0,0.03222503326819,False,False
+GM307757,Dusky Prism: Legacy,Strategy,2022,0,150.0,39.86,0,0,1.0,13.0,24.3,19.0,185.5,Steam,Unreal Engine,16,36.75,30.69,,0,0.2355407258668769,True,True
+GM134911,Golden Beacon: Exodus,Strategy,2016,1,2.0,9.92,0,0,1.0,2.0,3.6,49.7,18.3,Steam,Unity,16,9.15,7.64,,1,0.4870334437284328,True,False
+GM317761,Opal Outpost: Odyssey,Action,2021,1,6.0,0.0,0,0,0.0,6.0,1.5,11.6,5.6,Steam,Godot,16,0.0,0.0,,0,0.016910133325321486,False,False
+GM499182,Azure Temple: Legacy,Survival,2016,1,7.0,0.0,1,0,1.0,,0.8,17.6,83.6,Steam,Unity,12,0.0,0.0,,0,0.1358362454832731,False,False
+GM349953,Electric Harbor: Origins,Platformer,2018,1,7.0,0.0,0,0,1.0,9.0,2.6,19.6,224.5,Steam,Unity,7,0.0,0.0,,0,0.09935798777370741,False,False
+GM716648,Crystal Moon: Awakening,RPG,2016,1,7.0,5.04,1,0,1.0,3.0,1.0,72.9,944.9,Steam,Unity,16,4.65,3.88,,0,0.8899207712720528,True,True
+GM980291,Sable Eclipse: Origins,RPG,2024,0,264.0,61.18,0,0,0.0,16.0,4.2,13.0,123.2,Steam,Unity,16,56.41,47.1,,0,0.15119139758202368,False,False
+GM588693,Crystal Harbor: Chronicles,Puzzle,2018,0,43.0,20.44,1,0,1.0,16.0,12.3,132.1,888.1,Steam,Unreal Engine,7,18.85,15.74,,0,0.907657557572279,True,True
+GM807488,Blazing Labyrinth: Rebirth,RPG,2012,1,2.0,9.54,0,0,1.0,8.0,0.4,14.2,133.1,Steam,GameMaker,16,8.8,7.34,,0,0.20762325731043887,True,True
+GM248122,Radiant Beacon: Awakening,Racing,2024,1,6.0,10.23,0,0,1.0,2.0,1.3,1.7,16.8,Steam,Unreal Engine,3,9.43,7.88,,0,0.0028974813396052865,False,False
+GM525820,Lunar Spire: Ascension,Platformer,2024,1,15.0,3.1,0,0,1.0,9.0,2.0,95.2,201.9,Steam,Unity,12,2.86,2.39,,1,0.7446307066886173,True,False
+GM324780,Lunar Skyline: Uprising,Action,2021,1,2.0,20.27,1,0,1.0,8.0,0.6,1.8,11.3,Steam,Unity,16,18.69,15.6,,0,0.010905439577518855,False,False
+GM807477,Distant Circuit: Exodus,Survival,2024,1,10.0,9.5,1,0,1.0,4.0,1.7,65.3,122.5,Steam,Unity,16,8.76,7.31,,1,0.7938063186100716,True,False
+GM946293,Velvet Lotus: Odyssey,Platformer,2018,1,12.0,2.9,0,0,1.0,4.0,2.3,9.2,15.5,Steam,Custom engine,7,2.67,2.23,,0,0.01934382029765861,False,False
+GM568668,Electric Odyssey: Exodus,Adventure,2017,1,3.0,2.94,1,0,1.0,5.0,1.6,2.2,14.4,Steam,Custom engine,7,2.71,2.26,,0,0.005238382378692742,False,False
+GM644926,Distant Beacon: Exodus,RPG,2013,1,2.0,15.04,0,0,1.0,10.0,2.2,96.8,264.1,Steam,Unity,16,13.87,11.58,,1,0.9102698615675557,True,False
+GM207228,Sable Oracle: Awakening,Racing,2022,0,223.0,58.46,1,0,1.0,16.0,10.6,16.6,185.1,Steam,Unity,7,53.9,45.01,,1,0.23851134724294196,True,False
+GM245584,Phantom Portal: Rebirth,Sports,2016,0,,48.41,1,0,1.0,14.0,11.0,11.2,39.8,Steam,Custom engine,7,44.63,37.27,,0,0.06644970165016292,False,False
+GM222205,Electric Tide: Origins,Adventure,2013,1,6.0,9.86,1,0,1.0,6.0,2.0,6.7,38.6,Steam,Unity,7,9.09,7.59,,0,0.048165005290215786,False,False
+GM690262,Faded Shard: Rebirth,RPG,2019,0,212.0,48.67,0,0,0.0,4.0,24.0,113.6,98.6,Steam,Unity,12,44.87,37.47,,1,0.8477615314360651,True,False
+GM281113,Twilight Harbor: Reckoning,Sports,2023,1,1.0,15.34,1,0,1.0,,1.6,2.2,4.7,Steam,GameMaker,3,14.14,11.81,55.1,0,0.006477710533033669,False,False
+GM379664,Silent Garden: Rebirth,Action,2023,1,10.0,14.93,1,1,1.0,6.0,1.5,99.2,874.5,Steam,Unity,16,13.77,11.49,,1,0.9487356817080823,True,False
+GM480441,Stellar Dream: Exodus,Shooter,2022,1,15.0,20.13,1,1,1.0,4.0,3.0,4.8,6.7,Steam,Other,16,18.56,15.5,,0,0.023946478827896918,False,False
+GM593335,Wandering Labyrinth: Odyssey,Simulation,2025,1,7.0,4.94,1,0,1.0,3.0,0.9,,4.2,Steam,Godot,3,4.55,3.8,,0,0.020349903303245223,False,False
+GM955418,Marble Lotus: Exodus,Platformer,2017,0,165.0,49.45,0,0,0.0,14.0,6.9,38.4,108.7,Steam,GameMaker,7,45.59,38.07,,0,0.3495598257768501,True,True
+GM690807,Dusky Orbit: Awakening,Platformer,2014,1,5.0,9.77,0,0,0.0,5.0,5.1,3.1,5.7,Steam,Unity,7,9.01,7.52,,0,0.003354186736747284,False,False
+GM360042,Violet Grove: Uprising,Simulation,2020,1,2.0,0.0,1,0,1.0,2.0,1.0,15.5,132.9,Steam,Godot,3,0.0,0.0,,0,0.10388720219419546,False,False
+GM481151,Marble Citadel: Odyssey,Survival,2015,0,155.0,59.56,1,0,1.0,13.0,,9.0,33.0,Steam,Unity,18,54.91,45.85,,0,0.07857424888817055,False,False
+GM617055,Distant Lighthouse: Chronicles,Platformer,2020,1,5.0,3.01,0,0,1.0,3.0,4.0,7.8,136.7,Steam,Unity,7,2.78,2.32,,0,0.037179714033953884,False,False
+GM936415,Gilded Odyssey: Beyond,Adventure,2022,1,8.0,4.99,1,0,0.0,5.0,1.4,10.0,8.9,Steam,Unity,12,4.6,3.84,,0,0.03521459392741706,False,False
+GM549155,Winter Depths: Uprising,Simulation,2013,1,7.0,2.89,0,1,1.0,7.0,2.0,44.3,681.9,Steam,Unity,7,2.66,2.22,,0,0.4471722593029983,True,True
+GM968687,Echoing Compass: Echoes,Adventure,2020,0,210.0,20.01,0,0,1.0,10.0,5.6,31.9,294.5,Steam,Unreal Engine,7,18.45,15.4,,0,0.33679215724727146,True,True
+GM495560,Shattered Sentinel: Echoes,Action,2014,1,1.0,10.13,0,0,0.0,2.0,3.9,2.0,6.2,Steam,Unity,16,9.34,7.8,,0,0.003640332533972997,False,False
+GM630562,Emerald Ember: Awakening,Survival,2019,1,4.0,0.0,1,0,1.0,3.0,0.3,7.1,23.1,Steam,Unreal Engine,16,0.0,0.0,,0,0.017626082418884893,False,False
+GM214646,Dusky Dunes: Odyssey,Adventure,2016,0,,38.14,0,0,1.0,11.0,20.2,49.1,246.5,Steam,Unity,12,35.16,29.36,,1,0.5799790882009566,True,False
+GM801561,Winter Shard: Odyssey,Survival,2015,1,12.0,9.71,1,0,1.0,3.0,0.6,75.0,286.1,Steam,Unreal Engine,16,8.95,7.48,,1,0.8484560911380341,True,False
+GM885197,Faded Outpost: Awakening,,2017,1,5.0,15.6,0,0,0.0,3.0,0.9,6.3,60.4,Steam,Unreal Engine,16,14.38,12.01,,0,0.02884172202790677,False,False
+GM178944,Obsidian Oracle: Uprising,Platformer,2015,0,34.0,51.4,0,0,0.0,15.0,11.0,31.3,81.4,Steam,GameMaker,3,47.39,39.57,,0,0.23340299300109424,True,True
+GM484170,Ruby Harbor: Origins,Action,2025,1,13.0,4.89,0,0,0.0,3.0,2.5,8.1,43.6,Steam,Unreal Engine,12,4.51,3.76,,0,0.03194699565710842,False,False
+GM841748,Radiant Labyrinth: Legacy,Sports,2024,1,12.0,14.34,0,0,1.0,,1.4,42.7,33.3,Steam,GameMaker,3,13.22,11.04,,0,0.4312492480825409,True,True
+GM787980,Marble Legacy: Exodus,Action,2016,0,97.0,48.19,0,0,1.0,18.0,87.5,37.4,107.0,Steam,Unreal Engine,16,44.43,37.1,,0,0.47945547192271515,True,True
+GM929466,Ivory Outpost: Echoes,Puzzle,2016,0,,61.96,0,0,0.0,6.0,8.8,25.8,18.3,Steam,GameMaker,3,57.13,47.7,,0,0.10793187034075544,False,False
+GM540434,Azure Prism: Ascension,Action,2023,1,2.0,20.17,0,0,1.0,5.0,0.7,13.6,48.8,Steam,Godot,12,18.6,15.53,,0,0.1760473571999044,False,False
+GM167329,Scarlet Zenith: Uprising,Shooter,2016,1,13.0,20.45,1,0,0.0,1.0,1.6,9.2,18.6,Steam,Unity,16,18.85,15.74,,0,0.13095119605554292,False,False
+GM289760,Echoing Rift: Echoes,Shooter,2022,1,11.0,9.6,0,0,0.0,9.0,3.4,6.7,41.5,Steam,Unreal Engine,18,8.85,7.39,,0,0.040182669876253505,False,False
+GM795832,Crimson Compass: Exodus,Action,2020,0,63.0,31.29,0,0,0.0,10.0,30.8,37.6,52.6,Steam,Unreal Engine,12,28.85,24.09,,0,0.3047738302140641,True,True
+GM934679,Neon Haven: Beyond,Platformer,2018,1,11.0,4.95,1,0,1.0,4.0,2.5,5.5,14.3,Steam,Unity,3,4.56,3.81,,0,0.019153999266104137,False,False
+GM710826,Celestial Lotus: Beyond,Puzzle,2020,0,48.0,50.53,1,0,0.0,9.0,7.0,20.1,86.3,Steam,Unity,3,46.59,38.9,2453.6,1,0.18622321571376807,False,True
+GM463569,Bronze Trail: Rebirth,Shooter,2014,1,4.0,19.53,1,1,1.0,4.0,-10.0,1.6,20.3,Steam,Unreal Engine,18,18.01,15.04,,0,0.010096928624065447,False,False
+GM202713,Pale Constellation: Ascension,Shooter,2022,1,,9.61,1,0,0.0,5.0,1.0,,443.5,Steam,Unity,16,8.86,7.4,,1,0.8062058967657726,True,False
+GM161427,Rogue Portal: Legacy,RPG,2023,0,50.0,51.41,0,1,0.0,11.0,17.1,15.2,111.8,Steam,Custom engine,12,47.4,39.58,,0,0.09012372660807802,False,False
+GM473354,Phantom Enclave: Ascension,Strategy,2016,1,4.0,10.48,0,0,1.0,5.0,2.5,14.7,5.6,Steam,GameMaker,16,9.66,8.07,,0,0.0821073593968,False,False
+GM399921,Ruby Wilds: Legacy,Survival,2020,0,258.0,58.31,1,0,1.0,13.0,36.3,6.5,29.9,Steam,Unreal Engine,16,53.76,44.89,,0,0.0459442737513163,False,False
+GM941543,Hollow Gateway: Echoes,Shooter,2019,1,2.0,2.99,0,0,0.0,7.0,0.9,6.6,9.4,Steam,Unity,18,2.76,2.3,,0,0.016328655805129377,False,False
+GM497232,Ivory Mirage: Awakening,Survival,2024,1,10.0,19.48,1,0,1.0,2.0,1.0,13.4,56.2,Steam,GameMaker,16,17.96,15.0,,0,0.27915119394918797,True,True
+GM954811,Crimson Trail: Ascension,Puzzle,2020,1,5.0,14.71,0,0,0.0,5.0,1.7,14.0,97.9,Steam,Unreal Engine,3,13.56,11.32,,0,0.0923385124525837,False,False
+GM713048,Marble Grove: Awakening,Action,2017,1,1.0,19.02,1,1,1.0,4.0,2.8,4.1,12.5,Steam,Unreal Engine,12,17.54,14.64,,0,0.01610973765405497,False,False
+GM717808,Astral Dominion: Chronicles,Adventure,2013,1,4.0,2.93,1,0,1.0,,1.2,20.2,35.2,Steam,Unreal Engine,12,2.7,2.26,,0,0.14668944872084136,False,False
+GM538743,Astral Enclave: Ascension,RPG,2017,1,2.0,14.71,0,0,1.0,5.0,1.3,3.6,10.2,Steam,Unity,12,13.56,11.32,128.6,0,0.012596831285041622,False,False
+GM293316,Misty Orbit: Origins,Action,2018,1,13.0,4.91,0,0,0.0,6.0,0.6,0.5,4.0,Steam,Unreal Engine,16,4.53,3.78,,0,0.001064954434384781,False,False
+GM938810,Dusky Shores: Ascension,Action,2018,1,6.0,14.96,0,1,1.0,6.0,1.3,11.4,93.8,Steam,Unreal Engine,16,13.79,11.52,,0,0.09900334482354953,False,False
+GM958219,Indigo Wilds: Odyssey,Strategy,2021,1,14.0,4.93,0,0,1.0,5.0,1.8,34.4,56.5,Steam,Unity,3,4.55,3.8,,1,0.35696371433555135,True,False
+GM989399,Faded Dunes: Origins,Survival,2023,0,240.0,9.64,1,0,1.0,17.0,5.7,13.8,14.8,Steam,Unreal Engine,12,8.89,7.42,,0,0.06112825335190297,False,False
+GM688645,Twilight Archipelago: Chronicles,Shooter,2013,0,,60.62,1,0,0.0,21.0,84.3,32.9,433.0,Steam,Custom engine,16,55.89,46.67,,1,0.7166934192573763,True,False
+GM191754,Amber Ember: Reckoning,Survival,2020,1,8.0,15.16,0,0,1.0,3.0,1.2,13.1,25.7,Steam,Custom engine,16,13.98,11.67,,0,0.09846243508756572,False,False
+GM781733,Wandering Citadel: Rebirth,Platformer,2013,1,8.0,9.97,0,0,1.0,5.0,1.0,55.8,92.1,Steam,GameMaker,12,9.19,7.68,,1,0.569656475476584,True,False
+GM640762,Glass Haven: Reckoning,Racing,2017,0,185.0,20.61,1,0,1.0,12.0,53.7,3.3,41.7,Steam,Unity,7,19.0,15.87,,0,0.011292490317325347,False,False
+GM577163,Glass Prism: Legacy,Platformer,2012,1,4.0,10.07,0,1,0.0,6.0,1.2,3.5,16.6,Steam,Unity,12,9.28,7.75,,0,0.0041022252596415966,False,False
+GM532123,Obsidian Eclipse: Chronicles,Platformer,2014,0,322.0,41.2,0,0,,13.0,26.7,34.0,108.7,Steam,Custom engine,3,37.99,31.72,,1,0.27637558779666255,True,False
+GM786864,Obsidian Dominion: Awakening,Survival,2022,0,315.0,58.45,1,0,1.0,10.0,19.0,11.9,6.7,Steam,Unreal Engine,16,53.89,45.0,,0,0.06553874667587926,False,False
+GM725510,Velvet Temple: Rebirth,Shooter,2023,1,,3.1,1,0,1.0,5.0,1.3,3.9,,Steam,Unreal Engine,16,2.86,2.39,,0,0.022534251520624153,False,False
+GM230347,Twilight Passage: Exodus,Simulation,2018,1,1.0,4.79,0,0,1.0,5.0,1.0,18.9,54.4,Steam,GameMaker,7,4.42,3.69,,1,0.10622958932683409,False,True
+GM436054,Ruby Bastion: Beyond,Adventure,2025,1,3.0,15.49,0,1,1.0,4.0,2.8,16.1,50.4,Steam,Custom engine,12,14.28,11.93,,0,0.10724049736397034,False,False
+GM857838,Rogue Warden: Odyssey,Action,2024,1,3.0,10.13,0,0,1.0,7.0,2.0,40.4,74.1,Steam,Unity,18,9.34,7.8,,1,0.5467454687178743,True,False
+GM743346,Silver Citadel: Odyssey,Action,2014,1,2.0,2.93,0,0,1.0,6.0,0.4,8.3,10.2,Steam,Unity,12,2.7,2.26,,0,0.020952979576997946,False,False
+GM715443,Hollow Garden: Exodus,Simulation,2021,1,3.0,10.01,0,0,1.0,9.0,1.3,8.6,38.7,Steam,GameMaker,7,9.23,7.71,,0,0.04057549062049457,False,False
+GM996219,Twilight Labyrinth: Beyond,RPG,2022,1,7.0,2.92,0,0,1.0,4.0,3.4,71.6,413.3,Steam,Unity,12,2.69,2.25,,1,0.762646835801532,True,False
+GM723191,Bronze Dawn: Echoes,Racing,2017,1,3.0,0.0,1,0,,7.0,1.2,1.6,4.3,Steam,GameMaker,3,0.0,0.0,,0,0.0014644638238048714,False,False
+GM228140,Hollow Crown: Exodus,Survival,2018,1,12.0,4.86,0,1,1.0,6.0,2.7,5.3,14.2,Steam,Unreal Engine,18,4.48,3.74,,0,0.009120584214854998,False,False
+GM649858,Scarlet Harbor: Exodus,Survival,2020,0,152.0,38.8,1,0,1.0,16.0,5.5,4.7,12.4,Steam,Custom engine,16,35.77,29.87,,0,0.015163528802369212,False,False
+GM590978,Scarlet Dream: Origins,Adventure,2022,1,4.0,14.77,0,0,0.0,4.0,1.2,14.3,11.7,Steam,Unity,12,13.62,11.37,102.3,0,0.06664197533114148,False,False
+GM228398,Rogue Haven: Origins,Shooter,2022,1,5.0,2.97,1,0,0.0,3.0,1.4,,30.7,Steam,Unity,16,2.74,2.29,227.2,0,0.17865557203147564,False,False
+GM797612,Winter Archipelago: Chronicles,Survival,2018,1,6.0,5.21,1,0,1.0,6.0,1.6,1.8,12.3,Steam,Unity,16,4.8,4.01,,0,0.00685395290486276,False,False
+GM443285,Dusky Dream: Echoes,Horror,2015,1,,5.11,0,0,1.0,5.0,1.6,1.5,4.5,Steam,Unity,18,4.71,3.93,,0,0.0025202785496472252,False,False
+GM518083,Sable Citadel: Echoes,Survival,2022,0,,10.4,1,0,1.0,10.0,,13.2,167.5,Steam,Unreal Engine,16,9.59,8.01,,0,0.15438503947510784,False,False
+GM225788,Pale Temple: Beyond,Platformer,2023,0,,20.54,0,0,1.0,13.0,10.4,5.7,34.0,Steam,Unity,3,18.94,15.81,,0,0.011444709571610014,False,False
+GM711039,Distant Compass: Exodus,RPG,2025,1,8.0,5.02,0,1,0.0,4.0,2.0,10.8,3.3,Steam,Unreal Engine,16,4.63,3.86,,0,0.015572980758361728,False,False
+GM305383,Winter Grove: Beyond,Survival,2017,1,13.0,0.0,1,0,0.0,3.0,7.4,1.0,,Steam,Unreal Engine,12,0.0,0.0,,0,0.002834222344426344,False,False
+GM795957,Solar Citadel: Reckoning,Shooter,2019,1,3.0,14.41,1,0,1.0,5.0,9999.9,5.1,,Steam,Unity,12,13.29,11.09,,0,0.04869297924307967,False,False
+GM814176,Hidden Depths: Reckoning,Simulation,2017,0,390.0,58.84,0,1,1.0,16.0,36.1,16.7,50.4,Steam,Godot,3,54.25,45.3,,0,0.09964800566054738,False,False
+GM767230,Hollow Archipelago: Odyssey,Simulation,2023,1,2.0,9.96,0,0,1.0,8.0,1.4,6.1,53.6,Steam,Unreal Engine,7,9.18,7.67,,0,0.023139348387967332,False,False
+GM390482,Phantom Outpost: Beyond,Adventure,2024,1,14.0,0.0,0,0,0.0,5.0,0.6,67.5,138.4,Steam,Unreal Engine,16,0.0,0.0,,1,0.3549833797695404,True,False
+GM341669,Neon Fjord: Chronicles,Puzzle,2015,1,,9.51,0,0,1.0,5.0,0.6,1.4,6.3,Steam,GameMaker,12,8.77,7.32,,0,0.001785327208359753,False,False
+GM458466,Ruby Dream: Beyond,Simulation,2018,1,1.0,2.88,1,1,1.0,7.0,0.9,1.0,17.3,Steam,Unity,3,2.66,2.22,,0,0.0018953590819222326,False,False
+GM233589,Silver Empire: Legacy,Puzzle,2014,0,130.0,29.63,1,0,0.0,,14.3,11.5,6.2,Steam,Custom engine,3,27.32,22.81,,0,0.020241446410724274,False,False
+GM362352,Celestial Compass: Echoes,Strategy,2024,1,9.0,4.95,0,0,1.0,7.0,1.1,31.4,59.7,Steam,Unity,16,4.56,3.81,,1,0.3413427458465673,True,False
+GM152659,Indigo Zenith: Rebirth,Simulation,2019,0,,39.25,0,1,1.0,12.0,39.8,22.6,63.6,Steam,GameMaker,7,36.19,30.22,,0,0.12778337551893162,False,False
+GM247457,Radiant Sanctuary: Chronicles,Action,2020,1,9.0,9.73,1,0,0.0,9.0,1.7,1.1,7.2,Steam,Unity,12,8.97,7.49,,0,0.0037374855386850484,False,False
+GM783105,Bronze Shard: Exodus,Survival,2022,1,10.0,4.93,0,0,1.0,6.0,,10.1,32.4,Steam,Unreal Engine,18,4.55,3.8,,0,0.043283328758387474,False,False
+GM826694,Marble Ember: Awakening,Action,2019,1,5.0,3.11,0,1,,4.0,0.7,19.0,359.6,Steam,Unreal Engine,12,2.87,2.39,,0,0.15104055522607462,False,False
+GM109693,Crimson Labyrinth: Rebirth,RPG,2018,0,132.0,60.89,0,0,0.0,16.0,18.8,10.6,108.2,Steam,Godot,12,56.14,46.88,,0,0.10838594097255655,False,False
+GM284499,Astral Rift: Chronicles,Strategy,2018,1,8.0,20.98,0,0,1.0,6.0,2.6,49.0,193.1,Steam,Custom engine,12,19.34,16.15,,0,0.7003549279281764,True,True
+GM526835,Violet Eclipse: Origins,Shooter,2023,1,3.0,10.4,0,0,1.0,6.0,2.1,1.9,6.3,Steam,Custom engine,18,9.59,8.01,,0,0.005169662991911457,False,False
+GM110058,Stellar Lotus: Origins,,2024,0,135.0,60.63,0,0,1.0,10.0,20.1,16.1,46.9,Steam,Unity,18,55.9,46.68,,0,0.13805196323465302,False,False
+GM500156,Ivory Voyage: Reckoning,Simulation,2018,1,12.0,0.0,1,1,1.0,3.0,2.7,36.3,17.8,Steam,Unreal Engine,16,0.0,0.0,,0,0.1406392414477896,False,False
+GM205743,Sable Eclipse: Legacy,Platformer,2025,1,11.0,10.34,0,0,0.0,4.0,1.7,10.1,17.9,Steam,Custom engine,7,9.53,7.96,,0,0.027200701181806026,False,False
+GM645732,Jade Beacon: Beyond,Adventure,2023,0,159.0,40.57,0,0,1.0,9.0,10.0,22.6,330.5,Steam,Godot,3,37.4,31.23,,1,0.31078858669074005,True,False
+GM243622,Crystal Rift: Legacy,Shooter,2021,1,10.0,10.23,1,1,1.0,4.0,0.9,22.8,26.2,Steam,Godot,18,9.43,7.88,,0,0.3588085785559006,True,True
+GM531775,Twilight Summit: Beyond,Strategy,2018,1,7.0,0.0,0,0,1.0,3.0,1.8,7.3,17.5,Steam,Unity,12,0.0,0.0,,0,0.013464504945610559,False,False
+GM353466,Hidden Outpost: Ascension,Strategy,2022,1,2.0,4.78,0,0,1.0,4.0,0.8,7.0,,Steam,Unity,7,4.41,3.68,,0,0.02193257120193761,False,False
+GM808377,Emerald Dominion: Origins,Sports,2023,0,318.0,9.98,1,0,1.0,16.0,10.9,5.9,7.9,Steam,Unity,12,9.2,7.68,,0,0.010930716935648331,False,False
+GM477845,Rogue Odyssey: Odyssey,Action,2020,0,383.0,31.07,0,0,0.0,11.0,25.4,131.8,215.3,Steam,Unreal Engine,7,28.65,23.92,,1,0.8606157025393169,True,False
+GM772607,Silver Sentinel: Awakening,Survival,2024,0,219.0,31.37,1,0,,8.0,32.3,38.3,24.4,Steam,Unity,12,28.92,24.15,,1,0.4090784818595922,True,False
+GM450408,Velvet Spire: Beyond,Adventure,2012,1,,20.39,1,0,0.0,5.0,1.1,0.8,6.5,Steam,Custom engine,12,18.8,15.7,,0,0.002594841027215292,False,False
+GM605898,Faded Ember: Ascension,Strategy,2022,1,8.0,0.0,0,0,0.0,7.0,3.2,,42.8,Steam,Unreal Engine,16,0.0,0.0,,0,0.0559455149182607,False,False
+GM952302,Misty Haven: Odyssey,Shooter,2017,0,394.0,39.87,1,0,1.0,10.0,35.4,44.2,80.3,Steam,Custom engine,16,36.76,30.69,,1,0.6891201455472779,True,False
+GM530129,Phantom Sentinel: Legacy,Sports,2023,1,,0.0,1,0,0.0,6.0,1.1,24.3,173.8,Steam,GameMaker,3,0.0,0.0,,0,0.15383239241391564,False,False
+GM244665,Obsidian Garden: Beyond,Action,2020,1,6.0,10.34,1,0,0.0,4.0,2.6,,24.3,Steam,Unreal Engine,12,9.53,7.96,,0,0.12887541029635013,False,False
+GM892379,Glass Spire: Awakening,RPG,2024,1,14.0,14.38,1,0,0.0,10.0,2.0,22.8,43.7,Steam,Custom engine,16,13.26,11.07,,1,0.34798731234033436,True,False
+GM784711,Neon Tide: Beyond,Shooter,2023,1,8.0,9.54,0,0,0.0,5.0,2.2,8.6,32.8,Steam,Unity,18,8.8,7.34,,0,0.0595655834901279,False,False
+GM559797,Winter Shard: Ascension,Strategy,2024,0,367.0,19.88,0,0,1.0,15.0,11.4,38.5,40.5,Steam,Custom engine,12,18.33,15.3,,0,0.30670412614298603,True,True
+GM601591,Jade Tide: Uprising,RPG,2013,1,12.0,0.0,0,0,1.0,5.0,0.8,29.2,39.2,Steam,Unreal Engine,12,0.0,0.0,,0,0.13633984242428887,False,False
+GM366607,Celestial Circuit: Echoes,RPG,2025,0,298.0,61.29,0,0,1.0,17.0,9.2,16.4,137.6,Steam,Custom engine,16,56.51,47.18,,0,0.21806872142994252,True,True
+GM661646,Scarlet Compass: Echoes,Strategy,2012,0,147.0,62.37,0,1,0.0,9.0,38.8,16.2,23.7,Steam,Custom engine,12,57.5,48.02,,0,0.058857062719986135,False,False
+GM954440,Stellar Garden: Reckoning,Horror,2017,0,292.0,39.65,0,1,1.0,15.0,21.0,14.6,95.4,Steam,Unreal Engine,16,36.56,30.52,,0,0.11749084883069737,False,False
+GM841280,Golden Requiem: Rebirth,,2024,1,11.0,14.8,0,1,0.0,7.0,1.4,3.2,21.6,Steam,Godot,16,13.65,11.39,,0,0.006995790472792437,False,False
+GM654909,Scarlet Legacy: Uprising,Strategy,2013,1,7.0,0.0,0,0,0.0,5.0,1.2,21.8,20.3,Steam,Unity,12,0.0,0.0,,0,0.058830492175573776,False,False
+GM465294,Astral Temple: Reckoning,,2020,1,14.0,3.04,1,0,1.0,3.0,0.7,38.2,34.0,Steam,GameMaker,3,2.8,2.34,,1,0.4101076616260121,True,False
+GM346203,Amber Garden: Ascension,Adventure,2024,0,400.0,19.86,1,1,1.0,9.0,44.0,6.9,43.9,Steam,Unreal Engine,12,18.31,15.29,,0,0.024930508809201238,False,False
+GM288133,Celestial Orbit: Beyond,Horror,2015,1,8.0,19.07,0,0,0.0,7.0,1.2,3.4,77.5,Steam,Unreal Engine,16,17.58,14.68,,0,0.01758363795980491,False,False
+GM907467,Echoing Bastion: Beyond,Survival,2015,1,7.0,15.57,0,0,1.0,4.0,1.2,5.9,120.5,Steam,Unreal Engine,12,14.36,11.99,,0,0.04875024683021984,False,False
+GM134279,Indigo Fjord: Chronicles,Racing,2012,1,11.0,0.0,1,0,1.0,4.0,4.0,11.7,12.7,Steam,Unity,3,0.0,0.0,,0,0.026191843117564544,False,False
+GM476522,Velvet Compass: Ascension,Puzzle,2023,1,1.0,15.35,0,0,1.0,,0.4,3.3,13.5,Steam,Unity,7,14.15,11.82,,0,0.00603747771437839,False,False
+GM127752,Winter Grove: Reckoning,Platformer,2017,1,10.0,10.09,0,0,0.0,6.0,1.4,30.8,10.6,Steam,Custom engine,7,9.3,7.77,,0,0.12063130101225047,False,False
+GM593577,Twilight Orbit: Odyssey,Platformer,2023,1,1.0,15.03,0,0,1.0,2.0,2.7,,31.1,Steam,Unreal Engine,16,13.86,11.57,,0,0.09221976466441302,False,False
+GM315709,Opal Harbor: Awakening,Strategy,2024,1,11.0,15.47,0,1,0.0,6.0,0.9,,60.9,Steam,Unreal Engine,12,14.26,11.91,358.1,0,0.14907602250558286,False,False
+GM321753,Stellar Constellation: Chronicles,Shooter,2024,0,101.0,48.26,1,0,1.0,13.0,19.7,12.4,13.8,Steam,Unity,16,44.49,37.15,,0,0.16819881373444062,False,False
+GM394807,Astral Meadow: Beyond,Action,2014,1,1.0,0.0,1,1,1.0,5.0,0.7,,6.7,Steam,Unreal Engine,16,0.0,0.0,,0,0.011959271702667779,False,False
+GM668860,Crimson Beacon: Beyond,Adventure,2023,1,6.0,9.55,0,0,0.0,7.0,4.7,62.9,25.7,Steam,GameMaker,7,8.8,7.35,,0,0.47149220576300777,True,True
+GM963621,Violet Orbit: Uprising,Strategy,2014,1,7.0,2.98,1,0,0.0,7.0,1.3,8.8,14.9,Steam,Other,3,2.75,2.29,,0,0.02927319495506852,False,False
+GM137071,Silver Orbit: Rebirth,Adventure,2018,1,7.0,14.4,1,0,0.0,8.0,3.3,28.7,58.9,Steam,Unity,12,13.28,11.09,,0,0.4031609088921059,True,True
+GM159458,Amber Requiem: Chronicles,Simulation,2025,1,12.0,20.61,0,1,1.0,6.0,1.2,3.2,73.2,Steam,Custom engine,12,19.0,15.87,,0,0.011303855320521358,False,False
+GM170553,Gilded Nexus: Echoes,Sports,2020,0,101.0,19.28,1,0,1.0,15.0,,12.6,21.4,Steam,Other,3,17.78,14.84,,0,0.0578602198639419,False,False
+GM111939,Silver Vale: Legacy,Adventure,2019,0,390.0,30.95,1,0,1.0,18.0,46.6,71.8,83.7,Steam,Unity,16,28.53,23.83,,1,0.7550404491794629,True,False
+GM961337,Celestial Archipelago: Origins,Platformer,2023,1,12.0,5.21,0,0,1.0,8.0,,64.3,93.1,Steam,Unreal Engine,3,4.8,4.01,,0,0.4862348404107164,True,True
+GM944645,Radiant Compass: Odyssey,Action,2014,0,,28.55,0,0,1.0,9.0,19.7,19.9,76.1,Steam,Custom engine,12,26.32,21.98,,0,0.15764543750005144,False,False
+GM843672,Wild Fjord: Legacy,RPG,2015,1,6.0,0.0,0,0,1.0,6.0,1.0,8.5,174.7,Steam,Unity,12,0.0,0.0,,0,0.04175801746811135,False,False
+GM326501,Ivory Expedition: Exodus,Strategy,2020,1,4.0,0.0,0,0,1.0,,3.0,19.4,,Steam,Unity,3,0.0,0.0,,0,0.07474425035032495,False,False
+GM382349,Cinder Dawn: Echoes,Action,2012,1,13.0,4.85,0,1,0.0,3.0,0.8,4.3,,Steam,Unreal Engine,16,4.47,3.73,,0,0.006291560299670897,False,False
+GM667480,Wild Vault: Odyssey,Simulation,2023,1,11.0,9.92,0,0,1.0,7.0,1.5,10.6,95.6,Steam,Unity,3,9.15,7.64,,0,0.07918232758693744,False,False
+GM888111,Violet Vault: Echoes,Strategy,2022,1,2.0,10.36,0,0,0.0,5.0,3.9,7.1,15.4,Steam,Godot,7,9.55,7.98,,0,0.02639252914844721,False,False
+GM703735,Echoing Horizon: Rebirth,RPG,2022,0,289.0,19.51,0,0,1.0,12.0,11.7,,48.0,Steam,Unreal Engine,16,17.99,15.02,,1,0.19683463033286833,False,True
+GM374850,Azure Dream: Awakening,Horror,2014,1,9.0,20.51,0,1,1.0,5.0,1.9,5.1,32.5,Steam,Custom engine,18,18.91,15.79,,0,0.017829866975509447,False,False
+GM380548,Crystal Dominion: Beyond,Simulation,2018,1,1.0,9.71,1,0,0.0,3.0,3.3,15.9,10.9,Steam,Godot,3,8.95,7.48,,0,0.08101833329921679,False,False
+GM862214,Bronze Gateway: Exodus,Survival,2013,1,10.0,10.05,1,0,1.0,7.0,3.0,18.2,109.7,Steam,Unity,12,9.27,7.74,,0,0.3312087530347322,True,True
+GM291528,Pale Expedition: Odyssey,Adventure,2015,1,11.0,,0,0,0.0,8.0,,,52.5,Steam,Unreal Engine,12,,,,0,0.11718633444064201,False,False
+GM907508,Shattered Lotus: Awakening,Horror,2017,0,93.0,48.49,0,0,1.0,15.0,16.9,13.4,27.1,Steam,Unreal Engine,18,44.71,37.33,,0,0.07823961413962247,False,False
+GM183135,Sable Eclipse: Reckoning,Platformer,2023,1,1.0,9.64,1,0,1.0,6.0,0.5,13.6,10.1,Steam,GameMaker,3,8.89,7.42,,0,0.07756581321296721,False,False
+GM946776,Pale Odyssey: Beyond,Shooter,2017,1,,20.38,1,0,0.0,7.0,0.5,3.9,15.6,Steam,Custom engine,18,18.79,15.69,,0,0.024326123084380452,False,False
+GM892266,Phantom Nexus: Echoes,Shooter,2022,0,81.0,30.89,1,0,0.0,19.0,6.0,33.1,10.0,Steam,Unreal Engine,16,28.48,23.78,,0,0.2983244030540342,True,True

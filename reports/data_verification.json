@@ -1,0 +1,13 @@
+{
+  "train_rows": 6400,
+  "train_columns": 21,
+  "positive": 1280,
+  "negative": 5120,
+  "prevalence": 0.2,
+  "ids_unique": true,
+  "sample_order_matches": true,
+  "train_budget_missing": 6006,
+  "constant_platform": "Steam",
+  "duplicate_rows": 0,
+  "eda_source": "train.csv"
+}

@@ -1,0 +1,2 @@
+Prepared frozen blend_75; train-only EDA. CSV unchanged: 267363f8740d3cadf9ab2b51d57a6a57850691ba6a7115c78aaabec5d8b58ea3
+Holdout metrics: {'roc_auc': 0.8948860168457031, 'pr_auc': 0.6901801810299124, 'log_loss': 0.31215429082779866, 'brier': 0.09915540282254975, 'accuracy': 0.8609375, 'balanced_accuracy': 0.72119140625, 'precision': 0.7267441860465116, 'recall': 0.48828125, 'f1': 0.5841121495327103}

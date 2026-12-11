@@ -1,0 +1,21 @@
+{
+  "selected": [
+    {
+      "name": "probit_integrateTrue_p10",
+      "family": "probit",
+      "params": {
+        "integrate": true,
+        "penalty": 10
+      }
+    }
+  ],
+  "blends": [
+    {
+      "weights": [
+        1
+      ]
+    }
+  ],
+  "source": "finalist.json",
+  "submission": "submission_probit_single.csv"
+}

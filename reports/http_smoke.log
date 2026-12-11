@@ -1,0 +1,7 @@
+GET health 200
+GET model-info 200
+GET schema 200
+GET analytics 200
+GET examples 200
+POST predict/scenario/compare: успешно. Полный batch 1600 игр: 5.72 с
+Валидация API: 422. Версия: 2efe6e2ab370fd

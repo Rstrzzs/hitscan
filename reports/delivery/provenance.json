@@ -1,0 +1,47 @@
+{
+  "submission_sha256": "267363f8740d3cadf9ab2b51d57a6a57850691ba6a7115c78aaabec5d8b58ea3",
+  "model_sha256": "a67a21269d0dbeeb76fecba965b8846339f146c5a49d7130349078574c9ca7a0",
+  "source_sha256": {
+    "src\\advanced.py": "e5cdc466c7cd1541e6e31716dcc9327762b67ff1e5de8f17a4c957ef14e3d9ef",
+    "src\\competition_candidate.py": "9082d4a04bb67e4f79e24170572c5bfbe3a1acc919d53890012d4432689e418d",
+    "src\\competitive.py": "a7087cca9536d4845d7f16f0516bda0aa7a88294d9e2a0bb492c8c34875234a6",
+    "src\\data.py": "12e9db96c8ddc18f98b8a1664512c78f28b2f1dc48f49f2c44c5fb430933d269",
+    "src\\delivery.py": "0c25ffeb5c5bddaf8b739ee6547656d2395c92d25b420477508bb7be3eec2cab",
+    "src\\documentation.py": "1064d973e24170cff594111993d729586b7ae21ade5231922c989ec9f2ed3d1d",
+    "src\\evaluation.py": "20d3783a94e78d82ea745d45c132c2a1cd609115ab57a4a5d0f2942172154014",
+    "src\\features.py": "6e0d9c72207b0ab204c986f222ca527ed34ec021745cdee45c83994ebf2bac3a",
+    "src\\final_competition.py": "f22c911fcc3dc2ac1c87479d83a3d428f2459f54d491a6a3843da51def5bfb60",
+    "src\\models.py": "9af379ba2940871f64404b1b0c1cbd6d86989486c3d23e6ab0db1804419b2784",
+    "src\\predict.py": "ae4b985a60a16769486de89565a5bf3048b26cbe0b2ca181bc0cae7b1dcc26dc",
+    "src\\probit.py": "b30caca529a2bdea2b85ad5cb2ce35bca715d32fd515c81d5b7e5465031369ec",
+    "src\\rank_experiment.py": "d9d46af5cf72582415363e6bae6201c1f73c930c53d0d50967c16994c03bbd40",
+    "src\\rank_model.py": "625bded9803ddbaf18ab485a123ca33abf3885d85171434fe09b5b19509a0d69",
+    "src\\reporting.py": "721b709aeda4fc17d3aecc55959841793dcda0dd5da33f9ce63de1d3c63cb666",
+    "src\\reproduce_submission.py": "fb5ecfaaa31b9989df73b2fbde3edc4f895127794d75927a9195e7fac3bd0251",
+    "src\\train.py": "e3861a2b6407edf932770f81f65112820ac8eab21f8d504e9392d25cfdf391c7",
+    "src\\__init__.py": "c9d135a7a4418dc7c6dcd716718076e9d8646260b03df982a37bb007cf9f06a2"
+  },
+  "team": "ace",
+  "kaggle_uploader": "rstrzzs",
+  "organizer_access": "Отложено пользователем; приватный репозиторий.",
+  "notebook_sha256": "09994314c87b18879af748c0493cd1597aee83743754617951c05f6053655575",
+  "notebook_reproduced_sha256": "267363f8740d3cadf9ab2b51d57a6a57850691ba6a7115c78aaabec5d8b58ea3",
+  "checks": {
+    "tests_passed": 30,
+    "notebook_code_cells": 17,
+    "notebook_errors": 0,
+    "submission_unchanged": true,
+    "byte_identical_reproduction": true,
+    "valid_predict_status": 200,
+    "invalid_predict_status": 422,
+    "ui_negative_price_blocked": true,
+    "viewport_widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ]
+  },
+  "source_hash_format": "SHA256, UTF-8 bytes with CRLF normalized to LF"
+}

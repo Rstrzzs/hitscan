@@ -1,0 +1,27 @@
+.venv/
+node_modules/
+frontend/dist/
+frontend/design-skills/
+__pycache__/
+.pytest_cache/
+*.tsbuildinfo
+data/raw/*
+!data/raw/.gitkeep
+tools/uv/
+tools/uv-download.zip
+artifacts/experiments/
+artifacts/jupyter/
+*.db
+.env
+!.env.example
+.taste-skill/chrome*/
+
+# Delivery package: frozen artifacts only.
+artifacts/*
+!artifacts/delivery/
+!artifacts/split.joblib
+.taste-skill/
+submissions/*
+!submissions/submission.csv
+!submissions/submission_competitive_blend.csv
+!submissions/notebook_reproduced.csv

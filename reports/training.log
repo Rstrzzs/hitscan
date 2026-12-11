@@ -1,0 +1,46 @@
+Квантили 0,5–99,5%: AUC=0.88394 ± 0.00823, LL=0.32483, 12.0 с
+Аномалии с индикаторами: AUC=0.88237 ± 0.00967, LL=0.32638, 13.2 с
+Очистка + индикаторы: AUC=0.88375 ± 0.00957, LL=0.32436, 12.2 с
+Без бюджета: AUC=0.88315 ± 0.00902, LL=0.32518, 10.7 с
+Только доступность бюджета: AUC=0.88391 ± 0.00842, LL=0.32430, 10.6 с
+Медиана бюджета: AUC=0.88465 ± 0.00758, LL=0.32323, 11.0 с
+Логарифм бюджета: AUC=0.88345 ± 0.00968, LL=0.32490, 11.0 с
+С валютами: AUC=0.88369 ± 0.00842, LL=0.32434, 11.2 с
+Фильтр корреляций: AUC=0.88370 ± 0.00964, LL=0.32475, 11.7 с
+Без генерации: AUC=0.88331 ± 0.00957, LL=0.32502, 6.6 с
+Без названия: AUC=0.88329 ± 0.00879, LL=0.32493, 10.9 с
+Без группы: audience: AUC=0.66600 ± 0.01414, LL=0.47265, 9.2 с
+Без группы: pricing: AUC=0.88154 ± 0.00841, LL=0.32666, 9.3 с
+Без группы: production: AUC=0.88344 ± 0.00810, LL=0.32441, 9.4 с
+Без группы: interactions: AUC=0.88400 ± 0.00888, LL=0.32390, 9.5 с
+Без группы: missingness: AUC=0.88519 ± 0.00892, LL=0.32315, 11.2 с
+Веса классов: AUC=0.88512 ± 0.00716, LL=0.41546, 11.7 с
+Вес положительного класса: AUC=0.88552 ± 0.00794, LL=0.41477, 11.2 с
+Optuna 0: AUC=0.88221 ± 0.00849, LL=0.32561, 8.8 с
+Optuna 1: AUC=0.87828 ± 0.01181, LL=0.33630, 7.5 с
+Optuna 2: AUC=0.88342 ± 0.00736, LL=0.32418, 14.1 с
+Вес положительного класса seed=17: AUC=0.88548 ± 0.00826, LL=0.41587, 11.3 с
+Вес положительного класса seed=73: AUC=0.88478 ± 0.00817, LL=0.41813, 11.5 с
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Итоговый holdout: {'roc_auc': 0.8886528015136719, 'pr_auc': 0.6733702277146852, 'log_loss': 0.415638295687776, 'brier': 0.13381917084766726, 'accuracy': 0.81796875, 'balanced_accuracy': 0.826171875, 'precision': 0.5282555282555282, 'recall': 0.83984375, 'f1': 0.6485671191553545}

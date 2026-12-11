@@ -1,0 +1,4 @@
+submission_competitive_blend.csv,0.87063
+submission_finalist.csv,0.86903
+submission_gam_single.csv,0.87013
+submission_probit_single.csv,0.86876

@@ -1,0 +1,8 @@
+{
+  "cpu_cores": 12,
+  "ram_gb": 15.4,
+  "cuda": false,
+  "python": "3.12.16",
+  "threads_per_model": 4,
+  "parallel_folds": 2
+}
