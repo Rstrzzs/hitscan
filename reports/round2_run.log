@@ -1,0 +1,44 @@
+D:\ChatGpt\v2\.venv\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+ebm_imputeFalse_interactions0 seed 42 fold 1 0.876232
+D:\ChatGpt\v2\.venv\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+ebm_imputeFalse_interactions0 seed 42 fold 2 0.881235
+D:\ChatGpt\v2\.venv\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+ebm_imputeFalse_interactions0 seed 42 fold 3 0.881164
+D:\ChatGpt\v2\.venv\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+ebm_imputeFalse_interactions0 seed 42 fold 4 0.89718
+D:\ChatGpt\v2\.venv\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+ebm_imputeFalse_interactions0 seed 42 fold 5 0.892169
+RESULT ebm_imputeFalse_interactions0 0.8855959782286899 11.509295463562012
+D:\ChatGpt\v2\.venv\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+ebm_imputeFalse_interactions5 seed 42 fold 1 0.877364
+D:\ChatGpt\v2\.venv\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+ebm_imputeFalse_interactions5 seed 42 fold 2 0.882659
+D:\ChatGpt\v2\.venv\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+ebm_imputeFalse_interactions5 seed 42 fold 3 0.883028
+D:\ChatGpt\v2\.venv\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+ebm_imputeFalse_interactions5 seed 42 fold 4 0.897603
+D:\ChatGpt\v2\.venv\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+ebm_imputeFalse_interactions5 seed 42 fold 5 0.893765
+RESULT ebm_imputeFalse_interactions5 0.8868836659116429 9.997372388839722
+ebm_imputeTrue_interactions0 seed 42 fold 1 0.880562
+ebm_imputeTrue_interactions0 seed 42 fold 2 0.88712
+ebm_imputeTrue_interactions0 seed 42 fold 3 0.886381
+ebm_imputeTrue_interactions0 seed 42 fold 4 0.893874
+ebm_imputeTrue_interactions0 seed 42 fold 5 0.894961
+RESULT ebm_imputeTrue_interactions0 0.8885796488701796 9.75430965423584
+ebm_imputeTrue_interactions5 seed 42 fold 1 0.880503
+ebm_imputeTrue_interactions5 seed 42 fold 2 0.883499
+ebm_imputeTrue_interactions5 seed 42 fold 3 0.883522
+ebm_imputeTrue_interactions5 seed 42 fold 4 0.895792
+ebm_imputeTrue_interactions5 seed 42 fold 5 0.893992
+RESULT ebm_imputeTrue_interactions5 0.887461574373339 14.133661985397339

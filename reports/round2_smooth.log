@@ -1,0 +1,106 @@
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C1_gamma0.01 seed 42 fold 1 0.878085
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C1_gamma0.01 seed 42 fold 2 0.890551
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C1_gamma0.01 seed 42 fold 3 0.888734
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C1_gamma0.01 seed 42 fold 4 0.893678
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C1_gamma0.01 seed 42 fold 5 0.895678
+RESULT svm_C1_gamma0.01 0.8893449381003183 18.004324436187744
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C10_gamma0.01 seed 42 fold 1 0.85756
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C10_gamma0.01 seed 42 fold 2 0.879499
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C10_gamma0.01 seed 42 fold 3 0.8727
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C10_gamma0.01 seed 42 fold 4 0.888076
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C10_gamma0.01 seed 42 fold 5 0.87413
+RESULT svm_C10_gamma0.01 0.8743930314464748 17.83360767364502
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C10_gamma0.05 seed 42 fold 1 0.824902
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C10_gamma0.05 seed 42 fold 2 0.841842
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C10_gamma0.05 seed 42 fold 3 0.825057
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C10_gamma0.05 seed 42 fold 4 0.850978
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C10_gamma0.05 seed 42 fold 5 0.850699
+RESULT svm_C10_gamma0.05 0.8386958279246658 21.856159210205078
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C30_gamma0.005 seed 42 fold 1 0.860645
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C30_gamma0.005 seed 42 fold 2 0.88248
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C30_gamma0.005 seed 42 fold 3 0.874984
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C30_gamma0.005 seed 42 fold 4 0.889306
+D:\ChatGpt\v2\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+svm_C30_gamma0.005 seed 42 fold 5 0.876148
+RESULT svm_C30_gamma0.005 0.8767126250124815 18.161948442459106
+quadratic_C0.01 seed 42 fold 1 0.873707
+quadratic_C0.01 seed 42 fold 2 0.887829
+quadratic_C0.01 seed 42 fold 3 0.883528
+quadratic_C0.01 seed 42 fold 4 0.893326
+quadratic_C0.01 seed 42 fold 5 0.893514
+RESULT quadratic_C0.01 0.8863807868363105 1.6107969284057617
+quadratic_C0.1 seed 42 fold 1 0.875321
+quadratic_C0.1 seed 42 fold 2 0.891087
+quadratic_C0.1 seed 42 fold 3 0.885685
+quadratic_C0.1 seed 42 fold 4 0.893082
+quadratic_C0.1 seed 42 fold 5 0.888917
+RESULT quadratic_C0.1 0.8868181706703945 1.7373054027557373
+quadratic_C1 seed 42 fold 1 0.874332
+quadratic_C1 seed 42 fold 2 0.890694
+quadratic_C1 seed 42 fold 3 0.884869
+quadratic_C1 seed 42 fold 4 0.891402
+quadratic_C1 seed 42 fold 5 0.885408
+RESULT quadratic_C1 0.8853408686801801 1.886610984802246
+linear_tree_l2_n100 seed 42 fold 1 0.864916
+linear_tree_l2_n100 seed 42 fold 2 0.875041
+linear_tree_l2_n100 seed 42 fold 3 0.884863
+linear_tree_l2_n100 seed 42 fold 4 0.888931
+linear_tree_l2_n100 seed 42 fold 5 0.891027
+RESULT linear_tree_l2_n100 0.8809553371067 1.6596190929412842
+linear_tree_l3_n150 seed 42 fold 1 0.87189
+linear_tree_l3_n150 seed 42 fold 2 0.882254
+linear_tree_l3_n150 seed 42 fold 3 0.88662
+linear_tree_l3_n150 seed 42 fold 4 0.89313
+linear_tree_l3_n150 seed 42 fold 5 0.894614
+RESULT linear_tree_l3_n150 0.8857014056404301 1.8830878734588623
+linear_tree_l4_n100 seed 42 fold 1 0.869395
+linear_tree_l4_n100 seed 42 fold 2 0.881235
+linear_tree_l4_n100 seed 42 fold 3 0.88684
+linear_tree_l4_n100 seed 42 fold 4 0.89139
+linear_tree_l4_n100 seed 42 fold 5 0.89175
+RESULT linear_tree_l4_n100 0.8841221316544129 1.9361772537231445
+linear_tree_l3_n300 seed 42 fold 1 0.875887
+linear_tree_l3_n300 seed 42 fold 2 0.884815
+linear_tree_l3_n300 seed 42 fold 3 0.88525
+linear_tree_l3_n300 seed 42 fold 4 0.894821
+linear_tree_l3_n300 seed 42 fold 5 0.896814
+RESULT linear_tree_l3_n300 0.8875172464232722 2.0980582237243652

@@ -1,0 +1,103 @@
+{
+  "best": {
+    "spec": {
+      "name": "compact_minimal_C0.1",
+      "mode": "minimal",
+      "C": 0.1
+    },
+    "seed": 42,
+    "folds": [
+      0.8771017600285893,
+      0.8896095774144555,
+      0.8965127013907502,
+      0.8965841746329551,
+      0.8978598756575801
+    ],
+    "mean": 0.8915336178248661,
+    "auc": 0.8911623954772949,
+    "logloss": 0.3135138282559821,
+    "seconds": 0.79079270362854
+  },
+  "audit": {
+    "spec": {
+      "name": "compact_minimal_C0.1",
+      "mode": "minimal",
+      "C": 0.1
+    },
+    "seed": 137,
+    "folds": [
+      0.9057267935316715,
+      0.8738318591977128,
+      0.9055778909437445,
+      0.8850233777063046,
+      0.8852582496413198
+    ],
+    "mean": 0.8910836342041506,
+    "auc": 0.8906939029693604,
+    "logloss": 0.3142260205366679,
+    "seconds": 1.085585594177246
+  },
+  "blends": [
+    {
+      "compact_weight": 0.75,
+      "cv42": 0.8914089202880859,
+      "cv137": 0.8907482624053955,
+      "average": 0.8910785913467407
+    },
+    {
+      "compact_weight": 0.5,
+      "cv42": 0.8913369178771973,
+      "cv137": 0.8905491828918457,
+      "average": 0.8909430503845215
+    },
+    {
+      "compact_weight": 1,
+      "cv42": 0.8911623954772949,
+      "cv137": 0.8906939029693604,
+      "average": 0.8909281492233276
+    },
+    {
+      "compact_weight": 0.25,
+      "cv42": 0.8910732269287109,
+      "cv137": 0.8901593685150146,
+      "average": 0.8906162977218628
+    },
+    {
+      "compact_weight": 0,
+      "cv42": 0.8906135559082031,
+      "cv137": 0.889552116394043,
+      "average": 0.890082836151123
+    }
+  ],
+  "candidates": [
+    {
+      "filename": "round2_compact_blend_75.csv",
+      "compact_weight": 0.75,
+      "sha256": "9c60aebb0c252f7365ace2a5350c78152a1734a8690ad70860dc57d017ee2c6c"
+    },
+    {
+      "filename": "round2_compact.csv",
+      "compact_weight": 1,
+      "sha256": "2ea09cd1da8c64cc4f86ae1c7d0b3caa7d91e37af26fd58bd08ef441f01baae9"
+    }
+  ],
+  "baseline_manifest": {
+    "name": "blend_75",
+    "seed": 42,
+    "weights": [
+      0.25,
+      0.75
+    ],
+    "team": "ace",
+    "kaggle_uploader": "rstrzzs",
+    "public_roc_auc": 0.87063,
+    "model_path": "artifacts/delivery/blend_75.joblib",
+    "model_sha256": "a67a21269d0dbeeb76fecba965b8846339f146c5a49d7130349078574c9ca7a0",
+    "submission_sha256": "267363f8740d3cadf9ab2b51d57a6a57850691ba6a7115c78aaabec5d8b58ea3",
+    "train_sha256": "941c88fd16bf13a286dac302d430557c5638ab1c06a0d8f54269c3337cf4ce8a",
+    "specification": "reports/improvement/candidate.json",
+    "inference_only": true,
+    "calibration": "none"
+  },
+  "protected_submission_unchanged": true
+}

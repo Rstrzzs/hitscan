@@ -1,0 +1,18 @@
+{
+  "team": "ace",
+  "login": "rstrzzs",
+  "baseline": 0.87063,
+  "leader_observed": 0.87624,
+  "place_observed": 6,
+  "submissions": [
+    {
+      "filename": "round2_compact_blend_75.csv",
+      "roc_auc": 0.86986
+    },
+    {
+      "filename": "round2_compact.csv",
+      "roc_auc": 0.8695
+    }
+  ],
+  "protected_submission_sha256": "267363f8740d3cadf9ab2b51d57a6a57850691ba6a7115c78aaabec5d8b58ea3"
+}

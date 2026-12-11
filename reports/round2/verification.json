@@ -1,0 +1,13 @@
+{
+  "configurations": 38,
+  "protected_submission_unchanged": true,
+  "protected_model_unchanged": true,
+  "delivery_reproduction_unchanged": true,
+  "kaggle_best": 0.87063,
+  "place": 6,
+  "leader": 0.87624,
+  "new_submission_scores": [
+    0.86986,
+    0.8695
+  ]
+}
