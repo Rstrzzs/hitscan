@@ -1,0 +1,434 @@
+[
+  {
+    "spec": {
+      "name": "primitive_full_pricelinear_langlinear_freeFalse",
+      "family": "primitive",
+      "params": {
+        "mode": "full",
+        "price": "linear",
+        "language": "linear",
+        "free": false
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.875868846600554,
+      0.8880609905000149,
+      0.8884004884004884,
+      0.8935346496322106,
+      0.8957317073170731
+    ],
+    "mean": 0.8883193364900682,
+    "auc": 0.888037919998169,
+    "logloss": 0.31726325840442837,
+    "seconds": 1.8759799003601074
+  },
+  {
+    "spec": {
+      "name": "primitive_full_pricelinear_langlinear_freeTrue",
+      "family": "primitive",
+      "params": {
+        "mode": "full",
+        "price": "linear",
+        "language": "linear",
+        "free": true
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8792102206736354,
+      0.8890735280979184,
+      0.8908365347389738,
+      0.8955597248280174,
+      0.8974772835963654
+    ],
+    "mean": 0.8904314583869821,
+    "auc": 0.8900504112243652,
+    "logloss": 0.31498810272519234,
+    "seconds": 1.6232318878173828
+  },
+  {
+    "spec": {
+      "name": "primitive_full_pricelinear_langlog_freeFalse",
+      "family": "primitive",
+      "params": {
+        "mode": "full",
+        "price": "linear",
+        "language": "log",
+        "free": false
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8757914172548319,
+      0.8881384198457369,
+      0.8883111468477323,
+      0.8936001667708984,
+      0.895917025346724
+    ],
+    "mean": 0.8883516352131847,
+    "auc": 0.8880691528320312,
+    "logloss": 0.3172180039398887,
+    "seconds": 1.5684313774108887
+  },
+  {
+    "spec": {
+      "name": "primitive_full_pricelinear_langlog_freeTrue",
+      "family": "primitive",
+      "params": {
+        "mode": "full",
+        "price": "linear",
+        "language": "log",
+        "free": true
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8790196253610889,
+      0.8893415527561869,
+      0.8908007981178714,
+      0.8955359004139491,
+      0.8976745576279291
+    ],
+    "mean": 0.8904744868554051,
+    "auc": 0.8900997638702393,
+    "logloss": 0.314918715786349,
+    "seconds": 1.5814406871795654
+  },
+  {
+    "spec": {
+      "name": "primitive_full_pricelog_langlinear_freeFalse",
+      "family": "primitive",
+      "params": {
+        "mode": "full",
+        "price": "log",
+        "language": "linear",
+        "free": false
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8800440751660263,
+      0.8903004854224367,
+      0.8913428035379255,
+      0.8959290032460764,
+      0.8984636537541846
+    ],
+    "mean": 0.8912160042253298,
+    "auc": 0.8907592296600342,
+    "logloss": 0.3140550530035565,
+    "seconds": 1.5719590187072754
+  },
+  {
+    "spec": {
+      "name": "primitive_full_pricelog_langlinear_freeTrue",
+      "family": "primitive",
+      "params": {
+        "mode": "full",
+        "price": "log",
+        "language": "linear",
+        "free": true
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8803120998242949,
+      0.8901873194556121,
+      0.8915631793680574,
+      0.8961553351797255,
+      0.8984098517455763
+    ],
+    "mean": 0.8913255571146532,
+    "auc": 0.890845537185669,
+    "logloss": 0.31389698495808965,
+    "seconds": 1.6124114990234375
+  },
+  {
+    "spec": {
+      "name": "primitive_full_pricelog_langlog_freeFalse",
+      "family": "primitive",
+      "params": {
+        "mode": "full",
+        "price": "log",
+        "language": "log",
+        "free": false
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8798892164745824,
+      0.8903957830787098,
+      0.8913547157449596,
+      0.8959111349355252,
+      0.8985473457675753
+    ],
+    "mean": 0.8912196392002706,
+    "auc": 0.8907773494720459,
+    "logloss": 0.31399326026313934,
+    "seconds": 1.639949083328247
+  },
+  {
+    "spec": {
+      "name": "primitive_full_pricelog_langlog_freeTrue",
+      "family": "primitive",
+      "params": {
+        "mode": "full",
+        "price": "log",
+        "language": "log",
+        "free": true
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8803240120313292,
+      0.8901218023169242,
+      0.8915572232645403,
+      0.8961493790762084,
+      0.89850549976088
+    ],
+    "mean": 0.8913315832899764,
+    "auc": 0.8909080028533936,
+    "logloss": 0.313830309881505,
+    "seconds": 1.5702250003814697
+  },
+  {
+    "spec": {
+      "name": "primitive_full_pricesqrt_langlinear_freeFalse",
+      "family": "primitive",
+      "params": {
+        "mode": "full",
+        "price": "sqrt",
+        "language": "linear",
+        "free": false
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8777271508978827,
+      0.8894308943089431,
+      0.8905029929420173,
+      0.8950772804431342,
+      0.8972381635581061
+    ],
+    "mean": 0.8899952964300166,
+    "auc": 0.8896408081054688,
+    "logloss": 0.3153828268033688,
+    "seconds": 1.6316497325897217
+  },
+  {
+    "spec": {
+      "name": "primitive_full_pricesqrt_langlinear_freeTrue",
+      "family": "primitive",
+      "params": {
+        "mode": "full",
+        "price": "sqrt",
+        "language": "linear",
+        "free": true
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8794722892283867,
+      0.8896155335179725,
+      0.8914023645730963,
+      0.8958694422109056,
+      0.8976386896221904
+    ],
+    "mean": 0.8907996638305103,
+    "auc": 0.8904540538787842,
+    "logloss": 0.31443715055493204,
+    "seconds": 1.6013331413269043
+  },
+  {
+    "spec": {
+      "name": "primitive_full_pricesqrt_langlog_freeFalse",
+      "family": "primitive",
+      "params": {
+        "mode": "full",
+        "price": "sqrt",
+        "language": "log",
+        "free": false
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8775544238958873,
+      0.8895261919652163,
+      0.8904136513892611,
+      0.8950653682361,
+      0.8975490196078432
+    ],
+    "mean": 0.8900217310188616,
+    "auc": 0.8896496295928955,
+    "logloss": 0.3153611976462117,
+    "seconds": 1.6493077278137207
+  },
+  {
+    "spec": {
+      "name": "primitive_full_pricesqrt_langlog_freeTrue",
+      "family": "primitive",
+      "params": {
+        "mode": "full",
+        "price": "sqrt",
+        "language": "log",
+        "free": true
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8793829476756305,
+      0.8899133386938265,
+      0.8913368474344084,
+      0.8956967152089103,
+      0.8977343376374941
+    ],
+    "mean": 0.890812837330054,
+    "auc": 0.8904643058776855,
+    "logloss": 0.3144117591620224,
+    "seconds": 1.619910478591919
+  },
+  {
+    "spec": {
+      "name": "primitive_minimal_pricelinear_langlog_freeFalse",
+      "family": "primitive",
+      "params": {
+        "mode": "minimal",
+        "price": "linear",
+        "language": "log",
+        "free": false
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8729682241877365,
+      0.8869233747282528,
+      0.8937431132553083,
+      0.895220226927544,
+      0.895020325203252
+    ],
+    "mean": 0.8887750528604187,
+    "auc": 0.888359785079956,
+    "logloss": 0.31672305715366755,
+    "seconds": 1.1387982368469238
+  },
+  {
+    "spec": {
+      "name": "primitive_minimal_pricelinear_langlog_freeTrue",
+      "family": "primitive",
+      "params": {
+        "mode": "minimal",
+        "price": "linear",
+        "language": "log",
+        "free": true
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8764227642276422,
+      0.8880729027070491,
+      0.8958039250722177,
+      0.8966079990470234,
+      0.8966403634624582
+    ],
+    "mean": 0.8907095909032782,
+    "auc": 0.8903825283050537,
+    "logloss": 0.3144475627823574,
+    "seconds": 1.3089954853057861
+  },
+  {
+    "spec": {
+      "name": "primitive_minimal_pricelog_langlog_freeFalse",
+      "family": "primitive",
+      "params": {
+        "mode": "minimal",
+        "price": "log",
+        "language": "log",
+        "free": false
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8770958039250722,
+      0.8896691384496263,
+      0.8964769647696477,
+      0.8968581553947408,
+      0.8978658536585366
+    ],
+    "mean": 0.8915931832395246,
+    "auc": 0.8912031650543213,
+    "logloss": 0.3134688637316738,
+    "seconds": 1.2516717910766602
+  },
+  {
+    "spec": {
+      "name": "primitive_minimal_pricelog_langlog_freeTrue",
+      "family": "primitive",
+      "params": {
+        "mode": "minimal",
+        "price": "log",
+        "language": "log",
+        "free": true
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.877608028827541,
+      0.889418982101909,
+      0.8966199112540575,
+      0.8970547068108043,
+      0.8978299856527977
+    ],
+    "mean": 0.8917063229294218,
+    "auc": 0.8913230895996094,
+    "logloss": 0.3133170801645723,
+    "seconds": 1.2086973190307617
+  },
+  {
+    "spec": {
+      "name": "primitive_minimal_pricesqrt_langlog_freeFalse",
+      "family": "primitive",
+      "params": {
+        "mode": "minimal",
+        "price": "sqrt",
+        "language": "log",
+        "free": false
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8750528604187141,
+      0.8883885761934543,
+      0.8956907591053932,
+      0.8965603502188868,
+      0.8968256814921091
+    ],
+    "mean": 0.8905036454857115,
+    "auc": 0.8900692462921143,
+    "logloss": 0.31479763479318584,
+    "seconds": 1.1318981647491455
+  },
+  {
+    "spec": {
+      "name": "primitive_minimal_pricesqrt_langlog_freeTrue",
+      "family": "primitive",
+      "params": {
+        "mode": "minimal",
+        "price": "sqrt",
+        "language": "log",
+        "free": true
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8768456475773548,
+      0.8885613031954496,
+      0.8964412281485452,
+      0.8968224187736382,
+      0.897148493543759
+    ],
+    "mean": 0.8911638182477495,
+    "auc": 0.8908634185791016,
+    "logloss": 0.3138563729902247,
+    "seconds": 1.1355822086334229
+  }
+]

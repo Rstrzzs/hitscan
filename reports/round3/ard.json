@@ -1,0 +1,186 @@
+[
+  {
+    "spec": {
+      "name": "ard_full_groupTrue_postFalse",
+      "family": "ard",
+      "params": {
+        "mode": "full",
+        "grouped": true,
+        "posterior": false
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8774948628607165,
+      0.8911462521218619,
+      0.89078292980732,
+      0.8965127013907501,
+      0.8982843137254902
+    ],
+    "mean": 0.8908442119812279,
+    "auc": 0.8903775215148926,
+    "logloss": 0.31402034746591034,
+    "seconds": 3.2024424076080322
+  },
+  {
+    "spec": {
+      "name": "ard_full_groupTrue_postTrue",
+      "family": "ard",
+      "params": {
+        "mode": "full",
+        "grouped": true,
+        "posterior": true
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.877375740790375,
+      0.8909794812233837,
+      0.8907531492897347,
+      0.8964650525626136,
+      0.8983919177427068
+    ],
+    "mean": 0.8907930683217626,
+    "auc": 0.890333890914917,
+    "logloss": 0.3141196310075836,
+    "seconds": 3.1457645893096924
+  },
+  {
+    "spec": {
+      "name": "ard_full_groupFalse_postFalse",
+      "family": "ard",
+      "params": {
+        "mode": "full",
+        "grouped": false,
+        "posterior": false
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8776139849310581,
+      0.8899312070043777,
+      0.8908901396706276,
+      0.8960898180410376,
+      0.8968376374940219
+    ],
+    "mean": 0.8902725574282245,
+    "auc": 0.8897271156311035,
+    "logloss": 0.31495579852785244,
+    "seconds": 2.901860475540161
+  },
+  {
+    "spec": {
+      "name": "ard_full_groupFalse_postTrue",
+      "family": "ard",
+      "params": {
+        "mode": "full",
+        "grouped": false,
+        "posterior": true
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8774948628607165,
+      0.8898299532445874,
+      0.8909258762917299,
+      0.8961672473867597,
+      0.8968914395026304
+    ],
+    "mean": 0.8902618758572848,
+    "auc": 0.8897368907928467,
+    "logloss": 0.3149612807317302,
+    "seconds": 2.9574360847473145
+  },
+  {
+    "spec": {
+      "name": "ard_minimal_groupTrue_postFalse",
+      "family": "ard",
+      "params": {
+        "mode": "minimal",
+        "grouped": true,
+        "posterior": false
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8762917299502666,
+      0.8890318353732988,
+      0.8970130140861848,
+      0.8962506328359987,
+      0.8974414155906265
+    ],
+    "mean": 0.8912057255672752,
+    "auc": 0.8907761573791504,
+    "logloss": 0.3137445242730569,
+    "seconds": 1.594522476196289
+  },
+  {
+    "spec": {
+      "name": "ard_minimal_groupTrue_postTrue",
+      "family": "ard",
+      "params": {
+        "mode": "minimal",
+        "grouped": true,
+        "posterior": true
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8762202567080616,
+      0.8888710205783377,
+      0.8968700676017749,
+      0.8962804133535842,
+      0.8976506456241033
+    ],
+    "mean": 0.8911784807731722,
+    "auc": 0.8907136917114258,
+    "logloss": 0.3138458793401922,
+    "seconds": 1.5014760494232178
+  },
+  {
+    "spec": {
+      "name": "ard_minimal_groupFalse_postFalse",
+      "family": "ard",
+      "params": {
+        "mode": "minimal",
+        "grouped": false,
+        "posterior": false
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8758986271181393,
+      0.8891092647190209,
+      0.8953214806873343,
+      0.8962387206289645,
+      0.8960186513629843
+    ],
+    "mean": 0.8905173489032887,
+    "auc": 0.8900706768035889,
+    "logloss": 0.31474029589698915,
+    "seconds": 1.8589177131652832
+  },
+  {
+    "spec": {
+      "name": "ard_minimal_groupFalse_postTrue",
+      "family": "ard",
+      "params": {
+        "mode": "minimal",
+        "grouped": false,
+        "posterior": true
+      }
+    },
+    "seed": 42,
+    "folds": [
+      0.8758331099794514,
+      0.8890794842014355,
+      0.8954406027576759,
+      0.8962446767324816,
+      0.896054519368723
+    ],
+    "mean": 0.8905304786079536,
+    "auc": 0.8900716304779053,
+    "logloss": 0.3147699771622853,
+    "seconds": 1.919170618057251
+  }
+]

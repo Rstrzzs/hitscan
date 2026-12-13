@@ -1,0 +1,143 @@
+[
+  {
+    "spec": {
+      "name": "direct_auc",
+      "family": "direct_auc",
+      "params": {
+        "mode": "minimal",
+        "temperature": 0.5,
+        "penalty": 0.1
+      }
+    },
+    "seed": 2026,
+    "protocol": "5-fold on all 6400 train rows; competition test closed",
+    "folds": [
+      0.8888969421386719,
+      0.8976898193359375,
+      0.8973236083984375,
+      0.890716552734375,
+      0.8873481750488281
+    ],
+    "mean": 0.89239501953125,
+    "std": 0.004309299911955849,
+    "auc": 0.8920870971679687,
+    "logloss": 0.3127862535090272,
+    "brier": 0.09886410429514234,
+    "seconds": 1.972810983657837
+  },
+  {
+    "spec": {
+      "name": "ebm",
+      "family": "ebm",
+      "params": {
+        "impute": true,
+        "interactions": 0
+      }
+    },
+    "seed": 2026,
+    "protocol": "5-fold on all 6400 train rows; competition test closed",
+    "folds": [
+      0.8897438049316406,
+      0.8924484252929688,
+      0.8958015441894531,
+      0.8864822387695312,
+      0.8848075866699219
+    ],
+    "mean": 0.8898567199707031,
+    "std": 0.003973700837795003,
+    "auc": 0.8895703125000001,
+    "logloss": 0.31456023925784116,
+    "brier": 0.09954544925753162,
+    "seconds": 16.77082633972168
+  },
+  {
+    "spec": {
+      "name": "pair_cat",
+      "family": "pair_cat",
+      "params": {
+        "family": "cat",
+        "depth": 4,
+        "trees": 300
+      }
+    },
+    "seed": 2026,
+    "protocol": "5-fold on all 6400 train rows; competition test closed",
+    "folds": [
+      0.8880882263183594,
+      0.8896484375,
+      0.8942031860351562,
+      0.8855323791503906,
+      0.8860359191894531
+    ],
+    "mean": 0.8887016296386718,
+    "std": 0.003120576626198634,
+    "auc": 0.888133544921875,
+    "logloss": 0.3190920887835359,
+    "brier": 0.10068769772656372,
+    "seconds": 55.95414209365845
+  },
+  {
+    "spec": {
+      "name": "subbag_full",
+      "family": "bag",
+      "params": {
+        "recipe": {
+          "name": "full_core",
+          "family": "full",
+          "params": {
+            "mode": "full",
+            "C": 0.1
+          }
+        }
+      }
+    },
+    "seed": 2026,
+    "protocol": "5-fold on all 6400 train rows; competition test closed",
+    "folds": [
+      0.8901748657226562,
+      0.8962287902832031,
+      0.8970413208007812,
+      0.8895645141601562,
+      0.8883018493652344
+    ],
+    "mean": 0.8922622680664063,
+    "std": 0.003630225461490027,
+    "auc": 0.8919412231445312,
+    "logloss": 0.312977459680803,
+    "brier": 0.09902712100234233,
+    "seconds": 7.729620933532715
+  },
+  {
+    "spec": {
+      "name": "subbag_free_price",
+      "family": "bag",
+      "params": {
+        "recipe": {
+          "name": "free_price",
+          "family": "primitive",
+          "params": {
+            "mode": "minimal",
+            "price": "log",
+            "language": "log",
+            "free": true
+          }
+        }
+      }
+    },
+    "seed": 2026,
+    "protocol": "5-fold on all 6400 train rows; competition test closed",
+    "folds": [
+      0.8888931274414062,
+      0.8977432250976562,
+      0.8971176147460938,
+      0.8907318115234375,
+      0.8875732421875
+    ],
+    "mean": 0.8924118041992187,
+    "std": 0.004223359931553844,
+    "auc": 0.892058868408203,
+    "logloss": 0.31295835902777996,
+    "brier": 0.09879229877782976,
+    "seconds": 5.315027713775635
+  }
+]

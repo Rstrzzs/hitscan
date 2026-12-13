@@ -1,0 +1,26 @@
+ebm_imputeTrue_interactions0 seed 137 fold 1 0.901575
+ebm_imputeTrue_interactions0 seed 137 fold 2 0.871128
+ebm_imputeTrue_interactions0 seed 137 fold 3 0.904738
+ebm_imputeTrue_interactions0 seed 137 fold 4 0.876965
+ebm_imputeTrue_interactions0 seed 137 fold 5 0.879854
+AUDIT ebm 0.8885796488701796 0.8868520328706844
+pair_cat_d4_n300 fold 1 0.901808
+pair_cat_d4_n300 fold 2 0.869663
+pair_cat_d4_n300 fold 3 0.902832
+pair_cat_d4_n300 fold 4 0.878692
+pair_cat_d4_n300 fold 5 0.880512
+AUDIT pair_cat 0.8889989322808548 0.8867012295850174
+gmm_k1_wideFalse_shrink0.2 fold 1 0.893832
+gmm_k1_wideFalse_shrink0.2 fold 2 0.866321
+gmm_k1_wideFalse_shrink0.2 fold 3 0.90855
+gmm_k1_wideFalse_shrink0.2 fold 4 0.87924
+gmm_k1_wideFalse_shrink0.2 fold 5 0.876596
+AUDIT density 0.8861923155753859 0.8849079563032218
+AUDIT free_price 0.8917063229294218 0.8910623236161257
+directauc_minimal_temp0.5_reg0.1 fold 1 0.906042
+directauc_minimal_temp0.5_reg0.1 fold 2 0.8741
+directauc_minimal_temp0.5_reg0.1 fold 3 0.905447
+directauc_minimal_temp0.5_reg0.1 fold 4 0.884487
+directauc_minimal_temp0.5_reg0.1 fold 5 0.885497
+AUDIT direct_auc 0.8918565218457614 0.8911147811219546
+CANDIDATES ['round3_ebm.csv', 'round3_pair_cat.csv', 'round3_density.csv', 'round3_free_price.csv', 'round3_direct_auc.csv']

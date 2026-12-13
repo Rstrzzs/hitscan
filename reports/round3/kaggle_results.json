@@ -1,0 +1,20 @@
+{
+  "team": "ace",
+  "login": "rstrzzs",
+  "best_so_far": 0.87066,
+  "stable_blend_75": 0.87063,
+  "submissions": [
+    {
+      "filename": "round3_consensus.csv",
+      "roc_auc": 0.87066
+    },
+    {
+      "filename": "round3_full.csv",
+      "roc_auc": 0.87006
+    },
+    {
+      "filename": "round3_margin.csv",
+      "roc_auc": 0.86969
+    }
+  ]
+}

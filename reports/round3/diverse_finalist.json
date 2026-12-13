@@ -1,0 +1,284 @@
+[
+  {
+    "label": "ebm",
+    "spec": {
+      "name": "ebm_imputeTrue_interactions0",
+      "impute": true,
+      "interactions": 0
+    },
+    "cv42": {
+      "spec": {
+        "name": "ebm_imputeTrue_interactions0",
+        "impute": true,
+        "interactions": 0
+      },
+      "seed": 42,
+      "folds": [
+        0.8805622561720123,
+        0.8871199261443163,
+        0.8863813693081986,
+        0.8938741475326842,
+        0.8949605451936872
+      ],
+      "mean": 0.8885796488701796,
+      "auc": 0.8879485130310059,
+      "logloss": 0.31710589297248815,
+      "seconds": 9.75430965423584
+    },
+    "cv137": {
+      "spec": {
+        "name": "ebm_imputeTrue_interactions0",
+        "impute": true,
+        "interactions": 0
+      },
+      "seed": 137,
+      "folds": [
+        0.9015753893802674,
+        0.8711277882009589,
+        0.9047380803478364,
+        0.8769647696476965,
+        0.8798541367766619
+      ],
+      "mean": 0.8868520328706844,
+      "auc": 0.8865032196044922,
+      "logloss": 0.31856876740252893,
+      "seconds": 15.376973152160645
+    },
+    "filename": "round3_ebm.csv",
+    "sha256": "1599ee3220c5fbce16933f3ac8212cd602b576e62fc48f8f32e3abfbc90eb89c"
+  },
+  {
+    "label": "pair_cat",
+    "spec": {
+      "name": "pair_cat_d4_n300",
+      "family": "cat",
+      "depth": 4,
+      "trees": 300
+    },
+    "cv42": {
+      "spec": {
+        "name": "pair_cat_d4_n300",
+        "family": "cat",
+        "depth": 4,
+        "trees": 300
+      },
+      "seed": 42,
+      "folds": [
+        0.877232794305965,
+        0.8837130349325472,
+        0.8869114625212187,
+        0.897334643676107,
+        0.8998027259684362
+      ],
+      "mean": 0.8889989322808548,
+      "auc": 0.888195276260376,
+      "logloss": 0.3193140785047488,
+      "seconds": 46.40317678451538
+    },
+    "cv137": {
+      "spec": {
+        "name": "pair_cat_d4_n300",
+        "family": "cat",
+        "depth": 4,
+        "trees": 300
+      },
+      "seed": 137,
+      "folds": [
+        0.9018076774174335,
+        0.8696625867357575,
+        0.9028321272223712,
+        0.8786920396676494,
+        0.8805117168818747
+      ],
+      "mean": 0.8867012295850174,
+      "auc": 0.8864161968231201,
+      "logloss": 0.3216156396406755,
+      "seconds": 46.099448442459106
+    },
+    "filename": "round3_pair_cat.csv",
+    "sha256": "3aff856ceac9a71309e26caddd19f2e784a091730f5f295e75a0376bfd036173"
+  },
+  {
+    "label": "density",
+    "spec": {
+      "name": "gmm_k1_wideFalse_shrink0.2",
+      "family": "generative",
+      "params": {
+        "k": 1,
+        "wide": false,
+        "shrink": 0.2
+      }
+    },
+    "cv42": {
+      "spec": {
+        "name": "gmm_k1_wideFalse_shrink0.2",
+        "family": "generative",
+        "params": {
+          "k": 1,
+          "wide": false,
+          "shrink": 0.2
+        }
+      },
+      "seed": 42,
+      "folds": [
+        0.8747967479674796,
+        0.8806575538282855,
+        0.8896810506566605,
+        0.8942910747788796,
+        0.891535150645624
+      ],
+      "mean": 0.8861923155753859,
+      "auc": 0.8855211734771729,
+      "logloss": 0.3186822780223052,
+      "seconds": 0.9516739845275879
+    },
+    "cv137": {
+      "spec": {
+        "name": "gmm_k1_wideFalse_shrink0.2",
+        "family": "generative",
+        "params": {
+          "k": 1,
+          "wide": false,
+          "shrink": 0.2
+        }
+      },
+      "seed": 137,
+      "folds": [
+        0.8938324548080645,
+        0.8663212126626761,
+        0.908549986598767,
+        0.8792400011912208,
+        0.8765961262553802
+      ],
+      "mean": 0.8849079563032218,
+      "auc": 0.8847441673278809,
+      "logloss": 0.3198338138107857,
+      "seconds": 0.9018542766571045
+    },
+    "filename": "round3_density.csv",
+    "sha256": "31a2b267bf87a3291f0806004cb6fb4fafa6e66bffadd7a3a486bcf38e9a8fcf"
+  },
+  {
+    "label": "free_price",
+    "spec": {
+      "name": "primitive_minimal_pricelog_langlog_freeTrue",
+      "family": "primitive",
+      "params": {
+        "mode": "minimal",
+        "price": "log",
+        "language": "log",
+        "free": true
+      }
+    },
+    "cv42": {
+      "spec": {
+        "name": "primitive_minimal_pricelog_langlog_freeTrue",
+        "family": "primitive",
+        "params": {
+          "mode": "minimal",
+          "price": "log",
+          "language": "log",
+          "free": true
+        }
+      },
+      "seed": 42,
+      "folds": [
+        0.877608028827541,
+        0.889418982101909,
+        0.8966199112540575,
+        0.8970547068108043,
+        0.8978299856527977
+      ],
+      "mean": 0.8917063229294218,
+      "auc": 0.8913230895996094,
+      "logloss": 0.3133170801645723,
+      "seconds": 1.2086973190307617
+    },
+    "cv137": {
+      "spec": {
+        "name": "primitive_minimal_pricelog_langlog_freeTrue",
+        "family": "primitive",
+        "params": {
+          "mode": "minimal",
+          "price": "log",
+          "language": "log",
+          "free": true
+        }
+      },
+      "seed": 137,
+      "folds": [
+        0.9058161350844278,
+        0.8740641472348789,
+        0.9056731886000179,
+        0.8843205574912892,
+        0.8854375896700143
+      ],
+      "mean": 0.8910623236161257,
+      "auc": 0.8907766342163086,
+      "logloss": 0.31414996683709634,
+      "seconds": 1.1315431594848633
+    },
+    "filename": "round3_free_price.csv",
+    "sha256": "55a866c36e6f0f2c4772778ec779a5ccd910f5aeee14af61c94abf661ca7b2a2"
+  },
+  {
+    "label": "direct_auc",
+    "spec": {
+      "name": "directauc_minimal_temp0.5_reg0.1",
+      "family": "direct_auc",
+      "params": {
+        "mode": "minimal",
+        "temperature": 0.5,
+        "penalty": 0.1
+      }
+    },
+    "cv42": {
+      "spec": {
+        "name": "directauc_minimal_temp0.5_reg0.1",
+        "family": "direct_auc",
+        "params": {
+          "mode": "minimal",
+          "temperature": 0.5,
+          "penalty": 0.1
+        }
+      },
+      "seed": 42,
+      "folds": [
+        0.8777092825873314,
+        0.8895976652074213,
+        0.8966616039786771,
+        0.8973405997796241,
+        0.8979734576757533
+      ],
+      "mean": 0.8918565218457614,
+      "auc": 0.891381025314331,
+      "logloss": 0.31316938691177254,
+      "seconds": 1.6259291172027588
+    },
+    "cv137": {
+      "spec": {
+        "name": "directauc_minimal_temp0.5_reg0.1",
+        "family": "direct_auc",
+        "params": {
+          "mode": "minimal",
+          "temperature": 0.5,
+          "penalty": 0.1
+        }
+      },
+      "seed": 137,
+      "folds": [
+        0.9060424670180767,
+        0.8740998838559815,
+        0.9054468566663689,
+        0.8844873283897674,
+        0.885497369679579
+      ],
+      "mean": 0.8911147811219546,
+      "auc": 0.8907866477966309,
+      "logloss": 0.3140443609903748,
+      "seconds": 1.5837786197662354
+    },
+    "filename": "round3_direct_auc.csv",
+    "sha256": "c782e043d968c069b34ffb27bed42fa701ae5ba178be2aebfb6c9c4ac0a579cd"
+  }
+]

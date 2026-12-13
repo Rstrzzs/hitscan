@@ -25,3 +25,11 @@ submissions/*
 !submissions/submission.csv
 !submissions/submission_competitive_blend.csv
 !submissions/notebook_reproduced.csv
+
+# Credentials and machine-specific files
+.env.*
+!.env.example
+.kaggle/
+kaggle.json
+*.pem
+*.key

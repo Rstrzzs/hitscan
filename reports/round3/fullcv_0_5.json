@@ -1,0 +1,179 @@
+[
+  {
+    "spec": {
+      "name": "baseline_blend75_refit",
+      "family": "mix",
+      "params": {
+        "recipes": [
+          {
+            "name": "xgb_f0_d2_n500",
+            "family": "XGBoost",
+            "features": {},
+            "iterations": 500,
+            "params": {
+              "max_depth": 2,
+              "learning_rate": 0.026715241372652056,
+              "reg_lambda": 8.283072221077193,
+              "min_child_weight": 9.206955354200199,
+              "subsample": 0.7873687420594125
+            }
+          },
+          {
+            "name": "gam2_True_0_0.1_False",
+            "family": "gam",
+            "params": {
+              "knots": 0,
+              "C": 0.1,
+              "mode": "log",
+              "conditional": true,
+              "interactions": false
+            }
+          }
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    "seed": 2026,
+    "protocol": "5-fold on all 6400 train rows; competition test closed",
+    "folds": [
+      0.8898048400878906,
+      0.8960723876953125,
+      0.8974800109863281,
+      0.890167236328125,
+      0.8871917724609375
+    ],
+    "mean": 0.8921432495117188,
+    "std": 0.003944846299217426,
+    "auc": 0.891759796142578,
+    "logloss": 0.3130485948596123,
+    "brier": 0.09899702393795307,
+    "seconds": 9.513262510299683
+  },
+  {
+    "spec": {
+      "name": "full_core",
+      "family": "full",
+      "params": {
+        "mode": "full",
+        "C": 0.1
+      }
+    },
+    "seed": 2026,
+    "protocol": "5-fold on all 6400 train rows; competition test closed",
+    "folds": [
+      0.8900604248046875,
+      0.8963699340820312,
+      0.8971786499023438,
+      0.8895912170410156,
+      0.8882484436035156
+    ],
+    "mean": 0.8922897338867187,
+    "std": 0.0037184236645262827,
+    "auc": 0.8919483947753906,
+    "logloss": 0.3129376867598034,
+    "brier": 0.09904815064017536,
+    "seconds": 1.9281220436096191
+  },
+  {
+    "spec": {
+      "name": "compact_shape",
+      "family": "shape",
+      "params": {
+        "mode": "minimal",
+        "basis": "mixed",
+        "strength": 1
+      }
+    },
+    "seed": 2026,
+    "protocol": "5-fold on all 6400 train rows; competition test closed",
+    "folds": [
+      0.8897781372070312,
+      0.8981437683105469,
+      0.8980369567871094,
+      0.8908767700195312,
+      0.8867454528808594
+    ],
+    "mean": 0.8927162170410157,
+    "std": 0.004592047197949338,
+    "auc": 0.8923033142089842,
+    "logloss": 0.31263581984681793,
+    "brier": 0.09876411487322041,
+    "seconds": 1.218017578125
+  },
+  {
+    "spec": {
+      "name": "consensus",
+      "family": "mix",
+      "params": {
+        "recipes": [
+          {
+            "name": "full_core",
+            "family": "full",
+            "params": {
+              "mode": "full",
+              "C": 0.1
+            }
+          },
+          {
+            "name": "compact_shape",
+            "family": "shape",
+            "params": {
+              "mode": "minimal",
+              "basis": "mixed",
+              "strength": 1
+            }
+          }
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "seed": 2026,
+    "protocol": "5-fold on all 6400 train rows; competition test closed",
+    "folds": [
+      0.8903961181640625,
+      0.8980216979980469,
+      0.89788818359375,
+      0.8909149169921875,
+      0.8882904052734375
+    ],
+    "mean": 0.8931022644042969,
+    "std": 0.0040587572935893235,
+    "auc": 0.8926271057128906,
+    "logloss": 0.31215515462424515,
+    "brier": 0.09867900304811336,
+    "seconds": 3.82143497467041
+  },
+  {
+    "spec": {
+      "name": "free_price",
+      "family": "primitive",
+      "params": {
+        "mode": "minimal",
+        "price": "log",
+        "language": "log",
+        "free": true
+      }
+    },
+    "seed": 2026,
+    "protocol": "5-fold on all 6400 train rows; competition test closed",
+    "folds": [
+      0.8889999389648438,
+      0.8977432250976562,
+      0.8971405029296875,
+      0.8908462524414062,
+      0.8874626159667969
+    ],
+    "mean": 0.8924385070800781,
+    "std": 0.0042277018841084734,
+    "auc": 0.8921177673339844,
+    "logloss": 0.31283764686931864,
+    "brier": 0.09877741459465257,
+    "seconds": 1.4560232162475586
+  }
+]
