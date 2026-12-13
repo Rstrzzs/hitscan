@@ -10,7 +10,7 @@ Windows, PowerShell, Python 3.12 и Node.js 22+. В текущем окруже�
 .\start.ps1 -Port 8001
 ```
 
-[Локальный HITSCAN](http://127.0.0.1:8001), [API](http://127.0.0.1:8001/docs). Только loopback; без хостинга, входа в аккаунт и базы данных. Для остановки — Ctrl+C.
+[Локальный HITSCAN](http://127.0.0.1:8001), [API](http://127.0.0.1:8001/docs). Для остановки — Ctrl+C.
 
 На другом компьютере выполните `.\setup.ps1`. Поместите выданные организаторами train.csv, test.csv и sample_submission_05.csv в data/raw. Исходные данные не включены в GitHub; используйте предоставленный архив. Зависимости закреплены в requirements.lock.txt и frontend/package-lock.json. Обученные артефакты artifacts/delivery уже входят в пакет, запускать поиск или train.ps1 не нужно.
 
